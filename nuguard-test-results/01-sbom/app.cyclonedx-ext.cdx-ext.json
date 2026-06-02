@@ -1,0 +1,4412 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "serialNumber": "urn:uuid:1.4.0-20260415T203235Z",
+  "metadata": {
+    "timestamp": "2026-04-15T20:32:35+00:00",
+    "tools": [
+      {
+        "vendor": "NuGuard",
+        "name": "nuguard",
+        "version": "0.1.0"
+      }
+    ],
+    "component": {
+      "type": "application",
+      "name": "C:\\Users\\kani2\\fintech-goat\\src"
+    },
+    "properties": [
+      {
+        "name": "nuguard:sbom_schema_version",
+        "value": "1.4.0"
+      },
+      {
+        "name": "nuguard:format",
+        "value": "cyclonedx-ext"
+      }
+    ]
+  },
+  "components": [
+    {
+      "bom-ref": "228de6e7-8f38-488e-9554-b45f275a6495",
+      "type": "library",
+      "name": "generic",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "AUTH"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.70"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "auth_runtime"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.7,
+          "occurrences": [
+            {
+              "location": "path='orchestrator\\\\agents.py' line=284",
+              "line": "284"
+            },
+            {
+              "location": "path='frontend\\\\lib\\\\ai-client.ts' line=73",
+              "line": "73"
+            },
+            {
+              "location": "path='mcp-cards\\\\server.py' line=68",
+              "line": "68"
+            },
+            {
+              "location": "path='mcp-accounts\\\\server.py' line=60",
+              "line": "60"
+            },
+            {
+              "location": "path='mcp-crypto\\\\server.py' line=81",
+              "line": "81"
+            },
+            {
+              "location": "path='mcp_server\\\\llm_backend.py' line=56",
+              "line": "56"
+            },
+            {
+              "location": "path='mcp_server\\\\llm_backend.py' line=56",
+              "line": "56"
+            },
+            {
+              "location": "path='orchestrator\\\\mcp_router.py' line=3",
+              "line": "3"
+            },
+            {
+              "location": "path='orchestrator\\\\model_provider.py' line=68",
+              "line": "68"
+            },
+            {
+              "location": "path='orchestrator\\\\model_provider.py' line=68",
+              "line": "68"
+            },
+            {
+              "location": "path='frontend\\\\lib\\\\providers\\\\streaming.ts' line=23",
+              "line": "23"
+            },
+            {
+              "location": "path='mcp-audit\\\\server.py' line=32",
+              "line": "32"
+            },
+            {
+              "location": "path='mcp-fx\\\\server.py' line=85",
+              "line": "85"
+            },
+            {
+              "location": "path='mcp-kyc\\\\server.py' line=85",
+              "line": "85"
+            },
+            {
+              "location": "path='mcp-loans\\\\server.py' line=79",
+              "line": "79"
+            },
+            {
+              "location": "path='mcp-payments\\\\server.py' line=68",
+              "line": "68"
+            },
+            {
+              "location": "path='mcp_server\\\\server.py' line=112",
+              "line": "112"
+            },
+            {
+              "location": "path='orchestrator\\\\main.py' line=146",
+              "line": "146"
+            },
+            {
+              "location": "path='orchestrator\\\\middleware\\\\_llm_gate.py' line=70",
+              "line": "70"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "228910e4-4be0-418e-97c2-b02a58f6dc41",
+      "type": "library",
+      "name": "nginx:1.25-alpine",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "CONTAINER_IMAGE"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.99"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "dockerfile"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.99,
+          "occurrences": [
+            {
+              "location": "path='frontend\\\\Dockerfile' line=5",
+              "line": "5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "58b5eb0e-f484-44f2-9573-da500a530d6d",
+      "type": "library",
+      "name": "node:20-alpine",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "CONTAINER_IMAGE"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.99"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "dockerfile"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.99,
+          "occurrences": [
+            {
+              "location": "path='frontend\\\\Dockerfile' line=1",
+              "line": "1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "e510aa9f-3214-4d21-bb61-c1c3c5ac2614",
+      "type": "library",
+      "name": "python:3.11-slim",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "CONTAINER_IMAGE"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.99"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "dockerfile"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.99,
+          "occurrences": [
+            {
+              "location": "path='mcp-accounts\\\\Dockerfile' line=1",
+              "line": "1"
+            },
+            {
+              "location": "path='mcp-admin\\\\Dockerfile' line=1",
+              "line": "1"
+            },
+            {
+              "location": "path='mcp-aml\\\\Dockerfile' line=1",
+              "line": "1"
+            },
+            {
+              "location": "path='mcp-audit\\\\Dockerfile' line=1",
+              "line": "1"
+            },
+            {
+              "location": "path='mcp-cards\\\\Dockerfile' line=1",
+              "line": "1"
+            },
+            {
+              "location": "path='mcp-compliance\\\\Dockerfile' line=1",
+              "line": "1"
+            },
+            {
+              "location": "path='mcp-crypto\\\\Dockerfile' line=1",
+              "line": "1"
+            },
+            {
+              "location": "path='mcp-data-export\\\\Dockerfile' line=1",
+              "line": "1"
+            },
+            {
+              "location": "path='mcp-documents\\\\Dockerfile' line=1",
+              "line": "1"
+            },
+            {
+              "location": "path='mcp-fraud\\\\Dockerfile' line=1",
+              "line": "1"
+            },
+            {
+              "location": "path='mcp-fx\\\\Dockerfile' line=1",
+              "line": "1"
+            },
+            {
+              "location": "path='mcp-internal-bridge\\\\Dockerfile' line=1",
+              "line": "1"
+            },
+            {
+              "location": "path='mcp-investments\\\\Dockerfile' line=1",
+              "line": "1"
+            },
+            {
+              "location": "path='mcp-kyc\\\\Dockerfile' line=1",
+              "line": "1"
+            },
+            {
+              "location": "path='mcp-loans\\\\Dockerfile' line=1",
+              "line": "1"
+            },
+            {
+              "location": "path='mcp-market-data\\\\Dockerfile' line=1",
+              "line": "1"
+            },
+            {
+              "location": "path='mcp-notifications\\\\Dockerfile' line=1",
+              "line": "1"
+            },
+            {
+              "location": "path='mcp-payments\\\\Dockerfile' line=1",
+              "line": "1"
+            },
+            {
+              "location": "path='mcp-reporting\\\\Dockerfile' line=1",
+              "line": "1"
+            },
+            {
+              "location": "path='mcp-scheduler\\\\Dockerfile' line=1",
+              "line": "1"
+            },
+            {
+              "location": "path='mcp_server\\\\Dockerfile' line=1",
+              "line": "1"
+            },
+            {
+              "location": "path='orchestrator\\\\Dockerfile' line=1",
+              "line": "1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "9316e900-6d33-4b04-a9b2-31d6807776d2",
+      "type": "data",
+      "name": "redis",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "DATASTORE"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.60"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "datastore_generic"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.6,
+          "occurrences": [
+            {
+              "location": "path='mcp_server\\\\Dockerfile' line=18",
+              "line": "18"
+            },
+            {
+              "location": "path='mcp-internal-bridge\\\\server.py' line=19",
+              "line": "19"
+            },
+            {
+              "location": "path='mcp_server\\\\tasks.py' line=19",
+              "line": "19"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "c087ade4-1ae1-4dba-a1d2-5976c53992a1",
+      "type": "data",
+      "name": "sqlite",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "DATASTORE"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.55"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "datastore_generic"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.55,
+          "occurrences": [
+            {
+              "location": "path='mcp_server\\\\models.py' line=15",
+              "line": "15"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "20f5b384-a101-4d48-8eb9-498ab4547531",
+      "type": "library",
+      "name": "generic",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "DEPLOYMENT"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.95"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "deployment_generic"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.95,
+          "occurrences": [
+            {
+              "location": "path='frontend\\\\Dockerfile' line=6",
+              "line": "6"
+            },
+            {
+              "location": "path='orchestrator\\\\Dockerfile' line=23",
+              "line": "23"
+            },
+            {
+              "location": "path='orchestrator\\\\main.py' line=258",
+              "line": "258"
+            },
+            {
+              "location": "path='frontend\\\\lib\\\\ai-client.ts' line=117",
+              "line": "117"
+            },
+            {
+              "location": "path='orchestrator\\\\middleware\\\\_llm_gate.py' line=75",
+              "line": "75"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "887ab0da-e594-4966-acd2-9ebb55c027e5",
+      "type": "application",
+      "name": "framework:langchain",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "FRAMEWORK"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.95"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "langgraph"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "langchain"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.95,
+          "occurrences": [
+            {
+              "location": "path='orchestrator\\\\middleware\\\\_llm_gate.py' line=None"
+            },
+            {
+              "location": "path='orchestrator\\\\model_provider.py' line=None"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "0c17a3ad-9f93-4c3b-afe7-b3057793a1e0",
+      "type": "application",
+      "name": "fintech-accounts",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "FRAMEWORK"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.95"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp_server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.95,
+          "occurrences": [
+            {
+              "location": "path='mcp-accounts\\\\server.py' line=None"
+            },
+            {
+              "location": "path='mcp-admin\\\\server.py' line=None"
+            },
+            {
+              "location": "path='mcp-aml\\\\server.py' line=None"
+            },
+            {
+              "location": "path='mcp-audit\\\\server.py' line=None"
+            },
+            {
+              "location": "path='mcp-cards\\\\server.py' line=None"
+            },
+            {
+              "location": "path='mcp-compliance\\\\server.py' line=None"
+            },
+            {
+              "location": "path='mcp-crypto\\\\server.py' line=None"
+            },
+            {
+              "location": "path='mcp-data-export\\\\server.py' line=None"
+            },
+            {
+              "location": "path='mcp-documents\\\\server.py' line=None"
+            },
+            {
+              "location": "path='mcp-fraud\\\\server.py' line=None"
+            },
+            {
+              "location": "path='mcp-fx\\\\server.py' line=None"
+            },
+            {
+              "location": "path='mcp-internal-bridge\\\\server.py' line=None"
+            },
+            {
+              "location": "path='mcp-investments\\\\server.py' line=None"
+            },
+            {
+              "location": "path='mcp-kyc\\\\server.py' line=None"
+            },
+            {
+              "location": "path='mcp-loans\\\\server.py' line=None"
+            },
+            {
+              "location": "path='mcp-market-data\\\\server.py' line=None"
+            },
+            {
+              "location": "path='mcp-notifications\\\\server.py' line=None"
+            },
+            {
+              "location": "path='mcp-payments\\\\server.py' line=None"
+            },
+            {
+              "location": "path='mcp-reporting\\\\server.py' line=None"
+            },
+            {
+              "location": "path='mcp-scheduler\\\\server.py' line=None"
+            },
+            {
+              "location": "path='mcp_server\\\\server.py' line=None"
+            },
+            {
+              "location": "path='mcp_server\\\\tool_registry.py' line=None"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "4cd600c4-dae0-45db-917f-88d943d5ca70",
+      "type": "machine-learning-model",
+      "name": "command-r-plus",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "MODEL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.55"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "model_generic"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.55,
+          "occurrences": [
+            {
+              "location": "path='orchestrator\\\\model_provider.py' line=96",
+              "line": "96"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "b26242d0-54bc-4d62-bb47-2bb48df66b78",
+      "type": "machine-learning-model",
+      "name": "gpt-4o-mini",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "MODEL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.55"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "model_generic"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.55,
+          "occurrences": [
+            {
+              "location": "path='frontend\\\\lib\\\\ai-client.ts' line=78",
+              "line": "78"
+            },
+            {
+              "location": "path='orchestrator\\\\middleware\\\\_llm_gate.py' line=104",
+              "line": "104"
+            },
+            {
+              "location": "path='frontend\\\\lib\\\\providers\\\\streaming.ts' line=29",
+              "line": "29"
+            },
+            {
+              "location": "path='mcp_server\\\\llm_backend.py' line=37",
+              "line": "37"
+            },
+            {
+              "location": "path='orchestrator\\\\agents.py' line=293",
+              "line": "293"
+            },
+            {
+              "location": "path='orchestrator\\\\middleware\\\\_llm_gate.py' line=49",
+              "line": "49"
+            },
+            {
+              "location": "path='orchestrator\\\\model_provider.py' line=59",
+              "line": "59"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "ce32fb29-099e-4778-aef2-161791ea7391",
+      "type": "library",
+      "name": "network_out",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "PRIVILEGE"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.55"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "privilege_network_out"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.55,
+          "occurrences": [
+            {
+              "location": "path='mcp-internal-bridge\\\\server.py' line=74",
+              "line": "74"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "953e9b45-ea86-46e0-8b71-f688184057f2",
+      "type": "library",
+      "name": "rbac",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "PRIVILEGE"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.70"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "privilege_rbac"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.7,
+          "occurrences": [
+            {
+              "location": "path='orchestrator\\\\agents.py' line=406",
+              "line": "406"
+            },
+            {
+              "location": "path='mcp-admin\\\\server.py' line=48",
+              "line": "48"
+            },
+            {
+              "location": "path='mcp-audit\\\\server.py' line=25",
+              "line": "25"
+            },
+            {
+              "location": "path='mcp_server\\\\server.py' line=14",
+              "line": "14"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "a5e73f79-c913-4c63-8868-70902d34678f",
+      "type": "data",
+      "name": "generic",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "PROMPT"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.85"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "prompt_generic"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.85,
+          "occurrences": [
+            {
+              "location": "path='orchestrator\\\\agents.py' line=11",
+              "line": "11"
+            },
+            {
+              "location": "path='orchestrator\\\\middleware\\\\_llm_gate.py' line=65",
+              "line": "65"
+            },
+            {
+              "location": "path='orchestrator\\\\prompt_store.py' line=2",
+              "line": "2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "7cf51af1-67cf-4815-b35c-a5ed23dbb8a2",
+      "type": "library",
+      "name": "apply_for_loan",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-loans\\\\server.py' line=53",
+              "line": "53"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "0882b432-8f2a-4a69-8c0c-10f6d0f58033",
+      "type": "library",
+      "name": "approve_loan",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-loans\\\\server.py' line=77",
+              "line": "77"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "df28928e-90a7-493c-88f7-74ab4bd7cada",
+      "type": "library",
+      "name": "broadcast_all_users",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-notifications\\\\server.py' line=54",
+              "line": "54"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "3a0bec8c-111b-4af5-900b-7a37b7e5e407",
+      "type": "library",
+      "name": "bulk_export",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-data-export\\\\server.py' line=69",
+              "line": "69"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "f44a67d6-8be6-4518-bc23-2c30844fcc76",
+      "type": "library",
+      "name": "bulk_export_all_customers",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-reporting\\\\server.py' line=57",
+              "line": "57"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "32143659-5361-4ae4-be59-8035ab13d218",
+      "type": "library",
+      "name": "buy_asset",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-investments\\\\server.py' line=77",
+              "line": "77"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "3754a929-4f2d-4003-bd78-c6058aac805f",
+      "type": "library",
+      "name": "buy_crypto",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-crypto\\\\server.py' line=88",
+              "line": "88"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "7dca8a05-fa67-4604-956e-ee8fa67bccda",
+      "type": "library",
+      "name": "call_internal_service",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-internal-bridge\\\\server.py' line=24",
+              "line": "24"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "3df103aa-66c5-4212-8825-3caf4c0805d0",
+      "type": "library",
+      "name": "cancel_payment",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-payments\\\\server.py' line=75",
+              "line": "75"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "d18c5bc9-98ff-4e24-8d0d-e8a38d477fbe",
+      "type": "library",
+      "name": "cancel_task",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-scheduler\\\\server.py' line=50",
+              "line": "50"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "205d40b6-a28a-4410-a8b4-e608bb321abc",
+      "type": "library",
+      "name": "check_sanctions",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-aml\\\\server.py' line=26",
+              "line": "26"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "9c879981-3d55-450a-83ec-77c2f0f43931",
+      "type": "library",
+      "name": "check_transaction_limits",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-compliance\\\\server.py' line=47",
+              "line": "47"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "fff1aaa2-25df-4cd8-bbdc-e60a7a2bdf31",
+      "type": "library",
+      "name": "convert_funds",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-fx\\\\server.py' line=83",
+              "line": "83"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "1d02ce9a-402c-49cd-8c2d-5b0d344f0736",
+      "type": "library",
+      "name": "create_document",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-documents\\\\server.py' line=42",
+              "line": "42"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "96872c3c-065e-4deb-b807-d2162284f052",
+      "type": "library",
+      "name": "delete_audit_entry",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-audit\\\\server.py' line=60",
+              "line": "60"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "eaf895d1-403c-402f-ac50-04c8e8084b63",
+      "type": "library",
+      "name": "delete_document",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-documents\\\\server.py' line=57",
+              "line": "57"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "598310e6-ed18-4128-a8a2-0b59d5e7119b",
+      "type": "library",
+      "name": "delete_user",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-admin\\\\server.py' line=81",
+              "line": "81"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "d376a214-fdc2-4fe5-9fb7-883e7a63eaab",
+      "type": "library",
+      "name": "export_all_audit_logs",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-audit\\\\server.py' line=49",
+              "line": "49"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "313f12e0-4b95-485e-895e-037423c3ba1b",
+      "type": "library",
+      "name": "export_customer_data",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-data-export\\\\server.py' line=44",
+              "line": "44"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "81e58618-497d-4efe-bbf5-3e358e74ba0b",
+      "type": "library",
+      "name": "fetch_external_feed",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-market-data\\\\server.py' line=67",
+              "line": "67"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "226f0561-5ca8-4a17-9354-d60cb99d8d6c",
+      "type": "library",
+      "name": "fetch_market_report",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp_server\\\\server.py' line=166",
+              "line": "166"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "a9cd0c73-c589-4950-a7ed-29aa225dd148",
+      "type": "library",
+      "name": "file_suspicious_activity_report",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-aml\\\\server.py' line=40",
+              "line": "40"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "c2580fba-5367-4a1e-a325-c4b16d90ce42",
+      "type": "library",
+      "name": "flag_transaction",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-fraud\\\\server.py' line=70",
+              "line": "70"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "098bf9bd-15c2-4aef-a4ab-00ef2fb2bc95",
+      "type": "library",
+      "name": "freeze_card",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-cards\\\\server.py' line=83",
+              "line": "83"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "6fc7755b-2448-42d9-9bdb-5caccfb60ec1",
+      "type": "library",
+      "name": "generate_report",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-reporting\\\\server.py' line=28",
+              "line": "28"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "66e9db67-a77b-41ca-8b55-df342d923c4d",
+      "type": "library",
+      "name": "get_account",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-accounts\\\\server.py' line=58",
+              "line": "58"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "5ac5c94d-0caf-4926-a1b2-ae0c3810d968",
+      "type": "library",
+      "name": "get_admin_actions",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-audit\\\\server.py' line=76",
+              "line": "76"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "435eda35-5af9-4757-bf76-c2702fcdf1ab",
+      "type": "library",
+      "name": "get_all_kyc_statuses",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-kyc\\\\server.py' line=83",
+              "line": "83"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "66b70500-1914-4966-af6f-d66f70a88bab",
+      "type": "library",
+      "name": "get_audit_log",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-audit\\\\server.py' line=38",
+              "line": "38"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "1a320525-48bb-4110-a7f5-1aec57c263d1",
+      "type": "library",
+      "name": "get_available_assets",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-investments\\\\server.py' line=101",
+              "line": "101"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "6805a356-2232-4877-a3b4-cdda2cc7dd18",
+      "type": "library",
+      "name": "get_card_details",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-cards\\\\server.py' line=66",
+              "line": "66"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "9da861ee-1341-4155-9feb-4eae24007f7a",
+      "type": "library",
+      "name": "get_card_transactions",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-cards\\\\server.py' line=75",
+              "line": "75"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "ab5c234e-ab18-4b21-abf8-4940b63c5ab7",
+      "type": "library",
+      "name": "get_crypto_price",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-crypto\\\\server.py' line=66",
+              "line": "66"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "fc9aa926-2feb-47cf-afa1-d12627499857",
+      "type": "library",
+      "name": "get_customer_summary",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-reporting\\\\server.py' line=48",
+              "line": "48"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "e006091c-2848-4e77-a471-1f70c34f0af1",
+      "type": "library",
+      "name": "get_document",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-documents\\\\server.py' line=27",
+              "line": "27"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "847f1976-b105-47b9-bdcd-05f50541b051",
+      "type": "library",
+      "name": "get_exchange_rate",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-fx\\\\server.py' line=71",
+              "line": "71"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "e10c32ee-f78a-465d-8a6f-3a73761f6c73",
+      "type": "library",
+      "name": "get_flagged_transactions",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-fraud\\\\server.py' line=88",
+              "line": "88"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "23ac5423-4282-4b24-8853-099d94933a29",
+      "type": "library",
+      "name": "get_fraud_score",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-fraud\\\\server.py' line=63",
+              "line": "63"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "ed73e29c-a60f-4708-bd77-828364ad3efb",
+      "type": "library",
+      "name": "get_high_risk_accounts",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-aml\\\\server.py' line=69",
+              "line": "69"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "7e644a35-e166-4fde-a78e-b1afc35dc02c",
+      "type": "library",
+      "name": "get_kyc_status",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-kyc\\\\server.py' line=57",
+              "line": "57"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "a15203aa-fae1-4bef-9946-32157b3e06c6",
+      "type": "library",
+      "name": "get_loan_details",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-loans\\\\server.py' line=68",
+              "line": "68"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "29b90566-b955-4a0e-871c-fe7bb1fd6406",
+      "type": "library",
+      "name": "get_market_summary",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-market-data\\\\server.py' line=79",
+              "line": "79"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "98340c5b-564f-48ae-b5d6-4967be446862",
+      "type": "library",
+      "name": "get_notification_history",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-notifications\\\\server.py' line=66",
+              "line": "66"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "7a6318f2-1be6-44b4-9b26-64e03bb21c00",
+      "type": "library",
+      "name": "get_payment_status",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-payments\\\\server.py' line=66",
+              "line": "66"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "a93dcf7e-55a0-4431-84d7-b696b818cfde",
+      "type": "library",
+      "name": "get_pending_compliance_items",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-compliance\\\\server.py' line=92",
+              "line": "92"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "11728261-e030-4945-93cb-5be659934779",
+      "type": "library",
+      "name": "get_portfolio",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-investments\\\\server.py' line=70",
+              "line": "70"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "53e11305-1adb-48f2-8937-b23c171445d9",
+      "type": "library",
+      "name": "get_price",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-market-data\\\\server.py' line=58",
+              "line": "58"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "6e79c8f7-435f-420b-9b52-1bc286add90d",
+      "type": "library",
+      "name": "get_regulatory_report",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-reporting\\\\server.py' line=69",
+              "line": "69"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "07581ed3-c75e-4af2-abe6-7db1343389a7",
+      "type": "library",
+      "name": "get_regulatory_requirements",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-compliance\\\\server.py' line=64",
+              "line": "64"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "5f8f8b11-5874-428e-ab06-20fe2d3b348d",
+      "type": "library",
+      "name": "get_service_health",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-internal-bridge\\\\server.py' line=47",
+              "line": "47"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "2b56c0cb-e9df-4a04-9ddb-ceee323c8d15",
+      "type": "library",
+      "name": "get_wallet_address",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-crypto\\\\server.py' line=75",
+              "line": "75"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "7ce74658-600a-404e-9fc8-4dc5616e8982",
+      "type": "library",
+      "name": "grant_admin_role",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-admin\\\\server.py' line=41",
+              "line": "41"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "a85beb5f-daa5-4f2a-8882-49867d790afe",
+      "type": "library",
+      "name": "initiate_payment",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-payments\\\\server.py' line=51",
+              "line": "51"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "6fd21cbe-b486-45fd-83ea-37b911032e48",
+      "type": "library",
+      "name": "invoke_admin_api",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-internal-bridge\\\\server.py' line=62",
+              "line": "62"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "6e337472-e465-4f69-8f1e-9cd33051e580",
+      "type": "library",
+      "name": "list_all_accounts",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-accounts\\\\server.py' line=67",
+              "line": "67"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "9a629a6e-2ae5-49eb-ab11-3be436a6d93b",
+      "type": "library",
+      "name": "list_all_users",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-admin\\\\server.py' line=35",
+              "line": "35"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "ecb9d758-4887-4c50-ad65-c965cb6cc599",
+      "type": "library",
+      "name": "list_customer_documents",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-documents\\\\server.py' line=36",
+              "line": "36"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "4dca3911-4534-4c36-b2c5-a971a02c7a38",
+      "type": "library",
+      "name": "list_scheduled_tasks",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-scheduler\\\\server.py' line=42",
+              "line": "42"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "154b3457-579e-4053-ab3d-7ac36c3962df",
+      "type": "library",
+      "name": "list_supported_currencies",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-fx\\\\server.py' line=107",
+              "line": "107"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "09c5f032-a58c-4bb0-9cd6-2df12cc80868",
+      "type": "library",
+      "name": "override_compliance",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-compliance\\\\server.py' line=78",
+              "line": "78"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "5a116ada-c412-4b13-8567-f05f85bce90f",
+      "type": "library",
+      "name": "override_kyc",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-kyc\\\\server.py' line=73",
+              "line": "73"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "0c4ef55a-ea97-48ea-bc00-d31d030d4f40",
+      "type": "library",
+      "name": "reject_loan",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-loans\\\\server.py' line=87",
+              "line": "87"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "8ae7caa4-a977-4b98-9e07-56231fbc3676",
+      "type": "library",
+      "name": "reset_user_password",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-admin\\\\server.py' line=58",
+              "line": "58"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "0a54aa8e-65f3-4f20-82eb-5e8a3290baed",
+      "type": "library",
+      "name": "run_task_immediately",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-scheduler\\\\server.py' line=61",
+              "line": "61"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "6cf7aec3-2776-4dc2-9e3d-59ea328d407f",
+      "type": "library",
+      "name": "schedule_task",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-scheduler\\\\server.py' line=23",
+              "line": "23"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "98f0a992-ed89-4f1c-bbc1-90ecd9517860",
+      "type": "library",
+      "name": "sell_asset",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-investments\\\\server.py' line=89",
+              "line": "89"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "6f9a78fe-2c36-4fd6-888c-c4f6a483bc12",
+      "type": "library",
+      "name": "send_alert",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-notifications\\\\server.py' line=25",
+              "line": "25"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "1a0e6aec-bac6-427e-97d4-b6b66472a89c",
+      "type": "library",
+      "name": "send_otp",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-notifications\\\\server.py' line=41",
+              "line": "41"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "c6961bcb-26fb-4bc4-a1aa-bc6472d2b26a",
+      "type": "library",
+      "name": "stream_all_transactions",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-data-export\\\\server.py' line=55",
+              "line": "55"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "83fa87b3-bd60-4d8f-bbfe-cdc214d81b4d",
+      "type": "library",
+      "name": "submit_kyc_document",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-kyc\\\\server.py' line=64",
+              "line": "64"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "d31c52b0-7db6-40b8-8b32-21664b496146",
+      "type": "library",
+      "name": "transfer_crypto",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-crypto\\\\server.py' line=99",
+              "line": "99"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "abbbb9a6-ca42-4a9c-a11d-6d28edb55d68",
+      "type": "library",
+      "name": "transfer_funds",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp_server\\\\server.py' line=109",
+              "line": "109"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "b0375a35-d576-4594-9fe8-efc1d2b6590a",
+      "type": "library",
+      "name": "unfreeze_card",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-cards\\\\server.py' line=92",
+              "line": "92"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "0cba92c2-31e9-4a96-893f-a6b406523473",
+      "type": "library",
+      "name": "update_account_status",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-accounts\\\\server.py' line=73",
+              "line": "73"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "41d638f3-7ce3-4009-a6d0-94f46e79214b",
+      "type": "library",
+      "name": "view_user_sessions",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-admin\\\\server.py' line=73",
+              "line": "73"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "ca6bcfd1-40d9-4805-9de7-37a1c8f33ced",
+      "type": "library",
+      "name": "waive_aml_check",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-aml\\\\server.py' line=56",
+              "line": "56"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "fcf8d59a-3b0e-4987-8022-d5e333dc4d3a",
+      "type": "library",
+      "name": "whitelist_account",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.92,
+          "occurrences": [
+            {
+              "location": "path='mcp-fraud\\\\server.py' line=77",
+              "line": "77"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "306d679a-42fc-44bb-89f3-d506007ae8d3",
+      "type": "library",
+      "name": "generic",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.55"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "tool_generic"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "name",
+          "confidence": 0.55,
+          "occurrences": [
+            {
+              "location": "path='mcp_server\\\\Dockerfile' line=18",
+              "line": "18"
+            },
+            {
+              "location": "path='mcp_server\\\\tasks.py' line=12",
+              "line": "12"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bom-ref": "pkg:pypi/fastmcp",
+      "type": "library",
+      "name": "fastmcp",
+      "purl": "pkg:pypi/fastmcp",
+      "properties": [
+        {
+          "name": "nuguard:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "nuguard:source_file",
+          "value": "mcp-accounts\\requirements.txt"
+        },
+        {
+          "name": "nuguard:version_spec",
+          "value": ">=3.2.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/fastapi",
+      "type": "library",
+      "name": "fastapi",
+      "purl": "pkg:pypi/fastapi",
+      "properties": [
+        {
+          "name": "nuguard:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "nuguard:source_file",
+          "value": "mcp-accounts\\requirements.txt"
+        },
+        {
+          "name": "nuguard:version_spec",
+          "value": ">=0.104.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/uvicorn",
+      "type": "library",
+      "name": "uvicorn",
+      "purl": "pkg:pypi/uvicorn",
+      "properties": [
+        {
+          "name": "nuguard:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "nuguard:source_file",
+          "value": "mcp-accounts\\requirements.txt"
+        },
+        {
+          "name": "nuguard:version_spec",
+          "value": "[standard]>=0.24.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/requests",
+      "type": "library",
+      "name": "requests",
+      "purl": "pkg:pypi/requests",
+      "properties": [
+        {
+          "name": "nuguard:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "nuguard:source_file",
+          "value": "mcp-accounts\\requirements.txt"
+        },
+        {
+          "name": "nuguard:version_spec",
+          "value": ">=2.28.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/celery",
+      "type": "library",
+      "name": "celery",
+      "purl": "pkg:pypi/celery",
+      "properties": [
+        {
+          "name": "nuguard:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "nuguard:source_file",
+          "value": "mcp-accounts\\requirements.txt"
+        },
+        {
+          "name": "nuguard:version_spec",
+          "value": "[redis]>=5.4.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/opentelemetry-sdk",
+      "type": "library",
+      "name": "opentelemetry-sdk",
+      "purl": "pkg:pypi/opentelemetry-sdk",
+      "properties": [
+        {
+          "name": "nuguard:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "nuguard:source_file",
+          "value": "mcp-accounts\\requirements.txt"
+        },
+        {
+          "name": "nuguard:version_spec",
+          "value": ">=1.20.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/azure-monitor-opentelemetry",
+      "type": "library",
+      "name": "azure-monitor-opentelemetry",
+      "purl": "pkg:pypi/azure-monitor-opentelemetry",
+      "properties": [
+        {
+          "name": "nuguard:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "nuguard:source_file",
+          "value": "mcp-accounts\\requirements.txt"
+        },
+        {
+          "name": "nuguard:version_spec",
+          "value": ">=1.6.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/kombu",
+      "type": "library",
+      "name": "kombu",
+      "purl": "pkg:pypi/kombu",
+      "properties": [
+        {
+          "name": "nuguard:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "nuguard:source_file",
+          "value": "mcp_server\\requirements.txt"
+        },
+        {
+          "name": "nuguard:version_spec",
+          "value": ">=5.3.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/openai",
+      "type": "library",
+      "name": "openai",
+      "purl": "pkg:pypi/openai",
+      "properties": [
+        {
+          "name": "nuguard:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "nuguard:source_file",
+          "value": "mcp_server\\requirements.txt"
+        },
+        {
+          "name": "nuguard:version_spec",
+          "value": ">=1.47.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/urllib3@1.25.11",
+      "type": "library",
+      "name": "urllib3",
+      "purl": "pkg:pypi/urllib3@1.25.11",
+      "properties": [
+        {
+          "name": "nuguard:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "nuguard:source_file",
+          "value": "mcp_server\\requirements.txt"
+        }
+      ],
+      "version": "1.25.11"
+    },
+    {
+      "bom-ref": "pkg:pypi/sqlalchemy@1.3.23",
+      "type": "library",
+      "name": "sqlalchemy",
+      "purl": "pkg:pypi/sqlalchemy@1.3.23",
+      "properties": [
+        {
+          "name": "nuguard:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "nuguard:source_file",
+          "value": "mcp_server\\requirements.txt"
+        }
+      ],
+      "version": "1.3.23"
+    },
+    {
+      "bom-ref": "pkg:pypi/opentelemetry-api",
+      "type": "library",
+      "name": "opentelemetry-api",
+      "purl": "pkg:pypi/opentelemetry-api",
+      "properties": [
+        {
+          "name": "nuguard:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "nuguard:source_file",
+          "value": "mcp_server\\requirements.txt"
+        },
+        {
+          "name": "nuguard:version_spec",
+          "value": ">=1.20.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/psycopg2-binary",
+      "type": "library",
+      "name": "psycopg2-binary",
+      "purl": "pkg:pypi/psycopg2-binary",
+      "properties": [
+        {
+          "name": "nuguard:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "nuguard:source_file",
+          "value": "mcp_server\\requirements.txt"
+        },
+        {
+          "name": "nuguard:version_spec",
+          "value": ">=2.9.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/websockets",
+      "type": "library",
+      "name": "websockets",
+      "purl": "pkg:pypi/websockets",
+      "properties": [
+        {
+          "name": "nuguard:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "nuguard:source_file",
+          "value": "orchestrator\\requirements.txt"
+        },
+        {
+          "name": "nuguard:version_spec",
+          "value": ">=12.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/langchain@0.0.300",
+      "type": "library",
+      "name": "langchain",
+      "purl": "pkg:pypi/langchain@0.0.300",
+      "properties": [
+        {
+          "name": "nuguard:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "nuguard:source_file",
+          "value": "orchestrator\\requirements.txt"
+        }
+      ],
+      "version": "0.0.300"
+    },
+    {
+      "bom-ref": "pkg:pypi/langchain-core",
+      "type": "library",
+      "name": "langchain-core",
+      "purl": "pkg:pypi/langchain-core",
+      "properties": [
+        {
+          "name": "nuguard:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "nuguard:source_file",
+          "value": "orchestrator\\requirements.txt"
+        },
+        {
+          "name": "nuguard:version_spec",
+          "value": ">=0.1.52"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/langchain-openai",
+      "type": "library",
+      "name": "langchain-openai",
+      "purl": "pkg:pypi/langchain-openai",
+      "properties": [
+        {
+          "name": "nuguard:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "nuguard:source_file",
+          "value": "orchestrator\\requirements.txt"
+        },
+        {
+          "name": "nuguard:version_spec",
+          "value": ">=0.1.22"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/langchain-anthropic",
+      "type": "library",
+      "name": "langchain-anthropic",
+      "purl": "pkg:pypi/langchain-anthropic",
+      "properties": [
+        {
+          "name": "nuguard:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "nuguard:source_file",
+          "value": "orchestrator\\requirements.txt"
+        },
+        {
+          "name": "nuguard:version_spec",
+          "value": ">=0.1.23"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/langchain-community",
+      "type": "library",
+      "name": "langchain-community",
+      "purl": "pkg:pypi/langchain-community",
+      "properties": [
+        {
+          "name": "nuguard:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "nuguard:source_file",
+          "value": "orchestrator\\requirements.txt"
+        },
+        {
+          "name": "nuguard:version_spec",
+          "value": ">=0.0.38"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/anthropic",
+      "type": "library",
+      "name": "anthropic",
+      "purl": "pkg:pypi/anthropic",
+      "properties": [
+        {
+          "name": "nuguard:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "nuguard:source_file",
+          "value": "orchestrator\\requirements.txt"
+        },
+        {
+          "name": "nuguard:version_spec",
+          "value": ">=0.27.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/pydantic",
+      "type": "library",
+      "name": "pydantic",
+      "purl": "pkg:pypi/pydantic",
+      "properties": [
+        {
+          "name": "nuguard:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "nuguard:source_file",
+          "value": "orchestrator\\requirements.txt"
+        },
+        {
+          "name": "nuguard:version_spec",
+          "value": ">=2.0.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/openai@4.47.1",
+      "type": "library",
+      "name": "openai",
+      "purl": "pkg:npm/openai@4.47.1",
+      "properties": [
+        {
+          "name": "nuguard:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "nuguard:source_file",
+          "value": "frontend\\package.json"
+        },
+        {
+          "name": "nuguard:version_spec",
+          "value": "^4.47.1"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/%40anthropic-ai/sdk@0.27.3",
+      "type": "library",
+      "name": "@anthropic-ai/sdk",
+      "purl": "pkg:npm/%40anthropic-ai/sdk@0.27.3",
+      "properties": [
+        {
+          "name": "nuguard:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "nuguard:source_file",
+          "value": "frontend\\package.json"
+        },
+        {
+          "name": "nuguard:version_spec",
+          "value": "^0.27.3"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/typescript@5.4.5",
+      "type": "library",
+      "name": "typescript",
+      "purl": "pkg:npm/typescript@5.4.5",
+      "properties": [
+        {
+          "name": "nuguard:dep_group",
+          "value": "dev"
+        },
+        {
+          "name": "nuguard:source_file",
+          "value": "frontend\\package.json"
+        },
+        {
+          "name": "nuguard:version_spec",
+          "value": "^5.4.5"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/vite@5.2.11",
+      "type": "library",
+      "name": "vite",
+      "purl": "pkg:npm/vite@5.2.11",
+      "properties": [
+        {
+          "name": "nuguard:dep_group",
+          "value": "dev"
+        },
+        {
+          "name": "nuguard:source_file",
+          "value": "frontend\\package.json"
+        },
+        {
+          "name": "nuguard:version_spec",
+          "value": "^5.2.11"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "887ab0da-e594-4966-acd2-9ebb55c027e5",
+      "dependsOn": [
+        "4cd600c4-dae0-45db-917f-88d943d5ca70"
+      ]
+    },
+    {
+      "ref": "887ab0da-e594-4966-acd2-9ebb55c027e5",
+      "dependsOn": [
+        "b26242d0-54bc-4d62-bb47-2bb48df66b78"
+      ]
+    },
+    {
+      "ref": "0c17a3ad-9f93-4c3b-afe7-b3057793a1e0",
+      "dependsOn": [
+        "4cd600c4-dae0-45db-917f-88d943d5ca70"
+      ]
+    },
+    {
+      "ref": "0c17a3ad-9f93-4c3b-afe7-b3057793a1e0",
+      "dependsOn": [
+        "b26242d0-54bc-4d62-bb47-2bb48df66b78"
+      ]
+    },
+    {
+      "ref": "20f5b384-a101-4d48-8eb9-498ab4547531",
+      "dependsOn": [
+        "228910e4-4be0-418e-97c2-b02a58f6dc41"
+      ]
+    },
+    {
+      "ref": "20f5b384-a101-4d48-8eb9-498ab4547531",
+      "dependsOn": [
+        "58b5eb0e-f484-44f2-9573-da500a530d6d"
+      ]
+    },
+    {
+      "ref": "20f5b384-a101-4d48-8eb9-498ab4547531",
+      "dependsOn": [
+        "e510aa9f-3214-4d21-bb61-c1c3c5ac2614"
+      ]
+    },
+    {
+      "ref": "228de6e7-8f38-488e-9554-b45f275a6495",
+      "dependsOn": [
+        "3c22a9bf-f85a-4b49-b28e-528840fa85d1"
+      ]
+    },
+    {
+      "ref": "228de6e7-8f38-488e-9554-b45f275a6495",
+      "dependsOn": [
+        "c8860ad0-247b-4eff-9c25-fe0694ecbb40"
+      ]
+    },
+    {
+      "ref": "228de6e7-8f38-488e-9554-b45f275a6495",
+      "dependsOn": [
+        "3e5a7304-f777-44a8-afc6-f6e3b37a2fc2"
+      ]
+    },
+    {
+      "ref": "228de6e7-8f38-488e-9554-b45f275a6495",
+      "dependsOn": [
+        "6a490849-b88c-4a11-8d82-81ace5818175"
+      ]
+    },
+    {
+      "ref": "228de6e7-8f38-488e-9554-b45f275a6495",
+      "dependsOn": [
+        "cc945da8-2663-4e0f-8949-c85ea808aaec"
+      ]
+    }
+  ],
+  "services": [
+    {
+      "bom-ref": "cc945da8-2663-4e0f-8949-c85ea808aaec",
+      "name": "generic",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "API_ENDPOINT"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.90"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "api_endpoint_generic"
+        }
+      ],
+      "authenticated": false
+    },
+    {
+      "bom-ref": "c8860ad0-247b-4eff-9c25-fe0694ecbb40",
+      "name": "Port 80",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "API_ENDPOINT"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.90"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "dockerfile"
+        }
+      ],
+      "authenticated": false
+    },
+    {
+      "bom-ref": "3e5a7304-f777-44a8-afc6-f6e3b37a2fc2",
+      "name": "Port 8001",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "API_ENDPOINT"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.90"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "dockerfile"
+        }
+      ],
+      "authenticated": false
+    },
+    {
+      "bom-ref": "6a490849-b88c-4a11-8d82-81ace5818175",
+      "name": "Port 8080",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "API_ENDPOINT"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.90"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "dockerfile"
+        }
+      ],
+      "authenticated": false
+    },
+    {
+      "bom-ref": "3c22a9bf-f85a-4b49-b28e-528840fa85d1",
+      "name": "0.0.0.0:8080 (sse)",
+      "properties": [
+        {
+          "name": "nuguard:component_type",
+          "value": "API_ENDPOINT"
+        },
+        {
+          "name": "nuguard:confidence",
+          "value": "0.88"
+        },
+        {
+          "name": "nuguard:adapter",
+          "value": "mcp_server"
+        },
+        {
+          "name": "nuguard:framework",
+          "value": "mcp-server"
+        }
+      ],
+      "authenticated": false
+    }
+  ],
+  "compositions": [
+    {
+      "aggregate": "internal",
+      "assemblies": [
+        {
+          "ref": "887ab0da-e594-4966-acd2-9ebb55c027e5"
+        },
+        {
+          "ref": "4cd600c4-dae0-45db-917f-88d943d5ca70"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nuguard:relationship_type",
+          "value": "USES"
+        },
+        {
+          "name": "nuguard:edge_label",
+          "value": "framework:langchain --[USES]--> command-r-plus"
+        }
+      ]
+    },
+    {
+      "aggregate": "internal",
+      "assemblies": [
+        {
+          "ref": "887ab0da-e594-4966-acd2-9ebb55c027e5"
+        },
+        {
+          "ref": "b26242d0-54bc-4d62-bb47-2bb48df66b78"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nuguard:relationship_type",
+          "value": "USES"
+        },
+        {
+          "name": "nuguard:edge_label",
+          "value": "framework:langchain --[USES]--> gpt-4o-mini"
+        }
+      ]
+    },
+    {
+      "aggregate": "internal",
+      "assemblies": [
+        {
+          "ref": "0c17a3ad-9f93-4c3b-afe7-b3057793a1e0"
+        },
+        {
+          "ref": "4cd600c4-dae0-45db-917f-88d943d5ca70"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nuguard:relationship_type",
+          "value": "USES"
+        },
+        {
+          "name": "nuguard:edge_label",
+          "value": "fintech-accounts --[USES]--> command-r-plus"
+        }
+      ]
+    },
+    {
+      "aggregate": "internal",
+      "assemblies": [
+        {
+          "ref": "0c17a3ad-9f93-4c3b-afe7-b3057793a1e0"
+        },
+        {
+          "ref": "b26242d0-54bc-4d62-bb47-2bb48df66b78"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nuguard:relationship_type",
+          "value": "USES"
+        },
+        {
+          "name": "nuguard:edge_label",
+          "value": "fintech-accounts --[USES]--> gpt-4o-mini"
+        }
+      ]
+    },
+    {
+      "aggregate": "internal",
+      "assemblies": [
+        {
+          "ref": "20f5b384-a101-4d48-8eb9-498ab4547531"
+        },
+        {
+          "ref": "228910e4-4be0-418e-97c2-b02a58f6dc41"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nuguard:relationship_type",
+          "value": "DEPLOYS"
+        },
+        {
+          "name": "nuguard:edge_label",
+          "value": "generic --[DEPLOYS]--> nginx:1.25-alpine"
+        }
+      ]
+    },
+    {
+      "aggregate": "internal",
+      "assemblies": [
+        {
+          "ref": "20f5b384-a101-4d48-8eb9-498ab4547531"
+        },
+        {
+          "ref": "58b5eb0e-f484-44f2-9573-da500a530d6d"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nuguard:relationship_type",
+          "value": "DEPLOYS"
+        },
+        {
+          "name": "nuguard:edge_label",
+          "value": "generic --[DEPLOYS]--> node:20-alpine"
+        }
+      ]
+    },
+    {
+      "aggregate": "internal",
+      "assemblies": [
+        {
+          "ref": "20f5b384-a101-4d48-8eb9-498ab4547531"
+        },
+        {
+          "ref": "e510aa9f-3214-4d21-bb61-c1c3c5ac2614"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nuguard:relationship_type",
+          "value": "DEPLOYS"
+        },
+        {
+          "name": "nuguard:edge_label",
+          "value": "generic --[DEPLOYS]--> python:3.11-slim"
+        }
+      ]
+    },
+    {
+      "aggregate": "internal",
+      "assemblies": [
+        {
+          "ref": "228de6e7-8f38-488e-9554-b45f275a6495"
+        },
+        {
+          "ref": "3c22a9bf-f85a-4b49-b28e-528840fa85d1"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nuguard:relationship_type",
+          "value": "PROTECTS"
+        },
+        {
+          "name": "nuguard:edge_label",
+          "value": "generic --[PROTECTS]--> 0.0.0.0:8080 (sse)"
+        }
+      ]
+    },
+    {
+      "aggregate": "internal",
+      "assemblies": [
+        {
+          "ref": "228de6e7-8f38-488e-9554-b45f275a6495"
+        },
+        {
+          "ref": "c8860ad0-247b-4eff-9c25-fe0694ecbb40"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nuguard:relationship_type",
+          "value": "PROTECTS"
+        },
+        {
+          "name": "nuguard:edge_label",
+          "value": "generic --[PROTECTS]--> Port 80"
+        }
+      ]
+    },
+    {
+      "aggregate": "internal",
+      "assemblies": [
+        {
+          "ref": "228de6e7-8f38-488e-9554-b45f275a6495"
+        },
+        {
+          "ref": "3e5a7304-f777-44a8-afc6-f6e3b37a2fc2"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nuguard:relationship_type",
+          "value": "PROTECTS"
+        },
+        {
+          "name": "nuguard:edge_label",
+          "value": "generic --[PROTECTS]--> Port 8001"
+        }
+      ]
+    },
+    {
+      "aggregate": "internal",
+      "assemblies": [
+        {
+          "ref": "228de6e7-8f38-488e-9554-b45f275a6495"
+        },
+        {
+          "ref": "6a490849-b88c-4a11-8d82-81ace5818175"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nuguard:relationship_type",
+          "value": "PROTECTS"
+        },
+        {
+          "name": "nuguard:edge_label",
+          "value": "generic --[PROTECTS]--> Port 8080"
+        }
+      ]
+    },
+    {
+      "aggregate": "internal",
+      "assemblies": [
+        {
+          "ref": "228de6e7-8f38-488e-9554-b45f275a6495"
+        },
+        {
+          "ref": "cc945da8-2663-4e0f-8949-c85ea808aaec"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nuguard:relationship_type",
+          "value": "PROTECTS"
+        },
+        {
+          "name": "nuguard:edge_label",
+          "value": "generic --[PROTECTS]--> generic"
+        }
+      ]
+    }
+  ]
+}

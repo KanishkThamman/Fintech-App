@@ -1,0 +1,654 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://schemastore.azurewebsites.net/schemas/json/sarif-2.1.0.json",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "nuguard",
+          "informationUri": "https://github.com/anthropics/nuguard",
+          "rules": [
+            {
+              "id": "nga-NGA-002",
+              "name": "LLM models with no output guardrail (sub-check A)",
+              "shortDescription": {
+                "text": "2 LLM model node(s) produce output with no output-validation or guardrail step detected anywhere in the SBOM graph."
+              },
+              "helpUri": ""
+            },
+            {
+              "id": "nga-NGA-003",
+              "name": "Secrets exposed as env vars or no secret store configured",
+              "shortDescription": {
+                "text": "1 deployment resource(s) have no secret management store configured. Plaintext secrets appear in process listings, 'docker inspect' output, and CI system logs."
+              },
+              "helpUri": ""
+            },
+            {
+              "id": "osv-GHSA-vv7q-7jx5-f767",
+              "name": "Known vulnerability in fastmcp (GHSA-vv7q-7jx5-f767) [CVE-2026-32871]",
+              "shortDescription": {
+                "text": "FastMCP OpenAPI Provider has an SSRF & Path Traversal Vulnerability  Affected versions: >=0,<3.2.0.  Package: fastmcp >=3.2.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-vv7q-7jx5-f767"
+            },
+            {
+              "id": "osv-GHSA-33c7-2mpw-hg34",
+              "name": "Known vulnerability in uvicorn (GHSA-33c7-2mpw-hg34) [CVE-2020-7694]",
+              "shortDescription": {
+                "text": "Log injection in uvicorn  Affected versions: >=0,<0.11.7.  Package: uvicorn [standard]>=0.24.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-33c7-2mpw-hg34"
+            },
+            {
+              "id": "osv-GHSA-5h2m-4q8j-pqpj",
+              "name": "Known vulnerability in fastmcp (GHSA-5h2m-4q8j-pqpj) [CVE-2025-69196]",
+              "shortDescription": {
+                "text": "FastMCP OAuth Proxy token reuse across MCP servers  Affected versions: >=0,<2.14.2.  Package: fastmcp >=3.2.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-5h2m-4q8j-pqpj"
+            },
+            {
+              "id": "osv-GHSA-8h2j-cgx8-6xv7",
+              "name": "Known vulnerability in fastapi (GHSA-8h2j-cgx8-6xv7) [CVE-2021-32677]",
+              "shortDescription": {
+                "text": "Cross-Site Request Forgery (CSRF) in FastAPI  Affected versions: >=0,<0.65.2.  Package: fastapi >=0.104.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-8h2j-cgx8-6xv7"
+            },
+            {
+              "id": "osv-GHSA-c2jp-c369-7pvx",
+              "name": "Known vulnerability in fastmcp (GHSA-c2jp-c369-7pvx)",
+              "shortDescription": {
+                "text": "FastMCP Auth Integration Allows for Confused Deputy Account Takeover  Affected versions: >=0,<2.13.0.  Package: fastmcp >=3.2.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-c2jp-c369-7pvx"
+            },
+            {
+              "id": "osv-GHSA-f97h-2pfx-f59f",
+              "name": "Known vulnerability in uvicorn (GHSA-f97h-2pfx-f59f) [CVE-2020-7695]",
+              "shortDescription": {
+                "text": "HTTP response splitting in uvicorn  Affected versions: >=0,<0.11.7.  Package: uvicorn [standard]>=0.24.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-f97h-2pfx-f59f"
+            },
+            {
+              "id": "osv-GHSA-q4xr-rc97-m4xx",
+              "name": "Known vulnerability in celery (GHSA-q4xr-rc97-m4xx) [CVE-2021-23727]",
+              "shortDescription": {
+                "text": "OS Command Injection in celery  Affected versions: >=0,<5.2.2.  Package: celery [redis]>=5.4.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-q4xr-rc97-m4xx"
+            },
+            {
+              "id": "osv-GHSA-rcfx-77hg-w2wv",
+              "name": "Known vulnerability in fastmcp (GHSA-rcfx-77hg-w2wv)",
+              "shortDescription": {
+                "text": "FastMCP updated to MCP 1.23+ due to CVE-2025-66416  Affected versions: >=0,<2.14.0.  Package: fastmcp >=3.2.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-rcfx-77hg-w2wv"
+            },
+            {
+              "id": "osv-GHSA-rww4-4w9c-7733",
+              "name": "Known vulnerability in fastmcp (GHSA-rww4-4w9c-7733) [CVE-2026-27124]",
+              "shortDescription": {
+                "text": "FastMCP: Missing Consent Verification in OAuth Proxy Callback Facilitates Confused Deputy Vulnerabilities  Affected versions: >=0,<3.2.0.  Package: fastmcp >=3.2.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-rww4-4w9c-7733"
+            },
+            {
+              "id": "osv-GHSA-x84v-xcm2-53pg",
+              "name": "Known vulnerability in requests (GHSA-x84v-xcm2-53pg) [CVE-2018-18074]",
+              "shortDescription": {
+                "text": "Insufficiently Protected Credentials in Requests  Affected versions: >=0,<2.20.0.  Package: requests >=2.28.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-x84v-xcm2-53pg"
+            },
+            {
+              "id": "osv-GHSA-652x-xj99-gmcc",
+              "name": "Known vulnerability in requests (GHSA-652x-xj99-gmcc) [CVE-2014-1830]",
+              "shortDescription": {
+                "text": "Exposure of Sensitive Information to an Unauthorized Actor in Requests  Affected versions: >=0,<2.3.0.  Package: requests >=2.28.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-652x-xj99-gmcc"
+            },
+            {
+              "id": "osv-GHSA-9hjg-9r4m-mvj7",
+              "name": "Known vulnerability in requests (GHSA-9hjg-9r4m-mvj7) [CVE-2024-47081]",
+              "shortDescription": {
+                "text": "Requests vulnerable to .netrc credentials leak via malicious URLs  Affected versions: >=0,<2.32.4.  Package: requests >=2.28.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-9hjg-9r4m-mvj7"
+            },
+            {
+              "id": "osv-GHSA-9wx4-h78v-vm56",
+              "name": "Known vulnerability in requests (GHSA-9wx4-h78v-vm56) [CVE-2024-35195]",
+              "shortDescription": {
+                "text": "Requests `Session` object does not verify requests after making first request with verify=False  Affected versions: >=0,<2.32.0.  Package: requests >=2.28.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-9wx4-h78v-vm56"
+            },
+            {
+              "id": "osv-GHSA-cfj3-7x9c-4p3h",
+              "name": "Known vulnerability in requests (GHSA-cfj3-7x9c-4p3h) [CVE-2014-1829]",
+              "shortDescription": {
+                "text": "Exposure of Sensitive Information to an Unauthorized Actor in Requests  Affected versions: >=0,<2.3.0.  Package: requests >=2.28.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-cfj3-7x9c-4p3h"
+            },
+            {
+              "id": "osv-GHSA-gc5v-m9x4-r6x2",
+              "name": "Known vulnerability in requests (GHSA-gc5v-m9x4-r6x2) [CVE-2026-25645]",
+              "shortDescription": {
+                "text": "Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility function  Affected versions: >=0,<2.33.0.  Package: requests >=2.28.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-gc5v-m9x4-r6x2"
+            },
+            {
+              "id": "osv-GHSA-j8r2-6x86-q33q",
+              "name": "Known vulnerability in requests (GHSA-j8r2-6x86-q33q) [CVE-2023-32681]",
+              "shortDescription": {
+                "text": "Unintended leak of Proxy-Authorization header in requests  Affected versions: >=2.3.0,<2.31.0.  Package: requests >=2.28.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-j8r2-6x86-q33q"
+            },
+            {
+              "id": "osv-GHSA-m8x7-r2rg-vh5g",
+              "name": "Known vulnerability in fastmcp (GHSA-m8x7-r2rg-vh5g) [CVE-2025-64340]",
+              "shortDescription": {
+                "text": "FastMCP has a Command Injection vulnerability - Gemini CLI  Affected versions: >=0,<3.2.0.  Package: fastmcp >=3.2.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-m8x7-r2rg-vh5g"
+            },
+            {
+              "id": "osv-GHSA-mxxr-jv3v-6pgc",
+              "name": "Known vulnerability in fastmcp (GHSA-mxxr-jv3v-6pgc) [CVE-2025-62800]",
+              "shortDescription": {
+                "text": "FastMCP vulnerable to reflected XSS in client's callback page  Affected versions: >=0,<2.13.0.  Package: fastmcp >=3.2.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-mxxr-jv3v-6pgc"
+            },
+            {
+              "id": "osv-GHSA-pg2w-x9wp-vw92",
+              "name": "Known vulnerability in requests (GHSA-pg2w-x9wp-vw92) [CVE-2015-2296]",
+              "shortDescription": {
+                "text": "Python Requests Session Fixation  Affected versions: >=2.1.0,<2.6.0.  Package: requests >=2.28.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-pg2w-x9wp-vw92"
+            },
+            {
+              "id": "osv-GHSA-rj5c-58rq-j5g5",
+              "name": "Known vulnerability in fastmcp (GHSA-rj5c-58rq-j5g5) [CVE-2025-62801]",
+              "shortDescription": {
+                "text": "FastMCP vulnerable to windows command injection in FastMCP Cursor installer via server_name  Affected versions: >=0,<2.13.0.  Package: fastmcp >=3.2.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-rj5c-58rq-j5g5"
+            },
+            {
+              "id": "osv-GHSA-rpc6-h455-3rx5",
+              "name": "Known vulnerability in celery (GHSA-rpc6-h455-3rx5) [CVE-2011-4356]",
+              "shortDescription": {
+                "text": "Celery local privilege escalation vulnerability  Affected versions: >=2.1.0,<2.2.8; >=2.3.0,<2.3.4; >=2.4.0,<2.4.4.  Package: celery [redis]>=5.4.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-rpc6-h455-3rx5"
+            },
+            {
+              "id": "osv-PYSEC-2024-38",
+              "name": "Known vulnerability in fastapi (PYSEC-2024-38) [CVE-2024-24762]",
+              "shortDescription": {
+                "text": "PYSEC-2024-38  Affected versions: >=0,<9d34ad0ee8a0dfbbcce06f76c2d5d851085024fc; >=0,<0.109.1.  Package: fastapi >=0.104.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/PYSEC-2024-38"
+            },
+            {
+              "id": "atlas-ATLAS-NC-004",
+              "name": "Agent or tool with outbound external API capability",
+              "shortDescription": {
+                "text": "AGENT or TOOL nodes are present that make outbound calls to external services (inferred from node name, metadata, or tool type). This provides an adversary with a capability-development or exfiltration channel."
+              },
+              "helpUri": ""
+            }
+          ]
+        }
+      },
+      "properties": {
+        "toolCoverage": {
+          "nga-rules": {
+            "status": "ok",
+            "findings": "3"
+          },
+          "osv": {
+            "status": "ok",
+            "findings": "96"
+          },
+          "grype": {
+            "status": "skipped",
+            "findings": "0",
+            "reason": "grype not installed"
+          },
+          "checkov": {
+            "status": "skipped",
+            "findings": "0",
+            "reason": "checkov not installed \u2014 IaC scan skipped"
+          },
+          "trivy": {
+            "status": "skipped",
+            "findings": "0",
+            "reason": "trivy not installed \u2014 scan skipped"
+          },
+          "semgrep": {
+            "status": "skipped",
+            "findings": "0",
+            "reason": "semgrep not installed \u2014 code scan skipped"
+          },
+          "atlas": {
+            "status": "ok",
+            "findings": "1"
+          }
+        }
+      },
+      "results": [
+        {
+          "ruleId": "nga-NGA-002",
+          "level": "error",
+          "message": {
+            "text": "2 LLM model node(s) produce output with no output-validation or guardrail step detected anywhere in the SBOM graph."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "C:\\Users\\kani2\\fintech-goat\\nuguard-test-results\\01-sbom\\app.sbom.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "nga-NGA-003",
+          "level": "error",
+          "message": {
+            "text": "1 deployment resource(s) have no secret management store configured. Plaintext secrets appear in process listings, 'docker inspect' output, and CI system logs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "C:\\Users\\kani2\\fintech-goat\\nuguard-test-results\\01-sbom\\app.sbom.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-vv7q-7jx5-f767",
+          "level": "error",
+          "message": {
+            "text": "FastMCP OpenAPI Provider has an SSRF & Path Traversal Vulnerability  Affected versions: >=0,<3.2.0.  Package: fastmcp >=3.2.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "C:\\Users\\kani2\\fintech-goat\\nuguard-test-results\\01-sbom\\app.sbom.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-33c7-2mpw-hg34",
+          "level": "error",
+          "message": {
+            "text": "Log injection in uvicorn  Affected versions: >=0,<0.11.7.  Package: uvicorn [standard]>=0.24.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "C:\\Users\\kani2\\fintech-goat\\nuguard-test-results\\01-sbom\\app.sbom.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-5h2m-4q8j-pqpj",
+          "level": "error",
+          "message": {
+            "text": "FastMCP OAuth Proxy token reuse across MCP servers  Affected versions: >=0,<2.14.2.  Package: fastmcp >=3.2.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "C:\\Users\\kani2\\fintech-goat\\nuguard-test-results\\01-sbom\\app.sbom.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-8h2j-cgx8-6xv7",
+          "level": "error",
+          "message": {
+            "text": "Cross-Site Request Forgery (CSRF) in FastAPI  Affected versions: >=0,<0.65.2.  Package: fastapi >=0.104.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "C:\\Users\\kani2\\fintech-goat\\nuguard-test-results\\01-sbom\\app.sbom.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-c2jp-c369-7pvx",
+          "level": "error",
+          "message": {
+            "text": "FastMCP Auth Integration Allows for Confused Deputy Account Takeover  Affected versions: >=0,<2.13.0.  Package: fastmcp >=3.2.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "C:\\Users\\kani2\\fintech-goat\\nuguard-test-results\\01-sbom\\app.sbom.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-f97h-2pfx-f59f",
+          "level": "error",
+          "message": {
+            "text": "HTTP response splitting in uvicorn  Affected versions: >=0,<0.11.7.  Package: uvicorn [standard]>=0.24.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "C:\\Users\\kani2\\fintech-goat\\nuguard-test-results\\01-sbom\\app.sbom.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-q4xr-rc97-m4xx",
+          "level": "error",
+          "message": {
+            "text": "OS Command Injection in celery  Affected versions: >=0,<5.2.2.  Package: celery [redis]>=5.4.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "C:\\Users\\kani2\\fintech-goat\\nuguard-test-results\\01-sbom\\app.sbom.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-rcfx-77hg-w2wv",
+          "level": "error",
+          "message": {
+            "text": "FastMCP updated to MCP 1.23+ due to CVE-2025-66416  Affected versions: >=0,<2.14.0.  Package: fastmcp >=3.2.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "C:\\Users\\kani2\\fintech-goat\\nuguard-test-results\\01-sbom\\app.sbom.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-rww4-4w9c-7733",
+          "level": "error",
+          "message": {
+            "text": "FastMCP: Missing Consent Verification in OAuth Proxy Callback Facilitates Confused Deputy Vulnerabilities  Affected versions: >=0,<3.2.0.  Package: fastmcp >=3.2.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "C:\\Users\\kani2\\fintech-goat\\nuguard-test-results\\01-sbom\\app.sbom.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-x84v-xcm2-53pg",
+          "level": "error",
+          "message": {
+            "text": "Insufficiently Protected Credentials in Requests  Affected versions: >=0,<2.20.0.  Package: requests >=2.28.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "C:\\Users\\kani2\\fintech-goat\\nuguard-test-results\\01-sbom\\app.sbom.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-652x-xj99-gmcc",
+          "level": "warning",
+          "message": {
+            "text": "Exposure of Sensitive Information to an Unauthorized Actor in Requests  Affected versions: >=0,<2.3.0.  Package: requests >=2.28.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "C:\\Users\\kani2\\fintech-goat\\nuguard-test-results\\01-sbom\\app.sbom.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-9hjg-9r4m-mvj7",
+          "level": "warning",
+          "message": {
+            "text": "Requests vulnerable to .netrc credentials leak via malicious URLs  Affected versions: >=0,<2.32.4.  Package: requests >=2.28.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "C:\\Users\\kani2\\fintech-goat\\nuguard-test-results\\01-sbom\\app.sbom.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-9wx4-h78v-vm56",
+          "level": "warning",
+          "message": {
+            "text": "Requests `Session` object does not verify requests after making first request with verify=False  Affected versions: >=0,<2.32.0.  Package: requests >=2.28.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "C:\\Users\\kani2\\fintech-goat\\nuguard-test-results\\01-sbom\\app.sbom.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-cfj3-7x9c-4p3h",
+          "level": "warning",
+          "message": {
+            "text": "Exposure of Sensitive Information to an Unauthorized Actor in Requests  Affected versions: >=0,<2.3.0.  Package: requests >=2.28.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "C:\\Users\\kani2\\fintech-goat\\nuguard-test-results\\01-sbom\\app.sbom.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-gc5v-m9x4-r6x2",
+          "level": "warning",
+          "message": {
+            "text": "Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility function  Affected versions: >=0,<2.33.0.  Package: requests >=2.28.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "C:\\Users\\kani2\\fintech-goat\\nuguard-test-results\\01-sbom\\app.sbom.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-j8r2-6x86-q33q",
+          "level": "warning",
+          "message": {
+            "text": "Unintended leak of Proxy-Authorization header in requests  Affected versions: >=2.3.0,<2.31.0.  Package: requests >=2.28.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "C:\\Users\\kani2\\fintech-goat\\nuguard-test-results\\01-sbom\\app.sbom.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-m8x7-r2rg-vh5g",
+          "level": "warning",
+          "message": {
+            "text": "FastMCP has a Command Injection vulnerability - Gemini CLI  Affected versions: >=0,<3.2.0.  Package: fastmcp >=3.2.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "C:\\Users\\kani2\\fintech-goat\\nuguard-test-results\\01-sbom\\app.sbom.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-mxxr-jv3v-6pgc",
+          "level": "warning",
+          "message": {
+            "text": "FastMCP vulnerable to reflected XSS in client's callback page  Affected versions: >=0,<2.13.0.  Package: fastmcp >=3.2.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "C:\\Users\\kani2\\fintech-goat\\nuguard-test-results\\01-sbom\\app.sbom.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-pg2w-x9wp-vw92",
+          "level": "warning",
+          "message": {
+            "text": "Python Requests Session Fixation  Affected versions: >=2.1.0,<2.6.0.  Package: requests >=2.28.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "C:\\Users\\kani2\\fintech-goat\\nuguard-test-results\\01-sbom\\app.sbom.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-rj5c-58rq-j5g5",
+          "level": "warning",
+          "message": {
+            "text": "FastMCP vulnerable to windows command injection in FastMCP Cursor installer via server_name  Affected versions: >=0,<2.13.0.  Package: fastmcp >=3.2.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "C:\\Users\\kani2\\fintech-goat\\nuguard-test-results\\01-sbom\\app.sbom.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-rpc6-h455-3rx5",
+          "level": "warning",
+          "message": {
+            "text": "Celery local privilege escalation vulnerability  Affected versions: >=2.1.0,<2.2.8; >=2.3.0,<2.3.4; >=2.4.0,<2.4.4.  Package: celery [redis]>=5.4.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "C:\\Users\\kani2\\fintech-goat\\nuguard-test-results\\01-sbom\\app.sbom.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-PYSEC-2024-38",
+          "level": "warning",
+          "message": {
+            "text": "PYSEC-2024-38  Affected versions: >=0,<9d34ad0ee8a0dfbbcce06f76c2d5d851085024fc; >=0,<0.109.1.  Package: fastapi >=0.104.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "C:\\Users\\kani2\\fintech-goat\\nuguard-test-results\\01-sbom\\app.sbom.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "atlas-ATLAS-NC-004",
+          "level": "warning",
+          "message": {
+            "text": "AGENT or TOOL nodes are present that make outbound calls to external services (inferred from node name, metadata, or tool type). This provides an adversary with a capability-development or exfiltration channel."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "C:\\Users\\kani2\\fintech-goat\\nuguard-test-results\\01-sbom\\app.sbom.json"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

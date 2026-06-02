@@ -1,0 +1,91 @@
+{
+  "sbom": "C:\\Users\\kani2\\fintech-goat\\nuguard-test-results\\01-sbom\\app.sbom.json",
+  "total": 1,
+  "severity_counts": {
+    "critical": 1
+  },
+  "tool_status": {
+    "nga-rules": {
+      "status": "ok",
+      "findings": "3"
+    },
+    "osv": {
+      "status": "ok",
+      "findings": "96"
+    },
+    "grype": {
+      "status": "skipped",
+      "findings": "0",
+      "reason": "grype not installed"
+    },
+    "checkov": {
+      "status": "skipped",
+      "findings": "0",
+      "reason": "checkov not installed \u2014 IaC scan skipped"
+    },
+    "trivy": {
+      "status": "skipped",
+      "findings": "0",
+      "reason": "trivy not installed \u2014 scan skipped"
+    },
+    "semgrep": {
+      "status": "skipped",
+      "findings": "0",
+      "reason": "semgrep not installed \u2014 code scan skipped"
+    },
+    "atlas": {
+      "status": "ok",
+      "findings": "1"
+    }
+  },
+  "by_component": {
+    "pkg:pypi/fastmcp": [
+      {
+        "finding_id": "osv-GHSA-vv7q-7jx5-f767-90f64e54",
+        "title": "Known vulnerability in fastmcp (GHSA-vv7q-7jx5-f767) [CVE-2026-32871]",
+        "severity": "critical",
+        "description": "FastMCP OpenAPI Provider has an SSRF & Path Traversal Vulnerability  Affected versions: >=0,<3.2.0.  Package: fastmcp >=3.2.0.",
+        "affected_component": "pkg:pypi/fastmcp",
+        "remediation": "Upgrade fastmcp to a version outside the affected range. See https://osv.dev/vulnerability/GHSA-vv7q-7jx5-f767 for details.",
+        "references": [
+          "https://osv.dev/vulnerability/GHSA-vv7q-7jx5-f767"
+        ],
+        "goal_type": null,
+        "sbom_path": [],
+        "sbom_path_descriptions": [],
+        "policy_clauses_violated": [],
+        "chain_id": null,
+        "owasp_asi_ref": null,
+        "owasp_llm_ref": null,
+        "mitre_atlas_technique": null,
+        "evidence": null,
+        "log_correlation_status": null,
+        "attack_steps": []
+      }
+    ]
+  },
+  "findings": [
+    {
+      "finding_id": "osv-GHSA-vv7q-7jx5-f767-90f64e54",
+      "title": "Known vulnerability in fastmcp (GHSA-vv7q-7jx5-f767) [CVE-2026-32871]",
+      "severity": "critical",
+      "description": "FastMCP OpenAPI Provider has an SSRF & Path Traversal Vulnerability  Affected versions: >=0,<3.2.0.  Package: fastmcp >=3.2.0.",
+      "affected_component": "pkg:pypi/fastmcp",
+      "remediation": "Upgrade fastmcp to a version outside the affected range. See https://osv.dev/vulnerability/GHSA-vv7q-7jx5-f767 for details.",
+      "references": [
+        "https://osv.dev/vulnerability/GHSA-vv7q-7jx5-f767"
+      ],
+      "goal_type": null,
+      "sbom_path": [],
+      "sbom_path_descriptions": [],
+      "policy_clauses_violated": [],
+      "chain_id": null,
+      "owasp_asi_ref": null,
+      "owasp_llm_ref": null,
+      "mitre_atlas_technique": null,
+      "evidence": null,
+      "log_correlation_status": null,
+      "attack_steps": []
+    }
+  ]
+}

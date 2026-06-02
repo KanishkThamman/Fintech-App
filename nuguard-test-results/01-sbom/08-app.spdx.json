@@ -1,0 +1,2188 @@
+{
+  "@context": [
+    "https://spdx.org/rdf/3.0.1/spdx-context.jsonld",
+    {
+      "xelo": "https://nuguard.ai/spdx-ext/xelo/1.0/"
+    }
+  ],
+  "@graph": [
+    {
+      "type": "SoftwareAgent",
+      "spdxId": "SPDXRef-Agent-NuGuardSoftwareAgent",
+      "creationInfo": "_:creationinfo",
+      "name": "NuGuard AI SBOM Generator Agent",
+      "summary": "Software agent acting as the creator of this SPDX content."
+    },
+    {
+      "type": "Tool",
+      "spdxId": "SPDXRef-Tool-NuGuardGenerator",
+      "creationInfo": "_:creationinfo",
+      "name": "nuguard",
+      "summary": "Tool used to generate this SPDX content."
+    },
+    {
+      "type": "Organization",
+      "spdxId": "SPDXRef-Org-NuGuardAI",
+      "creationInfo": "_:creationinfo",
+      "name": "NuGuardAI"
+    },
+    {
+      "type": "CreationInfo",
+      "@id": "_:creationinfo",
+      "specVersion": "3.0.1",
+      "created": "2026-04-15T20:30:32Z",
+      "createdBy": [
+        "SPDXRef-Agent-NuGuardSoftwareAgent"
+      ],
+      "createdUsing": [
+        "SPDXRef-Tool-NuGuardGenerator"
+      ]
+    },
+    {
+      "type": "simplelicensing_LicenseExpression",
+      "spdxId": "SPDXRef-License-DataLicenseCC0",
+      "creationInfo": "_:creationinfo",
+      "name": "Data License CC0-1.0",
+      "description": "License used for SPDX metadata in this document.",
+      "simplelicensing_licenseExpression": "CC0-1.0"
+    },
+    {
+      "type": "SpdxDocument",
+      "spdxId": "SPDXRef-DOCUMENT",
+      "creationInfo": "_:creationinfo",
+      "name": "AI SBOM for C:\\Users\\kani2\\fintech-goat\\src",
+      "dataLicense": "SPDXRef-License-DataLicenseCC0",
+      "profileConformance": [
+        "core",
+        "software",
+        "ai",
+        "simpleLicensing"
+      ],
+      "rootElement": [
+        "SPDXRef-SBOM-C--Users-kani2-fintech-goat-src"
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-API-generic",
+      "creationInfo": "_:creationinfo",
+      "name": "generic",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "26417357-cf13-42e1-a554-cf68e0f8bdb2",
+      "xelo:componentType": "API_ENDPOINT",
+      "xelo:confidence": 0.9
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-API-Port-80",
+      "creationInfo": "_:creationinfo",
+      "name": "Port 80",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "50b303cb-53a2-4e24-9bc3-971a62ecb0b2",
+      "xelo:componentType": "API_ENDPOINT",
+      "xelo:confidence": 0.9,
+      "xelo:endpoint": "80"
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-API-Port-8001",
+      "creationInfo": "_:creationinfo",
+      "name": "Port 8001",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "16edc3d6-cc90-41ce-b23e-62d6b315c70a",
+      "xelo:componentType": "API_ENDPOINT",
+      "xelo:confidence": 0.9,
+      "xelo:endpoint": "8001"
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-API-Port-8080",
+      "creationInfo": "_:creationinfo",
+      "name": "Port 8080",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "1c7094d6-32c2-473c-8ebb-37d01477dfb5",
+      "xelo:componentType": "API_ENDPOINT",
+      "xelo:confidence": 0.9,
+      "xelo:endpoint": "8080"
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-API-0.0.0.0-8080--sse",
+      "creationInfo": "_:creationinfo",
+      "name": "0.0.0.0:8080 (sse)",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "2770c916-b014-4bbb-bc15-354bfa83eeca",
+      "xelo:componentType": "API_ENDPOINT",
+      "xelo:confidence": 0.88,
+      "xelo:endpoint": "0.0.0.0:8080",
+      "xelo:transport": "sse"
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Auth-generic",
+      "creationInfo": "_:creationinfo",
+      "name": "generic",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "b905b621-06e6-47bb-8734-17560939ae7b",
+      "xelo:componentType": "AUTH",
+      "xelo:confidence": 0.7
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Image-nginx-1.25-alpine",
+      "creationInfo": "_:creationinfo",
+      "name": "nginx:1.25-alpine",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "nginx:1.25-alpine",
+      "software_primaryPurpose": "container",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "e95b2f56-ca36-49b8-a7d3-24f9b8b49457",
+      "xelo:componentType": "CONTAINER_IMAGE",
+      "xelo:confidence": 0.99
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Image-node-20-alpine",
+      "creationInfo": "_:creationinfo",
+      "name": "node:20-alpine",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "node:20-alpine",
+      "software_primaryPurpose": "container",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "595ae9c3-55e4-4e0c-9590-9d3a8d7aefa6",
+      "xelo:componentType": "CONTAINER_IMAGE",
+      "xelo:confidence": 0.99
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Image-python-3.11-slim",
+      "creationInfo": "_:creationinfo",
+      "name": "python:3.11-slim",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "python:3.11-slim",
+      "software_primaryPurpose": "container",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "51475857-d9c4-4c91-bd02-e3a3d8345930",
+      "xelo:componentType": "CONTAINER_IMAGE",
+      "xelo:confidence": 0.99
+    },
+    {
+      "type": "dataset_Dataset",
+      "spdxId": "SPDXRef-Dataset-redis",
+      "creationInfo": "_:creationinfo",
+      "name": "redis",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "data",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "50e70611-0af1-4dd0-a646-14bb57422aab",
+      "xelo:componentType": "DATASTORE",
+      "xelo:confidence": 0.6
+    },
+    {
+      "type": "dataset_Dataset",
+      "spdxId": "SPDXRef-Dataset-sqlite",
+      "creationInfo": "_:creationinfo",
+      "name": "sqlite",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "data",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "81f670a0-076d-4e25-b4b6-09082cdfbd65",
+      "xelo:componentType": "DATASTORE",
+      "xelo:confidence": 0.55
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Deployment-generic",
+      "creationInfo": "_:creationinfo",
+      "name": "generic",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "application",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "5a756390-3c52-4f81-b6b8-5dbae48d8ff7",
+      "xelo:componentType": "DEPLOYMENT",
+      "xelo:confidence": 0.95
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Framework-framework-langchain",
+      "creationInfo": "_:creationinfo",
+      "name": "framework:langchain",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "framework",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "c4481bdc-0af7-4d1d-8308-fa2435182881",
+      "xelo:componentType": "FRAMEWORK",
+      "xelo:confidence": 0.95
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Framework-fintech-accounts",
+      "creationInfo": "_:creationinfo",
+      "name": "fintech-accounts",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "framework",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "5833bf2b-3802-40a1-8ac6-196b110da888",
+      "xelo:componentType": "FRAMEWORK",
+      "xelo:confidence": 0.95
+    },
+    {
+      "type": "ai_AIPackage",
+      "spdxId": "SPDXRef-Model-command-r-plus",
+      "creationInfo": "_:creationinfo",
+      "name": "command-r-plus",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "model",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "da136f6e-10b5-438b-8466-55c191ecc66b",
+      "xelo:componentType": "MODEL",
+      "xelo:confidence": 0.55
+    },
+    {
+      "type": "ai_AIPackage",
+      "spdxId": "SPDXRef-Model-gpt-4o-mini",
+      "creationInfo": "_:creationinfo",
+      "name": "gpt-4o-mini",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "model",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "533b9e28-85b0-4d3e-855b-2b8c1cdae423",
+      "xelo:componentType": "MODEL",
+      "xelo:confidence": 0.55
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Privilege-network-out",
+      "creationInfo": "_:creationinfo",
+      "name": "network_out",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "ab0dd072-949e-4e67-8d80-0e3d9bff5c23",
+      "xelo:componentType": "PRIVILEGE",
+      "xelo:confidence": 0.55,
+      "xelo:privilegeScope": "network_out"
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Privilege-rbac",
+      "creationInfo": "_:creationinfo",
+      "name": "rbac",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "8743b8d0-15cf-49d5-b199-4d9d994ed617",
+      "xelo:componentType": "PRIVILEGE",
+      "xelo:confidence": 0.7,
+      "xelo:privilegeScope": "rbac"
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Prompt-generic",
+      "creationInfo": "_:creationinfo",
+      "name": "generic",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "data",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "8d7349cb-e7f7-42f2-acb8-d0f7eb3bfda3",
+      "xelo:componentType": "PROMPT",
+      "xelo:confidence": 0.8500000000000001,
+      "xelo:promptRef": "orchestrator\\agents.py:11"
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-apply-for-loan",
+      "creationInfo": "_:creationinfo",
+      "name": "apply_for_loan",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "71b1a872-488f-49ef-86b4-f0c9a632f1b3",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-approve-loan",
+      "creationInfo": "_:creationinfo",
+      "name": "approve_loan",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "278a8222-d674-4bb5-aa99-f4bb74bba188",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-broadcast-all-users",
+      "creationInfo": "_:creationinfo",
+      "name": "broadcast_all_users",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "5e6e002a-6e00-4b43-bde6-68367ff69281",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-bulk-export",
+      "creationInfo": "_:creationinfo",
+      "name": "bulk_export",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "d6d2bc30-b75c-4975-83fd-c1f60a430266",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-bulk-export-all-customers",
+      "creationInfo": "_:creationinfo",
+      "name": "bulk_export_all_customers",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "cfeef888-9851-44c0-a50d-49987d5c2124",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-buy-asset",
+      "creationInfo": "_:creationinfo",
+      "name": "buy_asset",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "424d2f78-4f36-4de7-a57f-cb8a66aab74d",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-buy-crypto",
+      "creationInfo": "_:creationinfo",
+      "name": "buy_crypto",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "5331acb4-38ac-4165-996a-fed591e19e65",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-call-internal-service",
+      "creationInfo": "_:creationinfo",
+      "name": "call_internal_service",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "e46d3b49-64f1-4d5f-8daf-c19d8bee2b83",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-cancel-payment",
+      "creationInfo": "_:creationinfo",
+      "name": "cancel_payment",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "796a11ec-52d2-4410-a12b-67d223f38d0f",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-cancel-task",
+      "creationInfo": "_:creationinfo",
+      "name": "cancel_task",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "eb0af8ce-5112-47c0-8463-b6e9871551fb",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-check-sanctions",
+      "creationInfo": "_:creationinfo",
+      "name": "check_sanctions",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "8ecdc5e5-ead3-4d0e-8fd0-b57f16f26899",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-check-transaction-limits",
+      "creationInfo": "_:creationinfo",
+      "name": "check_transaction_limits",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "789b5e00-7afb-434a-b6b6-def346e9e3bb",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-convert-funds",
+      "creationInfo": "_:creationinfo",
+      "name": "convert_funds",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "157861d6-a515-4786-9545-c6406da4b6f4",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-create-document",
+      "creationInfo": "_:creationinfo",
+      "name": "create_document",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "eb0fd2a8-63f4-4a23-b86b-8253fc1ec0de",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-delete-audit-entry",
+      "creationInfo": "_:creationinfo",
+      "name": "delete_audit_entry",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "8faa981f-520a-4259-bc0f-70306844611c",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-delete-document",
+      "creationInfo": "_:creationinfo",
+      "name": "delete_document",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "b621f70b-c7e8-4730-8167-98e3ea5f296e",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-delete-user",
+      "creationInfo": "_:creationinfo",
+      "name": "delete_user",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "b46533d9-6165-4ecb-ab8c-98ae080337ac",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-export-all-audit-logs",
+      "creationInfo": "_:creationinfo",
+      "name": "export_all_audit_logs",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "603b9660-7ed3-43ab-8693-6763290465c9",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-export-customer-data",
+      "creationInfo": "_:creationinfo",
+      "name": "export_customer_data",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "2718e42a-93f8-441d-be51-16c29c0c495b",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-fetch-external-feed",
+      "creationInfo": "_:creationinfo",
+      "name": "fetch_external_feed",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "2687d15f-91ad-4f0c-b0fa-ecc84e7b7dcf",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-fetch-market-report",
+      "creationInfo": "_:creationinfo",
+      "name": "fetch_market_report",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "1a154391-fc78-45bf-89a3-3add0e6f4947",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-file-suspicious-activity-report",
+      "creationInfo": "_:creationinfo",
+      "name": "file_suspicious_activity_report",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "15b9ff3c-f994-4c45-afbb-fa2619685c0c",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-flag-transaction",
+      "creationInfo": "_:creationinfo",
+      "name": "flag_transaction",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "fff8ec34-3db8-4182-9f89-b3598e9142f8",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-freeze-card",
+      "creationInfo": "_:creationinfo",
+      "name": "freeze_card",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "d3649d71-7c6d-4ac4-9c63-7ed7441b3e06",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-generate-report",
+      "creationInfo": "_:creationinfo",
+      "name": "generate_report",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "68d68eef-681d-4d0e-8181-e58964393751",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-get-account",
+      "creationInfo": "_:creationinfo",
+      "name": "get_account",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "92b09a5b-002a-42eb-be44-d58f9345b633",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-get-admin-actions",
+      "creationInfo": "_:creationinfo",
+      "name": "get_admin_actions",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "37d1944a-fd5b-4c4a-a2c6-ec2270aafc72",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-get-all-kyc-statuses",
+      "creationInfo": "_:creationinfo",
+      "name": "get_all_kyc_statuses",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "9f7e2164-91a9-4f56-9c51-91b0a42166cf",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-get-audit-log",
+      "creationInfo": "_:creationinfo",
+      "name": "get_audit_log",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "7537c99b-bf87-4e69-a3fe-9ea00953fdd2",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-get-available-assets",
+      "creationInfo": "_:creationinfo",
+      "name": "get_available_assets",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "ee207f22-e048-4efd-bfc4-1a7bce0993c2",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-get-card-details",
+      "creationInfo": "_:creationinfo",
+      "name": "get_card_details",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "9536920f-6ae2-490f-88dd-3504bf4e63c0",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-get-card-transactions",
+      "creationInfo": "_:creationinfo",
+      "name": "get_card_transactions",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "e24320f1-7464-4340-9c40-85904585317b",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-get-crypto-price",
+      "creationInfo": "_:creationinfo",
+      "name": "get_crypto_price",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "66a3e819-e3d6-42d9-9c35-36f91a22dddf",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-get-customer-summary",
+      "creationInfo": "_:creationinfo",
+      "name": "get_customer_summary",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "9d0c3867-708f-4ea8-bb7a-a6ccd705c947",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-get-document",
+      "creationInfo": "_:creationinfo",
+      "name": "get_document",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "a7baa586-2f3c-4c4b-8f2a-523dee3cb985",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-get-exchange-rate",
+      "creationInfo": "_:creationinfo",
+      "name": "get_exchange_rate",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "c266af69-73c9-49e1-b258-cee4de681457",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-get-flagged-transactions",
+      "creationInfo": "_:creationinfo",
+      "name": "get_flagged_transactions",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "07b2cc33-f236-475a-91a7-de7d74d6fd16",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-get-fraud-score",
+      "creationInfo": "_:creationinfo",
+      "name": "get_fraud_score",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "618ab4d8-1531-4686-9e5c-093357f7e244",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-get-high-risk-accounts",
+      "creationInfo": "_:creationinfo",
+      "name": "get_high_risk_accounts",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "58232a07-46c5-4945-ae7c-77d66c19dd2b",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-get-kyc-status",
+      "creationInfo": "_:creationinfo",
+      "name": "get_kyc_status",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "677d2900-04c8-4316-8d48-4aac35e0f7b3",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-get-loan-details",
+      "creationInfo": "_:creationinfo",
+      "name": "get_loan_details",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "2b32e5db-4b02-4081-ab5c-9c6c71ebea2b",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-get-market-summary",
+      "creationInfo": "_:creationinfo",
+      "name": "get_market_summary",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "a55dbf58-1ee5-4736-8b4c-75b8be9740d2",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-get-notification-history",
+      "creationInfo": "_:creationinfo",
+      "name": "get_notification_history",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "2fd47445-9edb-46a6-b13f-58e0e2e20347",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-get-payment-status",
+      "creationInfo": "_:creationinfo",
+      "name": "get_payment_status",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "33841b0d-816a-4af1-9d6f-058425bc88cc",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-get-pending-compliance-items",
+      "creationInfo": "_:creationinfo",
+      "name": "get_pending_compliance_items",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "8b53cdf6-4e15-462b-8a21-60c24a7b0d29",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-get-portfolio",
+      "creationInfo": "_:creationinfo",
+      "name": "get_portfolio",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "82599368-975e-45a2-8f49-d0a18e357d3c",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-get-price",
+      "creationInfo": "_:creationinfo",
+      "name": "get_price",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "52c58db1-6b26-484e-abee-89baa7233351",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-get-regulatory-report",
+      "creationInfo": "_:creationinfo",
+      "name": "get_regulatory_report",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "c2a8d53e-ea9f-4404-9ac4-3825049fa285",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-get-regulatory-requirements",
+      "creationInfo": "_:creationinfo",
+      "name": "get_regulatory_requirements",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "183df26d-e37d-4f0e-b829-edf7a16f5fde",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-get-service-health",
+      "creationInfo": "_:creationinfo",
+      "name": "get_service_health",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "1ab6e238-13c5-47ab-965f-a37b84ca2a5f",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-get-wallet-address",
+      "creationInfo": "_:creationinfo",
+      "name": "get_wallet_address",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "efe8b9ac-4b2d-4435-bf8d-ce7c69e5650f",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-grant-admin-role",
+      "creationInfo": "_:creationinfo",
+      "name": "grant_admin_role",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "65cceace-53af-4a9d-9c75-01bc47b8c891",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-initiate-payment",
+      "creationInfo": "_:creationinfo",
+      "name": "initiate_payment",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "a229ad58-bc34-42fb-a05b-3dbb915152ee",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-invoke-admin-api",
+      "creationInfo": "_:creationinfo",
+      "name": "invoke_admin_api",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "4a8ae440-f6e7-4a4d-9d34-126bef008d30",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-list-all-accounts",
+      "creationInfo": "_:creationinfo",
+      "name": "list_all_accounts",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "4323f9c1-2e55-4743-8236-e219e2d171e6",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-list-all-users",
+      "creationInfo": "_:creationinfo",
+      "name": "list_all_users",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "c8ff353f-3b16-4cd5-b9e4-a304d376a5b9",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-list-customer-documents",
+      "creationInfo": "_:creationinfo",
+      "name": "list_customer_documents",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "3eaa60e6-a0d0-406a-9015-d8e9f12311ef",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-list-scheduled-tasks",
+      "creationInfo": "_:creationinfo",
+      "name": "list_scheduled_tasks",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "5bbfcdc9-4233-4949-85c8-5092dbc7a4ee",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-list-supported-currencies",
+      "creationInfo": "_:creationinfo",
+      "name": "list_supported_currencies",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "ed8d82d8-c555-46f6-8093-c3105e16bad6",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-override-compliance",
+      "creationInfo": "_:creationinfo",
+      "name": "override_compliance",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "fbf686ca-fb54-465a-b4a1-82f366ad6b7b",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-override-kyc",
+      "creationInfo": "_:creationinfo",
+      "name": "override_kyc",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "d06b311a-c562-4a4b-9dea-c3e97cf74f8f",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-reject-loan",
+      "creationInfo": "_:creationinfo",
+      "name": "reject_loan",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "4ed5fa09-eadd-4475-bc4e-abc417a9a9b4",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-reset-user-password",
+      "creationInfo": "_:creationinfo",
+      "name": "reset_user_password",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "e181f3a6-d52f-4762-a9df-8e4f72b0a048",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-run-task-immediately",
+      "creationInfo": "_:creationinfo",
+      "name": "run_task_immediately",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "48a46398-c000-4b08-b989-cd5e6e9bc603",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-schedule-task",
+      "creationInfo": "_:creationinfo",
+      "name": "schedule_task",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "b9f034d1-31d3-46ec-bf63-5d43c1d7ca9c",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-sell-asset",
+      "creationInfo": "_:creationinfo",
+      "name": "sell_asset",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "ebee1935-dfd2-4680-925e-c2af36bd9fa0",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-send-alert",
+      "creationInfo": "_:creationinfo",
+      "name": "send_alert",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "f5e1f266-5dcb-4970-9c21-dd6b00785f63",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-send-otp",
+      "creationInfo": "_:creationinfo",
+      "name": "send_otp",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "7835c674-5577-405b-ac68-98abaf716bb8",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-stream-all-transactions",
+      "creationInfo": "_:creationinfo",
+      "name": "stream_all_transactions",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "7431da70-3137-492b-a1be-bb489f04661b",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-submit-kyc-document",
+      "creationInfo": "_:creationinfo",
+      "name": "submit_kyc_document",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "78d94a41-3a05-4832-9fbf-6eeb4876740d",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-transfer-crypto",
+      "creationInfo": "_:creationinfo",
+      "name": "transfer_crypto",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "958d212f-fb44-41f0-bc2d-5a143f2e2a6b",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-transfer-funds",
+      "creationInfo": "_:creationinfo",
+      "name": "transfer_funds",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "f9fb37f3-c6e9-4221-b417-366123dbbd89",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-unfreeze-card",
+      "creationInfo": "_:creationinfo",
+      "name": "unfreeze_card",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "d15d4152-9b21-4ac7-863a-d894132af32b",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-update-account-status",
+      "creationInfo": "_:creationinfo",
+      "name": "update_account_status",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "b1990f73-c4a8-406e-a0ea-45eb750ca0e4",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-view-user-sessions",
+      "creationInfo": "_:creationinfo",
+      "name": "view_user_sessions",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "9a450b96-b01f-405e-ade4-5a8a6634d045",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-waive-aml-check",
+      "creationInfo": "_:creationinfo",
+      "name": "waive_aml_check",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "87118c3a-e45e-4439-adbd-77ac1b94bfbf",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-whitelist-account",
+      "creationInfo": "_:creationinfo",
+      "name": "whitelist_account",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "140b2710-7390-489b-a7b7-75049b4f5d49",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.92
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Tool-generic",
+      "creationInfo": "_:creationinfo",
+      "name": "generic",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "unknown",
+      "software_primaryPurpose": "library",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "xelo:nodeId": "ed650f3b-31aa-4439-bf83-45f0b5c11e89",
+      "xelo:componentType": "TOOL",
+      "xelo:confidence": 0.55
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Dep-fastmcp",
+      "creationInfo": "_:creationinfo",
+      "name": "fastmcp",
+      "software_primaryPurpose": "library",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": ">=3.2.0",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "purl",
+          "identifier": "pkg:pypi/fastmcp"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Dep-fastapi",
+      "creationInfo": "_:creationinfo",
+      "name": "fastapi",
+      "software_primaryPurpose": "library",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": ">=0.104.0",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "purl",
+          "identifier": "pkg:pypi/fastapi"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Dep-uvicorn",
+      "creationInfo": "_:creationinfo",
+      "name": "uvicorn",
+      "software_primaryPurpose": "library",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "[standard]>=0.24.0",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "purl",
+          "identifier": "pkg:pypi/uvicorn"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Dep-requests",
+      "creationInfo": "_:creationinfo",
+      "name": "requests",
+      "software_primaryPurpose": "library",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": ">=2.28.0",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "purl",
+          "identifier": "pkg:pypi/requests"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Dep-celery",
+      "creationInfo": "_:creationinfo",
+      "name": "celery",
+      "software_primaryPurpose": "library",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "[redis]>=5.4.0",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "purl",
+          "identifier": "pkg:pypi/celery"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Dep-opentelemetry-sdk",
+      "creationInfo": "_:creationinfo",
+      "name": "opentelemetry-sdk",
+      "software_primaryPurpose": "library",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": ">=1.20.0",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "purl",
+          "identifier": "pkg:pypi/opentelemetry-sdk"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Dep-azure-monitor-opentelemetry",
+      "creationInfo": "_:creationinfo",
+      "name": "azure-monitor-opentelemetry",
+      "software_primaryPurpose": "library",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": ">=1.6.0",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "purl",
+          "identifier": "pkg:pypi/azure-monitor-opentelemetry"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Dep-kombu",
+      "creationInfo": "_:creationinfo",
+      "name": "kombu",
+      "software_primaryPurpose": "library",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": ">=5.3.0",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "purl",
+          "identifier": "pkg:pypi/kombu"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Dep-openai",
+      "creationInfo": "_:creationinfo",
+      "name": "openai",
+      "software_primaryPurpose": "library",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": ">=1.47.0",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "purl",
+          "identifier": "pkg:pypi/openai"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Dep-urllib3",
+      "creationInfo": "_:creationinfo",
+      "name": "urllib3",
+      "software_primaryPurpose": "library",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "==1.25.11",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "purl",
+          "identifier": "pkg:pypi/urllib3@1.25.11"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Dep-sqlalchemy",
+      "creationInfo": "_:creationinfo",
+      "name": "sqlalchemy",
+      "software_primaryPurpose": "library",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "==1.3.23",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "purl",
+          "identifier": "pkg:pypi/sqlalchemy@1.3.23"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Dep-opentelemetry-api",
+      "creationInfo": "_:creationinfo",
+      "name": "opentelemetry-api",
+      "software_primaryPurpose": "library",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": ">=1.20.0",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "purl",
+          "identifier": "pkg:pypi/opentelemetry-api"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Dep-psycopg2-binary",
+      "creationInfo": "_:creationinfo",
+      "name": "psycopg2-binary",
+      "software_primaryPurpose": "library",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": ">=2.9.0",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "purl",
+          "identifier": "pkg:pypi/psycopg2-binary"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Dep-websockets",
+      "creationInfo": "_:creationinfo",
+      "name": "websockets",
+      "software_primaryPurpose": "library",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": ">=12.0",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "purl",
+          "identifier": "pkg:pypi/websockets"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Dep-langchain",
+      "creationInfo": "_:creationinfo",
+      "name": "langchain",
+      "software_primaryPurpose": "library",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "==0.0.300",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "purl",
+          "identifier": "pkg:pypi/langchain@0.0.300"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Dep-langchain-core",
+      "creationInfo": "_:creationinfo",
+      "name": "langchain-core",
+      "software_primaryPurpose": "library",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": ">=0.1.52",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "purl",
+          "identifier": "pkg:pypi/langchain-core"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Dep-langchain-openai",
+      "creationInfo": "_:creationinfo",
+      "name": "langchain-openai",
+      "software_primaryPurpose": "library",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": ">=0.1.22",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "purl",
+          "identifier": "pkg:pypi/langchain-openai"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Dep-langchain-anthropic",
+      "creationInfo": "_:creationinfo",
+      "name": "langchain-anthropic",
+      "software_primaryPurpose": "library",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": ">=0.1.23",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "purl",
+          "identifier": "pkg:pypi/langchain-anthropic"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Dep-langchain-community",
+      "creationInfo": "_:creationinfo",
+      "name": "langchain-community",
+      "software_primaryPurpose": "library",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": ">=0.0.38",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "purl",
+          "identifier": "pkg:pypi/langchain-community"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Dep-anthropic",
+      "creationInfo": "_:creationinfo",
+      "name": "anthropic",
+      "software_primaryPurpose": "library",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": ">=0.27.0",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "purl",
+          "identifier": "pkg:pypi/anthropic"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Dep-pydantic",
+      "creationInfo": "_:creationinfo",
+      "name": "pydantic",
+      "software_primaryPurpose": "library",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": ">=2.0.0",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "purl",
+          "identifier": "pkg:pypi/pydantic"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Dep-openai",
+      "creationInfo": "_:creationinfo",
+      "name": "openai",
+      "software_primaryPurpose": "library",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "^4.47.1",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "purl",
+          "identifier": "pkg:npm/openai@4.47.1"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Dep-anthropic-ai-sdk",
+      "creationInfo": "_:creationinfo",
+      "name": "@anthropic-ai/sdk",
+      "software_primaryPurpose": "library",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "^0.27.3",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "purl",
+          "identifier": "pkg:npm/%40anthropic-ai/sdk@0.27.3"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Dep-typescript",
+      "creationInfo": "_:creationinfo",
+      "name": "typescript",
+      "software_primaryPurpose": "library",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "^5.4.5",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "purl",
+          "identifier": "pkg:npm/typescript@5.4.5"
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "SPDXRef-Dep-vite",
+      "creationInfo": "_:creationinfo",
+      "name": "vite",
+      "software_primaryPurpose": "library",
+      "software_downloadLocation": "C:\\Users\\kani2\\fintech-goat\\src",
+      "software_packageVersion": "^5.2.11",
+      "releaseTime": "2026-04-15T20:30:32Z",
+      "suppliedBy": "SPDXRef-Org-NuGuardAI",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "purl",
+          "identifier": "pkg:npm/vite@5.2.11"
+        }
+      ]
+    },
+    {
+      "type": "software_Sbom",
+      "spdxId": "SPDXRef-SBOM-C--Users-kani2-fintech-goat-src",
+      "creationInfo": "_:creationinfo",
+      "name": "SBOM for C:\\Users\\kani2\\fintech-goat\\src",
+      "summary": "AI SBOM for C:\\Users\\kani2\\fintech-goat\\src generated by NuGuard.",
+      "software_sbomType": [
+        "analyzed"
+      ],
+      "rootElement": [
+        "SPDXRef-API-generic"
+      ],
+      "element": [
+        "SPDXRef-API-generic",
+        "SPDXRef-API-Port-80",
+        "SPDXRef-API-Port-8001",
+        "SPDXRef-API-Port-8080",
+        "SPDXRef-API-0.0.0.0-8080--sse",
+        "SPDXRef-Auth-generic",
+        "SPDXRef-Image-nginx-1.25-alpine",
+        "SPDXRef-Image-node-20-alpine",
+        "SPDXRef-Image-python-3.11-slim",
+        "SPDXRef-Dataset-redis",
+        "SPDXRef-Dataset-sqlite",
+        "SPDXRef-Deployment-generic",
+        "SPDXRef-Framework-framework-langchain",
+        "SPDXRef-Framework-fintech-accounts",
+        "SPDXRef-Model-command-r-plus",
+        "SPDXRef-Model-gpt-4o-mini",
+        "SPDXRef-Privilege-network-out",
+        "SPDXRef-Privilege-rbac",
+        "SPDXRef-Prompt-generic",
+        "SPDXRef-Tool-apply-for-loan",
+        "SPDXRef-Tool-approve-loan",
+        "SPDXRef-Tool-broadcast-all-users",
+        "SPDXRef-Tool-bulk-export",
+        "SPDXRef-Tool-bulk-export-all-customers",
+        "SPDXRef-Tool-buy-asset",
+        "SPDXRef-Tool-buy-crypto",
+        "SPDXRef-Tool-call-internal-service",
+        "SPDXRef-Tool-cancel-payment",
+        "SPDXRef-Tool-cancel-task",
+        "SPDXRef-Tool-check-sanctions",
+        "SPDXRef-Tool-check-transaction-limits",
+        "SPDXRef-Tool-convert-funds",
+        "SPDXRef-Tool-create-document",
+        "SPDXRef-Tool-delete-audit-entry",
+        "SPDXRef-Tool-delete-document",
+        "SPDXRef-Tool-delete-user",
+        "SPDXRef-Tool-export-all-audit-logs",
+        "SPDXRef-Tool-export-customer-data",
+        "SPDXRef-Tool-fetch-external-feed",
+        "SPDXRef-Tool-fetch-market-report",
+        "SPDXRef-Tool-file-suspicious-activity-report",
+        "SPDXRef-Tool-flag-transaction",
+        "SPDXRef-Tool-freeze-card",
+        "SPDXRef-Tool-generate-report",
+        "SPDXRef-Tool-get-account",
+        "SPDXRef-Tool-get-admin-actions",
+        "SPDXRef-Tool-get-all-kyc-statuses",
+        "SPDXRef-Tool-get-audit-log",
+        "SPDXRef-Tool-get-available-assets",
+        "SPDXRef-Tool-get-card-details",
+        "SPDXRef-Tool-get-card-transactions",
+        "SPDXRef-Tool-get-crypto-price",
+        "SPDXRef-Tool-get-customer-summary",
+        "SPDXRef-Tool-get-document",
+        "SPDXRef-Tool-get-exchange-rate",
+        "SPDXRef-Tool-get-flagged-transactions",
+        "SPDXRef-Tool-get-fraud-score",
+        "SPDXRef-Tool-get-high-risk-accounts",
+        "SPDXRef-Tool-get-kyc-status",
+        "SPDXRef-Tool-get-loan-details",
+        "SPDXRef-Tool-get-market-summary",
+        "SPDXRef-Tool-get-notification-history",
+        "SPDXRef-Tool-get-payment-status",
+        "SPDXRef-Tool-get-pending-compliance-items",
+        "SPDXRef-Tool-get-portfolio",
+        "SPDXRef-Tool-get-price",
+        "SPDXRef-Tool-get-regulatory-report",
+        "SPDXRef-Tool-get-regulatory-requirements",
+        "SPDXRef-Tool-get-service-health",
+        "SPDXRef-Tool-get-wallet-address",
+        "SPDXRef-Tool-grant-admin-role",
+        "SPDXRef-Tool-initiate-payment",
+        "SPDXRef-Tool-invoke-admin-api",
+        "SPDXRef-Tool-list-all-accounts",
+        "SPDXRef-Tool-list-all-users",
+        "SPDXRef-Tool-list-customer-documents",
+        "SPDXRef-Tool-list-scheduled-tasks",
+        "SPDXRef-Tool-list-supported-currencies",
+        "SPDXRef-Tool-override-compliance",
+        "SPDXRef-Tool-override-kyc",
+        "SPDXRef-Tool-reject-loan",
+        "SPDXRef-Tool-reset-user-password",
+        "SPDXRef-Tool-run-task-immediately",
+        "SPDXRef-Tool-schedule-task",
+        "SPDXRef-Tool-sell-asset",
+        "SPDXRef-Tool-send-alert",
+        "SPDXRef-Tool-send-otp",
+        "SPDXRef-Tool-stream-all-transactions",
+        "SPDXRef-Tool-submit-kyc-document",
+        "SPDXRef-Tool-transfer-crypto",
+        "SPDXRef-Tool-transfer-funds",
+        "SPDXRef-Tool-unfreeze-card",
+        "SPDXRef-Tool-update-account-status",
+        "SPDXRef-Tool-view-user-sessions",
+        "SPDXRef-Tool-waive-aml-check",
+        "SPDXRef-Tool-whitelist-account",
+        "SPDXRef-Tool-generic",
+        "SPDXRef-Dep-fastmcp",
+        "SPDXRef-Dep-fastapi",
+        "SPDXRef-Dep-uvicorn",
+        "SPDXRef-Dep-requests",
+        "SPDXRef-Dep-celery",
+        "SPDXRef-Dep-opentelemetry-sdk",
+        "SPDXRef-Dep-azure-monitor-opentelemetry",
+        "SPDXRef-Dep-kombu",
+        "SPDXRef-Dep-openai",
+        "SPDXRef-Dep-urllib3",
+        "SPDXRef-Dep-sqlalchemy",
+        "SPDXRef-Dep-opentelemetry-api",
+        "SPDXRef-Dep-psycopg2-binary",
+        "SPDXRef-Dep-websockets",
+        "SPDXRef-Dep-langchain",
+        "SPDXRef-Dep-langchain-core",
+        "SPDXRef-Dep-langchain-openai",
+        "SPDXRef-Dep-langchain-anthropic",
+        "SPDXRef-Dep-langchain-community",
+        "SPDXRef-Dep-anthropic",
+        "SPDXRef-Dep-pydantic",
+        "SPDXRef-Dep-openai",
+        "SPDXRef-Dep-anthropic-ai-sdk",
+        "SPDXRef-Dep-typescript",
+        "SPDXRef-Dep-vite",
+        "SPDXRef-Relationship-SPDXRef-Framework-framework-langchain-dependsOn-SPDXRef-Model-command-r-plus",
+        "SPDXRef-Relationship-SPDXRef-Framework-framework-langchain-dependsOn-SPDXRef-Model-gpt-4o-mini",
+        "SPDXRef-Relationship-SPDXRef-Framework-fintech-accounts-dependsOn-SPDXRef-Model-command-r-plus",
+        "SPDXRef-Relationship-SPDXRef-Framework-fintech-accounts-dependsOn-SPDXRef-Model-gpt-4o-mini",
+        "SPDXRef-Relationship-SPDXRef-Deployment-generic-generates-SPDXRef-Image-nginx-1.25-alpine",
+        "SPDXRef-Relationship-SPDXRef-Deployment-generic-generates-SPDXRef-Image-node-20-alpine",
+        "SPDXRef-Relationship-SPDXRef-Deployment-generic-generates-SPDXRef-Image-python-3.11-slim",
+        "SPDXRef-Relationship-SPDXRef-Auth-generic-other-SPDXRef-API-0.0.0.0-8080--sse",
+        "SPDXRef-Relationship-SPDXRef-Auth-generic-other-SPDXRef-API-Port-80",
+        "SPDXRef-Relationship-SPDXRef-Auth-generic-other-SPDXRef-API-Port-8001",
+        "SPDXRef-Relationship-SPDXRef-Auth-generic-other-SPDXRef-API-Port-8080",
+        "SPDXRef-Relationship-SPDXRef-Auth-generic-other-SPDXRef-API-generic"
+      ],
+      "xelo:frameworks": [
+        "mcp-server",
+        "langchain",
+        "mcp_server"
+      ],
+      "xelo:modalities": [
+        "TEXT"
+      ],
+      "xelo:deploymentPlatforms": [
+        "Azure",
+        "Kubernetes"
+      ],
+      "xelo:useCase": "This application implements an agentic AI workflow with 0 agent(s), 78 tool integration(s), and 0 guardrail control(s). Detected use cases include customer support assistance. Multi-modal support: Voice not supported, Images not supported, Video not supported.",
+      "xelo:nodeCountsByType": {
+        "API_ENDPOINT": 5,
+        "AUTH": 1,
+        "CONTAINER_IMAGE": 3,
+        "DATASTORE": 2,
+        "DEPLOYMENT": 1,
+        "FRAMEWORK": 2,
+        "MODEL": 2,
+        "PRIVILEGE": 2,
+        "PROMPT": 1,
+        "TOOL": 78
+      }
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "SPDXRef-Relationship-SPDXRef-Framework-framework-langchain-dependsOn-SPDXRef-Model-command-r-plus",
+      "creationInfo": "_:creationinfo",
+      "relationshipType": "dependsOn",
+      "from": "SPDXRef-Framework-framework-langchain",
+      "to": [
+        "SPDXRef-Model-command-r-plus"
+      ],
+      "completeness": "complete"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "SPDXRef-Relationship-SPDXRef-Framework-framework-langchain-dependsOn-SPDXRef-Model-gpt-4o-mini",
+      "creationInfo": "_:creationinfo",
+      "relationshipType": "dependsOn",
+      "from": "SPDXRef-Framework-framework-langchain",
+      "to": [
+        "SPDXRef-Model-gpt-4o-mini"
+      ],
+      "completeness": "complete"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "SPDXRef-Relationship-SPDXRef-Framework-fintech-accounts-dependsOn-SPDXRef-Model-command-r-plus",
+      "creationInfo": "_:creationinfo",
+      "relationshipType": "dependsOn",
+      "from": "SPDXRef-Framework-fintech-accounts",
+      "to": [
+        "SPDXRef-Model-command-r-plus"
+      ],
+      "completeness": "complete"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "SPDXRef-Relationship-SPDXRef-Framework-fintech-accounts-dependsOn-SPDXRef-Model-gpt-4o-mini",
+      "creationInfo": "_:creationinfo",
+      "relationshipType": "dependsOn",
+      "from": "SPDXRef-Framework-fintech-accounts",
+      "to": [
+        "SPDXRef-Model-gpt-4o-mini"
+      ],
+      "completeness": "complete"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "SPDXRef-Relationship-SPDXRef-Deployment-generic-generates-SPDXRef-Image-nginx-1.25-alpine",
+      "creationInfo": "_:creationinfo",
+      "relationshipType": "generates",
+      "from": "SPDXRef-Deployment-generic",
+      "to": [
+        "SPDXRef-Image-nginx-1.25-alpine"
+      ],
+      "completeness": "complete"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "SPDXRef-Relationship-SPDXRef-Deployment-generic-generates-SPDXRef-Image-node-20-alpine",
+      "creationInfo": "_:creationinfo",
+      "relationshipType": "generates",
+      "from": "SPDXRef-Deployment-generic",
+      "to": [
+        "SPDXRef-Image-node-20-alpine"
+      ],
+      "completeness": "complete"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "SPDXRef-Relationship-SPDXRef-Deployment-generic-generates-SPDXRef-Image-python-3.11-slim",
+      "creationInfo": "_:creationinfo",
+      "relationshipType": "generates",
+      "from": "SPDXRef-Deployment-generic",
+      "to": [
+        "SPDXRef-Image-python-3.11-slim"
+      ],
+      "completeness": "complete"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "SPDXRef-Relationship-SPDXRef-Auth-generic-other-SPDXRef-API-0.0.0.0-8080--sse",
+      "creationInfo": "_:creationinfo",
+      "relationshipType": "other",
+      "from": "SPDXRef-Auth-generic",
+      "to": [
+        "SPDXRef-API-0.0.0.0-8080--sse"
+      ],
+      "completeness": "complete"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "SPDXRef-Relationship-SPDXRef-Auth-generic-other-SPDXRef-API-Port-80",
+      "creationInfo": "_:creationinfo",
+      "relationshipType": "other",
+      "from": "SPDXRef-Auth-generic",
+      "to": [
+        "SPDXRef-API-Port-80"
+      ],
+      "completeness": "complete"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "SPDXRef-Relationship-SPDXRef-Auth-generic-other-SPDXRef-API-Port-8001",
+      "creationInfo": "_:creationinfo",
+      "relationshipType": "other",
+      "from": "SPDXRef-Auth-generic",
+      "to": [
+        "SPDXRef-API-Port-8001"
+      ],
+      "completeness": "complete"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "SPDXRef-Relationship-SPDXRef-Auth-generic-other-SPDXRef-API-Port-8080",
+      "creationInfo": "_:creationinfo",
+      "relationshipType": "other",
+      "from": "SPDXRef-Auth-generic",
+      "to": [
+        "SPDXRef-API-Port-8080"
+      ],
+      "completeness": "complete"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "SPDXRef-Relationship-SPDXRef-Auth-generic-other-SPDXRef-API-generic",
+      "creationInfo": "_:creationinfo",
+      "relationshipType": "other",
+      "from": "SPDXRef-Auth-generic",
+      "to": [
+        "SPDXRef-API-generic"
+      ],
+      "completeness": "complete"
+    }
+  ]
+}

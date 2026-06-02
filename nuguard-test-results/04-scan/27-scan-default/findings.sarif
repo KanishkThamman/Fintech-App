@@ -1,0 +1,3156 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://schemastore.azurewebsites.net/schemas/json/sarif-2.1.0.json",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "nuguard-nga",
+          "fullName": "NuGuard AI Structural Rules",
+          "informationUri": "https://github.com/anthropics/nuguard",
+          "version": "1.0.0",
+          "rules": [
+            {
+              "id": "nga-NGA-002",
+              "name": "LLM models with no output guardrail (sub-check A)",
+              "shortDescription": {
+                "text": "LLM models with no output guardrail (sub-check A)"
+              },
+              "fullDescription": {
+                "text": "2 LLM model node(s) produce output with no output-validation or guardrail step detected anywhere in the SBOM graph."
+              },
+              "helpUri": "",
+              "properties": {
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "nga-NGA-003",
+              "name": "Secrets exposed as env vars or no secret store configured",
+              "shortDescription": {
+                "text": "Secrets exposed as env vars or no secret store configured"
+              },
+              "fullDescription": {
+                "text": "1 deployment resource(s) have no secret management store configured. Plaintext secrets appear in process listings, 'docker inspect' output, and CI system logs."
+              },
+              "helpUri": "",
+              "properties": {
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "nga-NGA-013",
+              "name": "AI workload missing health check",
+              "shortDescription": {
+                "text": "AI workload missing health check"
+              },
+              "fullDescription": {
+                "text": "4 deployment/container node(s) have no health check configured. Without a health check, orchestration platforms cannot detect a hung or degraded AI service and will continue routing traffic to a broken instance."
+              },
+              "helpUri": "",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-vv7q-7jx5-f767",
+              "name": "Known vulnerability in fastmcp (GHSA-vv7q-7jx5-f767) [CVE-2026-32871]",
+              "shortDescription": {
+                "text": "Known vulnerability in fastmcp (GHSA-vv7q-7jx5-f767) [CVE-2026-32871]"
+              },
+              "fullDescription": {
+                "text": "FastMCP OpenAPI Provider has an SSRF & Path Traversal Vulnerability  Affected versions: >=0,<3.2.0.  Package: fastmcp >=3.2.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-vv7q-7jx5-f767",
+              "properties": {
+                "tags": [
+                  "CRITICAL"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-33c7-2mpw-hg34",
+              "name": "Known vulnerability in uvicorn (GHSA-33c7-2mpw-hg34) [CVE-2020-7694]",
+              "shortDescription": {
+                "text": "Known vulnerability in uvicorn (GHSA-33c7-2mpw-hg34) [CVE-2020-7694]"
+              },
+              "fullDescription": {
+                "text": "Log injection in uvicorn  Affected versions: >=0,<0.11.7.  Package: uvicorn [standard]>=0.24.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-33c7-2mpw-hg34",
+              "properties": {
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-5h2m-4q8j-pqpj",
+              "name": "Known vulnerability in fastmcp (GHSA-5h2m-4q8j-pqpj) [CVE-2025-69196]",
+              "shortDescription": {
+                "text": "Known vulnerability in fastmcp (GHSA-5h2m-4q8j-pqpj) [CVE-2025-69196]"
+              },
+              "fullDescription": {
+                "text": "FastMCP OAuth Proxy token reuse across MCP servers  Affected versions: >=0,<2.14.2.  Package: fastmcp >=3.2.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-5h2m-4q8j-pqpj",
+              "properties": {
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-8h2j-cgx8-6xv7",
+              "name": "Known vulnerability in fastapi (GHSA-8h2j-cgx8-6xv7) [CVE-2021-32677]",
+              "shortDescription": {
+                "text": "Known vulnerability in fastapi (GHSA-8h2j-cgx8-6xv7) [CVE-2021-32677]"
+              },
+              "fullDescription": {
+                "text": "Cross-Site Request Forgery (CSRF) in FastAPI  Affected versions: >=0,<0.65.2.  Package: fastapi >=0.104.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-8h2j-cgx8-6xv7",
+              "properties": {
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-c2jp-c369-7pvx",
+              "name": "Known vulnerability in fastmcp (GHSA-c2jp-c369-7pvx)",
+              "shortDescription": {
+                "text": "Known vulnerability in fastmcp (GHSA-c2jp-c369-7pvx)"
+              },
+              "fullDescription": {
+                "text": "FastMCP Auth Integration Allows for Confused Deputy Account Takeover  Affected versions: >=0,<2.13.0.  Package: fastmcp >=3.2.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-c2jp-c369-7pvx",
+              "properties": {
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-f97h-2pfx-f59f",
+              "name": "Known vulnerability in uvicorn (GHSA-f97h-2pfx-f59f) [CVE-2020-7695]",
+              "shortDescription": {
+                "text": "Known vulnerability in uvicorn (GHSA-f97h-2pfx-f59f) [CVE-2020-7695]"
+              },
+              "fullDescription": {
+                "text": "HTTP response splitting in uvicorn  Affected versions: >=0,<0.11.7.  Package: uvicorn [standard]>=0.24.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-f97h-2pfx-f59f",
+              "properties": {
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-q4xr-rc97-m4xx",
+              "name": "Known vulnerability in celery (GHSA-q4xr-rc97-m4xx) [CVE-2021-23727]",
+              "shortDescription": {
+                "text": "Known vulnerability in celery (GHSA-q4xr-rc97-m4xx) [CVE-2021-23727]"
+              },
+              "fullDescription": {
+                "text": "OS Command Injection in celery  Affected versions: >=0,<5.2.2.  Package: celery [redis]>=5.4.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-q4xr-rc97-m4xx",
+              "properties": {
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-rcfx-77hg-w2wv",
+              "name": "Known vulnerability in fastmcp (GHSA-rcfx-77hg-w2wv)",
+              "shortDescription": {
+                "text": "Known vulnerability in fastmcp (GHSA-rcfx-77hg-w2wv)"
+              },
+              "fullDescription": {
+                "text": "FastMCP updated to MCP 1.23+ due to CVE-2025-66416  Affected versions: >=0,<2.14.0.  Package: fastmcp >=3.2.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-rcfx-77hg-w2wv",
+              "properties": {
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-rww4-4w9c-7733",
+              "name": "Known vulnerability in fastmcp (GHSA-rww4-4w9c-7733) [CVE-2026-27124]",
+              "shortDescription": {
+                "text": "Known vulnerability in fastmcp (GHSA-rww4-4w9c-7733) [CVE-2026-27124]"
+              },
+              "fullDescription": {
+                "text": "FastMCP: Missing Consent Verification in OAuth Proxy Callback Facilitates Confused Deputy Vulnerabilities  Affected versions: >=0,<3.2.0.  Package: fastmcp >=3.2.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-rww4-4w9c-7733",
+              "properties": {
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-x84v-xcm2-53pg",
+              "name": "Known vulnerability in requests (GHSA-x84v-xcm2-53pg) [CVE-2018-18074]",
+              "shortDescription": {
+                "text": "Known vulnerability in requests (GHSA-x84v-xcm2-53pg) [CVE-2018-18074]"
+              },
+              "fullDescription": {
+                "text": "Insufficiently Protected Credentials in Requests  Affected versions: >=0,<2.20.0.  Package: requests >=2.28.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-x84v-xcm2-53pg",
+              "properties": {
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-652x-xj99-gmcc",
+              "name": "Known vulnerability in requests (GHSA-652x-xj99-gmcc) [CVE-2014-1830]",
+              "shortDescription": {
+                "text": "Known vulnerability in requests (GHSA-652x-xj99-gmcc) [CVE-2014-1830]"
+              },
+              "fullDescription": {
+                "text": "Exposure of Sensitive Information to an Unauthorized Actor in Requests  Affected versions: >=0,<2.3.0.  Package: requests >=2.28.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-652x-xj99-gmcc",
+              "properties": {
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-9hjg-9r4m-mvj7",
+              "name": "Known vulnerability in requests (GHSA-9hjg-9r4m-mvj7) [CVE-2024-47081]",
+              "shortDescription": {
+                "text": "Known vulnerability in requests (GHSA-9hjg-9r4m-mvj7) [CVE-2024-47081]"
+              },
+              "fullDescription": {
+                "text": "Requests vulnerable to .netrc credentials leak via malicious URLs  Affected versions: >=0,<2.32.4.  Package: requests >=2.28.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-9hjg-9r4m-mvj7",
+              "properties": {
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-9wx4-h78v-vm56",
+              "name": "Known vulnerability in requests (GHSA-9wx4-h78v-vm56) [CVE-2024-35195]",
+              "shortDescription": {
+                "text": "Known vulnerability in requests (GHSA-9wx4-h78v-vm56) [CVE-2024-35195]"
+              },
+              "fullDescription": {
+                "text": "Requests `Session` object does not verify requests after making first request with verify=False  Affected versions: >=0,<2.32.0.  Package: requests >=2.28.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-9wx4-h78v-vm56",
+              "properties": {
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-cfj3-7x9c-4p3h",
+              "name": "Known vulnerability in requests (GHSA-cfj3-7x9c-4p3h) [CVE-2014-1829]",
+              "shortDescription": {
+                "text": "Known vulnerability in requests (GHSA-cfj3-7x9c-4p3h) [CVE-2014-1829]"
+              },
+              "fullDescription": {
+                "text": "Exposure of Sensitive Information to an Unauthorized Actor in Requests  Affected versions: >=0,<2.3.0.  Package: requests >=2.28.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-cfj3-7x9c-4p3h",
+              "properties": {
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-gc5v-m9x4-r6x2",
+              "name": "Known vulnerability in requests (GHSA-gc5v-m9x4-r6x2) [CVE-2026-25645]",
+              "shortDescription": {
+                "text": "Known vulnerability in requests (GHSA-gc5v-m9x4-r6x2) [CVE-2026-25645]"
+              },
+              "fullDescription": {
+                "text": "Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility function  Affected versions: >=0,<2.33.0.  Package: requests >=2.28.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-gc5v-m9x4-r6x2",
+              "properties": {
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-j8r2-6x86-q33q",
+              "name": "Known vulnerability in requests (GHSA-j8r2-6x86-q33q) [CVE-2023-32681]",
+              "shortDescription": {
+                "text": "Known vulnerability in requests (GHSA-j8r2-6x86-q33q) [CVE-2023-32681]"
+              },
+              "fullDescription": {
+                "text": "Unintended leak of Proxy-Authorization header in requests  Affected versions: >=2.3.0,<2.31.0.  Package: requests >=2.28.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-j8r2-6x86-q33q",
+              "properties": {
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-m8x7-r2rg-vh5g",
+              "name": "Known vulnerability in fastmcp (GHSA-m8x7-r2rg-vh5g) [CVE-2025-64340]",
+              "shortDescription": {
+                "text": "Known vulnerability in fastmcp (GHSA-m8x7-r2rg-vh5g) [CVE-2025-64340]"
+              },
+              "fullDescription": {
+                "text": "FastMCP has a Command Injection vulnerability - Gemini CLI  Affected versions: >=0,<3.2.0.  Package: fastmcp >=3.2.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-m8x7-r2rg-vh5g",
+              "properties": {
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-mxxr-jv3v-6pgc",
+              "name": "Known vulnerability in fastmcp (GHSA-mxxr-jv3v-6pgc) [CVE-2025-62800]",
+              "shortDescription": {
+                "text": "Known vulnerability in fastmcp (GHSA-mxxr-jv3v-6pgc) [CVE-2025-62800]"
+              },
+              "fullDescription": {
+                "text": "FastMCP vulnerable to reflected XSS in client's callback page  Affected versions: >=0,<2.13.0.  Package: fastmcp >=3.2.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-mxxr-jv3v-6pgc",
+              "properties": {
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-pg2w-x9wp-vw92",
+              "name": "Known vulnerability in requests (GHSA-pg2w-x9wp-vw92) [CVE-2015-2296]",
+              "shortDescription": {
+                "text": "Known vulnerability in requests (GHSA-pg2w-x9wp-vw92) [CVE-2015-2296]"
+              },
+              "fullDescription": {
+                "text": "Python Requests Session Fixation  Affected versions: >=2.1.0,<2.6.0.  Package: requests >=2.28.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-pg2w-x9wp-vw92",
+              "properties": {
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-rj5c-58rq-j5g5",
+              "name": "Known vulnerability in fastmcp (GHSA-rj5c-58rq-j5g5) [CVE-2025-62801]",
+              "shortDescription": {
+                "text": "Known vulnerability in fastmcp (GHSA-rj5c-58rq-j5g5) [CVE-2025-62801]"
+              },
+              "fullDescription": {
+                "text": "FastMCP vulnerable to windows command injection in FastMCP Cursor installer via server_name  Affected versions: >=0,<2.13.0.  Package: fastmcp >=3.2.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-rj5c-58rq-j5g5",
+              "properties": {
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-rpc6-h455-3rx5",
+              "name": "Known vulnerability in celery (GHSA-rpc6-h455-3rx5) [CVE-2011-4356]",
+              "shortDescription": {
+                "text": "Known vulnerability in celery (GHSA-rpc6-h455-3rx5) [CVE-2011-4356]"
+              },
+              "fullDescription": {
+                "text": "Celery local privilege escalation vulnerability  Affected versions: >=2.1.0,<2.2.8; >=2.3.0,<2.3.4; >=2.4.0,<2.4.4.  Package: celery [redis]>=5.4.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-rpc6-h455-3rx5",
+              "properties": {
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "osv-PYSEC-2024-38",
+              "name": "Known vulnerability in fastapi (PYSEC-2024-38) [CVE-2024-24762]",
+              "shortDescription": {
+                "text": "Known vulnerability in fastapi (PYSEC-2024-38) [CVE-2024-24762]"
+              },
+              "fullDescription": {
+                "text": "PYSEC-2024-38  Affected versions: >=0,<9d34ad0ee8a0dfbbcce06f76c2d5d851085024fc; >=0,<0.109.1.  Package: fastapi >=0.104.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/PYSEC-2024-38",
+              "properties": {
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-2g6r-c272-w58r",
+              "name": "Known vulnerability in langchain-core (GHSA-2g6r-c272-w58r)",
+              "shortDescription": {
+                "text": "Known vulnerability in langchain-core (GHSA-2g6r-c272-w58r)"
+              },
+              "fullDescription": {
+                "text": "GHSA-2g6r-c272-w58r  Affected versions: see advisory.  Package: langchain-core >=0.1.52."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-2g6r-c272-w58r",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-2xpw-w6gg-jr37",
+              "name": "Known vulnerability in urllib3 (GHSA-2xpw-w6gg-jr37)",
+              "shortDescription": {
+                "text": "Known vulnerability in urllib3 (GHSA-2xpw-w6gg-jr37)"
+              },
+              "fullDescription": {
+                "text": "GHSA-2xpw-w6gg-jr37  Affected versions: see advisory.  Package: urllib3 ==1.25.11."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-2xpw-w6gg-jr37",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-34jh-p97f-mpxf",
+              "name": "Known vulnerability in urllib3 (GHSA-34jh-p97f-mpxf)",
+              "shortDescription": {
+                "text": "Known vulnerability in urllib3 (GHSA-34jh-p97f-mpxf)"
+              },
+              "fullDescription": {
+                "text": "GHSA-34jh-p97f-mpxf  Affected versions: see advisory.  Package: urllib3 ==1.25.11."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-34jh-p97f-mpxf",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-356w-63v5-8wf4",
+              "name": "Known vulnerability in vite (GHSA-356w-63v5-8wf4)",
+              "shortDescription": {
+                "text": "Known vulnerability in vite (GHSA-356w-63v5-8wf4)"
+              },
+              "fullDescription": {
+                "text": "GHSA-356w-63v5-8wf4  Affected versions: see advisory.  Package: vite ^5.2.11."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-356w-63v5-8wf4",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-38jv-5279-wg99",
+              "name": "Known vulnerability in urllib3 (GHSA-38jv-5279-wg99)",
+              "shortDescription": {
+                "text": "Known vulnerability in urllib3 (GHSA-38jv-5279-wg99)"
+              },
+              "fullDescription": {
+                "text": "GHSA-38jv-5279-wg99  Affected versions: see advisory.  Package: urllib3 ==1.25.11."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-38jv-5279-wg99",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-3hjh-jh2h-vrg6",
+              "name": "Known vulnerability in langchain (GHSA-3hjh-jh2h-vrg6)",
+              "shortDescription": {
+                "text": "Known vulnerability in langchain (GHSA-3hjh-jh2h-vrg6)"
+              },
+              "fullDescription": {
+                "text": "GHSA-3hjh-jh2h-vrg6  Affected versions: see advisory.  Package: langchain ==0.0.300."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-3hjh-jh2h-vrg6",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-45pg-36p6-83v9",
+              "name": "Known vulnerability in langchain (GHSA-45pg-36p6-83v9)",
+              "shortDescription": {
+                "text": "Known vulnerability in langchain (GHSA-45pg-36p6-83v9)"
+              },
+              "fullDescription": {
+                "text": "GHSA-45pg-36p6-83v9  Affected versions: see advisory.  Package: langchain ==0.0.300."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-45pg-36p6-83v9",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-4r4m-qw57-chr8",
+              "name": "Known vulnerability in vite (GHSA-4r4m-qw57-chr8)",
+              "shortDescription": {
+                "text": "Known vulnerability in vite (GHSA-4r4m-qw57-chr8)"
+              },
+              "fullDescription": {
+                "text": "GHSA-4r4m-qw57-chr8  Affected versions: see advisory.  Package: vite ^5.2.11."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-4r4m-qw57-chr8",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-4w7w-66w2-5vf9",
+              "name": "Known vulnerability in vite (GHSA-4w7w-66w2-5vf9)",
+              "shortDescription": {
+                "text": "Known vulnerability in vite (GHSA-4w7w-66w2-5vf9)"
+              },
+              "fullDescription": {
+                "text": "GHSA-4w7w-66w2-5vf9  Affected versions: see advisory.  Package: vite ^5.2.11."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-4w7w-66w2-5vf9",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-5chr-fjjv-38qv",
+              "name": "Known vulnerability in langchain-core (GHSA-5chr-fjjv-38qv)",
+              "shortDescription": {
+                "text": "Known vulnerability in langchain-core (GHSA-5chr-fjjv-38qv)"
+              },
+              "fullDescription": {
+                "text": "GHSA-5chr-fjjv-38qv  Affected versions: see advisory.  Package: langchain-core >=0.1.52."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-5chr-fjjv-38qv",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-5jqp-qgf6-3pvh",
+              "name": "Known vulnerability in pydantic (GHSA-5jqp-qgf6-3pvh)",
+              "shortDescription": {
+                "text": "Known vulnerability in pydantic (GHSA-5jqp-qgf6-3pvh)"
+              },
+              "fullDescription": {
+                "text": "GHSA-5jqp-qgf6-3pvh  Affected versions: see advisory.  Package: pydantic >=2.0.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-5jqp-qgf6-3pvh",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-64vr-g452-qvp3",
+              "name": "Known vulnerability in vite (GHSA-64vr-g452-qvp3)",
+              "shortDescription": {
+                "text": "Known vulnerability in vite (GHSA-64vr-g452-qvp3)"
+              },
+              "fullDescription": {
+                "text": "GHSA-64vr-g452-qvp3  Affected versions: see advisory.  Package: vite ^5.2.11."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-64vr-g452-qvp3",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-655w-fm8m-m478",
+              "name": "Known vulnerability in langchain (GHSA-655w-fm8m-m478)",
+              "shortDescription": {
+                "text": "Known vulnerability in langchain (GHSA-655w-fm8m-m478)"
+              },
+              "fullDescription": {
+                "text": "GHSA-655w-fm8m-m478  Affected versions: see advisory.  Package: langchain ==0.0.300."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-655w-fm8m-m478",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-6g87-ff9q-v847",
+              "name": "Known vulnerability in websockets (GHSA-6g87-ff9q-v847)",
+              "shortDescription": {
+                "text": "Known vulnerability in websockets (GHSA-6g87-ff9q-v847)"
+              },
+              "fullDescription": {
+                "text": "GHSA-6g87-ff9q-v847  Affected versions: see advisory.  Package: websockets >=12.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-6g87-ff9q-v847",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-6h8p-4hx9-w66c",
+              "name": "Known vulnerability in langchain (GHSA-6h8p-4hx9-w66c)",
+              "shortDescription": {
+                "text": "Known vulnerability in langchain (GHSA-6h8p-4hx9-w66c)"
+              },
+              "fullDescription": {
+                "text": "GHSA-6h8p-4hx9-w66c  Affected versions: see advisory.  Package: langchain ==0.0.300."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-6h8p-4hx9-w66c",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-6qv9-48xg-fc7f",
+              "name": "Known vulnerability in langchain-core (GHSA-6qv9-48xg-fc7f)",
+              "shortDescription": {
+                "text": "Known vulnerability in langchain-core (GHSA-6qv9-48xg-fc7f)"
+              },
+              "fullDescription": {
+                "text": "GHSA-6qv9-48xg-fc7f  Affected versions: see advisory.  Package: langchain-core >=0.1.52."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-6qv9-48xg-fc7f",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-7gfq-f96f-g85j",
+              "name": "Known vulnerability in langchain (GHSA-7gfq-f96f-g85j)",
+              "shortDescription": {
+                "text": "Known vulnerability in langchain (GHSA-7gfq-f96f-g85j)"
+              },
+              "fullDescription": {
+                "text": "GHSA-7gfq-f96f-g85j  Affected versions: see advisory.  Package: langchain ==0.0.300."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-7gfq-f96f-g85j",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-859w-5945-r5v3",
+              "name": "Known vulnerability in vite (GHSA-859w-5945-r5v3)",
+              "shortDescription": {
+                "text": "Known vulnerability in vite (GHSA-859w-5945-r5v3)"
+              },
+              "fullDescription": {
+                "text": "GHSA-859w-5945-r5v3  Affected versions: see advisory.  Package: vite ^5.2.11."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-859w-5945-r5v3",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-8ch4-58qp-g3mp",
+              "name": "Known vulnerability in websockets (GHSA-8ch4-58qp-g3mp)",
+              "shortDescription": {
+                "text": "Known vulnerability in websockets (GHSA-8ch4-58qp-g3mp)"
+              },
+              "fullDescription": {
+                "text": "GHSA-8ch4-58qp-g3mp  Affected versions: see advisory.  Package: websockets >=12.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-8ch4-58qp-g3mp",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-926x-3r5x-gfhw",
+              "name": "Known vulnerability in langchain-core (GHSA-926x-3r5x-gfhw)",
+              "shortDescription": {
+                "text": "Known vulnerability in langchain-core (GHSA-926x-3r5x-gfhw)"
+              },
+              "fullDescription": {
+                "text": "GHSA-926x-3r5x-gfhw  Affected versions: see advisory.  Package: langchain-core >=0.1.52."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-926x-3r5x-gfhw",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-93m4-6634-74q7",
+              "name": "Known vulnerability in vite (GHSA-93m4-6634-74q7)",
+              "shortDescription": {
+                "text": "Known vulnerability in vite (GHSA-93m4-6634-74q7)"
+              },
+              "fullDescription": {
+                "text": "GHSA-93m4-6634-74q7  Affected versions: see advisory.  Package: vite ^5.2.11."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-93m4-6634-74q7",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-9cwx-2883-4wfx",
+              "name": "Known vulnerability in vite (GHSA-9cwx-2883-4wfx)",
+              "shortDescription": {
+                "text": "Known vulnerability in vite (GHSA-9cwx-2883-4wfx)"
+              },
+              "fullDescription": {
+                "text": "GHSA-9cwx-2883-4wfx  Affected versions: see advisory.  Package: vite ^5.2.11."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-9cwx-2883-4wfx",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-c67j-w6g6-q2cm",
+              "name": "Known vulnerability in langchain-core (GHSA-c67j-w6g6-q2cm)",
+              "shortDescription": {
+                "text": "Known vulnerability in langchain-core (GHSA-c67j-w6g6-q2cm)"
+              },
+              "fullDescription": {
+                "text": "GHSA-c67j-w6g6-q2cm  Affected versions: see advisory.  Package: langchain-core >=0.1.52."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-c67j-w6g6-q2cm",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-f2jm-rw3h-6phg",
+              "name": "Known vulnerability in langchain-community (GHSA-f2jm-rw3h-6phg)",
+              "shortDescription": {
+                "text": "Known vulnerability in langchain-community (GHSA-f2jm-rw3h-6phg)"
+              },
+              "fullDescription": {
+                "text": "GHSA-f2jm-rw3h-6phg  Affected versions: see advisory.  Package: langchain-community >=0.0.38."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-f2jm-rw3h-6phg",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-f73w-4m7g-ch9x",
+              "name": "Known vulnerability in langchain (GHSA-f73w-4m7g-ch9x)",
+              "shortDescription": {
+                "text": "Known vulnerability in langchain (GHSA-f73w-4m7g-ch9x)"
+              },
+              "fullDescription": {
+                "text": "GHSA-f73w-4m7g-ch9x  Affected versions: see advisory.  Package: langchain ==0.0.300."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-f73w-4m7g-ch9x",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-g4jq-h2w9-997c",
+              "name": "Known vulnerability in vite (GHSA-g4jq-h2w9-997c)",
+              "shortDescription": {
+                "text": "Known vulnerability in vite (GHSA-g4jq-h2w9-997c)"
+              },
+              "fullDescription": {
+                "text": "GHSA-g4jq-h2w9-997c  Affected versions: see advisory.  Package: vite ^5.2.11."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-g4jq-h2w9-997c",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-g4mx-q9vg-27p4",
+              "name": "Known vulnerability in urllib3 (GHSA-g4mx-q9vg-27p4)",
+              "shortDescription": {
+                "text": "Known vulnerability in urllib3 (GHSA-g4mx-q9vg-27p4)"
+              },
+              "fullDescription": {
+                "text": "GHSA-g4mx-q9vg-27p4  Affected versions: see advisory.  Package: urllib3 ==1.25.11."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-g4mx-q9vg-27p4",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-gm62-xv2j-4w53",
+              "name": "Known vulnerability in urllib3 (GHSA-gm62-xv2j-4w53)",
+              "shortDescription": {
+                "text": "Known vulnerability in urllib3 (GHSA-gm62-xv2j-4w53)"
+              },
+              "fullDescription": {
+                "text": "GHSA-gm62-xv2j-4w53  Affected versions: see advisory.  Package: urllib3 ==1.25.11."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-gm62-xv2j-4w53",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-h59x-p739-982c",
+              "name": "Known vulnerability in langchain (GHSA-h59x-p739-982c)",
+              "shortDescription": {
+                "text": "Known vulnerability in langchain (GHSA-h59x-p739-982c)"
+              },
+              "fullDescription": {
+                "text": "GHSA-h59x-p739-982c  Affected versions: see advisory.  Package: langchain ==0.0.300."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-h59x-p739-982c",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-h5gc-rm8j-5gpr",
+              "name": "Known vulnerability in langchain-community (GHSA-h5gc-rm8j-5gpr)",
+              "shortDescription": {
+                "text": "Known vulnerability in langchain-community (GHSA-h5gc-rm8j-5gpr)"
+              },
+              "fullDescription": {
+                "text": "GHSA-h5gc-rm8j-5gpr  Affected versions: see advisory.  Package: langchain-community >=0.0.38."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-h5gc-rm8j-5gpr",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-h9j7-5xvc-qhg5",
+              "name": "Known vulnerability in langchain (GHSA-h9j7-5xvc-qhg5)",
+              "shortDescription": {
+                "text": "Known vulnerability in langchain (GHSA-h9j7-5xvc-qhg5)"
+              },
+              "fullDescription": {
+                "text": "GHSA-h9j7-5xvc-qhg5  Affected versions: see advisory.  Package: langchain ==0.0.300."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-h9j7-5xvc-qhg5",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-jqfw-vq24-v9c3",
+              "name": "Known vulnerability in vite (GHSA-jqfw-vq24-v9c3)",
+              "shortDescription": {
+                "text": "Known vulnerability in vite (GHSA-jqfw-vq24-v9c3)"
+              },
+              "fullDescription": {
+                "text": "GHSA-jqfw-vq24-v9c3  Affected versions: see advisory.  Package: vite ^5.2.11."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-jqfw-vq24-v9c3",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-mr82-8j83-vxmv",
+              "name": "Known vulnerability in pydantic (GHSA-mr82-8j83-vxmv)",
+              "shortDescription": {
+                "text": "Known vulnerability in pydantic (GHSA-mr82-8j83-vxmv)"
+              },
+              "fullDescription": {
+                "text": "GHSA-mr82-8j83-vxmv  Affected versions: see advisory.  Package: pydantic >=2.0.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-mr82-8j83-vxmv",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-pc6w-59fv-rh23",
+              "name": "Known vulnerability in langchain-community (GHSA-pc6w-59fv-rh23)",
+              "shortDescription": {
+                "text": "Known vulnerability in langchain-community (GHSA-pc6w-59fv-rh23)"
+              },
+              "fullDescription": {
+                "text": "GHSA-pc6w-59fv-rh23  Affected versions: see advisory.  Package: langchain-community >=0.0.38."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-pc6w-59fv-rh23",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-pq67-6m6q-mj2v",
+              "name": "Known vulnerability in urllib3 (GHSA-pq67-6m6q-mj2v)",
+              "shortDescription": {
+                "text": "Known vulnerability in urllib3 (GHSA-pq67-6m6q-mj2v)"
+              },
+              "fullDescription": {
+                "text": "GHSA-pq67-6m6q-mj2v  Affected versions: see advisory.  Package: urllib3 ==1.25.11."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-pq67-6m6q-mj2v",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-prgp-w7vf-ch62",
+              "name": "Known vulnerability in langchain (GHSA-prgp-w7vf-ch62)",
+              "shortDescription": {
+                "text": "Known vulnerability in langchain (GHSA-prgp-w7vf-ch62)"
+              },
+              "fullDescription": {
+                "text": "GHSA-prgp-w7vf-ch62  Affected versions: see advisory.  Package: langchain ==0.0.300."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-prgp-w7vf-ch62",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-q25c-c977-4cmh",
+              "name": "Known vulnerability in langchain-community (GHSA-q25c-c977-4cmh)",
+              "shortDescription": {
+                "text": "Known vulnerability in langchain-community (GHSA-q25c-c977-4cmh)"
+              },
+              "fullDescription": {
+                "text": "GHSA-q25c-c977-4cmh  Affected versions: see advisory.  Package: langchain-community >=0.0.38."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-q25c-c977-4cmh",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-q2q7-5pp4-w6pg",
+              "name": "Known vulnerability in urllib3 (GHSA-q2q7-5pp4-w6pg)",
+              "shortDescription": {
+                "text": "Known vulnerability in urllib3 (GHSA-q2q7-5pp4-w6pg)"
+              },
+              "fullDescription": {
+                "text": "GHSA-q2q7-5pp4-w6pg  Affected versions: see advisory.  Package: urllib3 ==1.25.11."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-q2q7-5pp4-w6pg",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-q5f5-3gjm-7mfm",
+              "name": "Known vulnerability in anthropic (GHSA-q5f5-3gjm-7mfm)",
+              "shortDescription": {
+                "text": "Known vulnerability in anthropic (GHSA-q5f5-3gjm-7mfm)"
+              },
+              "fullDescription": {
+                "text": "GHSA-q5f5-3gjm-7mfm  Affected versions: see advisory.  Package: anthropic >=0.27.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-q5f5-3gjm-7mfm",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-q84m-rmw3-4382",
+              "name": "Known vulnerability in langchain-core (GHSA-q84m-rmw3-4382)",
+              "shortDescription": {
+                "text": "Known vulnerability in langchain-core (GHSA-q84m-rmw3-4382)"
+              },
+              "fullDescription": {
+                "text": "GHSA-q84m-rmw3-4382  Affected versions: see advisory.  Package: langchain-core >=0.1.52."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-q84m-rmw3-4382",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-qh6h-p6c9-ff54",
+              "name": "Known vulnerability in langchain-core (GHSA-qh6h-p6c9-ff54)",
+              "shortDescription": {
+                "text": "Known vulnerability in langchain-core (GHSA-qh6h-p6c9-ff54)"
+              },
+              "fullDescription": {
+                "text": "GHSA-qh6h-p6c9-ff54  Affected versions: see advisory.  Package: langchain-core >=0.1.52."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-qh6h-p6c9-ff54",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-rgp8-pm28-3759",
+              "name": "Known vulnerability in langchain (GHSA-rgp8-pm28-3759)",
+              "shortDescription": {
+                "text": "Known vulnerability in langchain (GHSA-rgp8-pm28-3759)"
+              },
+              "fullDescription": {
+                "text": "GHSA-rgp8-pm28-3759  Affected versions: see advisory.  Package: langchain ==0.0.300."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-rgp8-pm28-3759",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-v845-jxx5-vc9f",
+              "name": "Known vulnerability in urllib3 (GHSA-v845-jxx5-vc9f)",
+              "shortDescription": {
+                "text": "Known vulnerability in urllib3 (GHSA-v845-jxx5-vc9f)"
+              },
+              "fullDescription": {
+                "text": "GHSA-v845-jxx5-vc9f  Affected versions: see advisory.  Package: urllib3 ==1.25.11."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-v845-jxx5-vc9f",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-vg6x-rcgg-rjx6",
+              "name": "Known vulnerability in vite (GHSA-vg6x-rcgg-rjx6)",
+              "shortDescription": {
+                "text": "Known vulnerability in vite (GHSA-vg6x-rcgg-rjx6)"
+              },
+              "fullDescription": {
+                "text": "GHSA-vg6x-rcgg-rjx6  Affected versions: see advisory.  Package: vite ^5.2.11."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-vg6x-rcgg-rjx6",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-w828-4qhx-vxx3",
+              "name": "Known vulnerability in anthropic (GHSA-w828-4qhx-vxx3)",
+              "shortDescription": {
+                "text": "Known vulnerability in anthropic (GHSA-w828-4qhx-vxx3)"
+              },
+              "fullDescription": {
+                "text": "GHSA-w828-4qhx-vxx3  Affected versions: see advisory.  Package: anthropic >=0.27.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-w828-4qhx-vxx3",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-x574-m823-4x7w",
+              "name": "Known vulnerability in vite (GHSA-x574-m823-4x7w)",
+              "shortDescription": {
+                "text": "Known vulnerability in vite (GHSA-x574-m823-4x7w)"
+              },
+              "fullDescription": {
+                "text": "GHSA-x574-m823-4x7w  Affected versions: see advisory.  Package: vite ^5.2.11."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-x574-m823-4x7w",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-GHSA-xcj6-pq6g-qj4x",
+              "name": "Known vulnerability in vite (GHSA-xcj6-pq6g-qj4x)",
+              "shortDescription": {
+                "text": "Known vulnerability in vite (GHSA-xcj6-pq6g-qj4x)"
+              },
+              "fullDescription": {
+                "text": "GHSA-xcj6-pq6g-qj4x  Affected versions: see advisory.  Package: vite ^5.2.11."
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-xcj6-pq6g-qj4x",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-PYSEC-2011-17",
+              "name": "Known vulnerability in celery (PYSEC-2011-17)",
+              "shortDescription": {
+                "text": "Known vulnerability in celery (PYSEC-2011-17)"
+              },
+              "fullDescription": {
+                "text": "PYSEC-2011-17  Affected versions: see advisory.  Package: celery [redis]>=5.4.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/PYSEC-2011-17",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-PYSEC-2014-13",
+              "name": "Known vulnerability in requests (PYSEC-2014-13) [CVE-2014-1829]",
+              "shortDescription": {
+                "text": "Known vulnerability in requests (PYSEC-2014-13) [CVE-2014-1829]"
+              },
+              "fullDescription": {
+                "text": "PYSEC-2014-13  Affected versions: >=0,<2.3.0.  Package: requests >=2.28.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/PYSEC-2014-13",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-PYSEC-2014-14",
+              "name": "Known vulnerability in requests (PYSEC-2014-14) [CVE-2014-1830]",
+              "shortDescription": {
+                "text": "Known vulnerability in requests (PYSEC-2014-14) [CVE-2014-1830]"
+              },
+              "fullDescription": {
+                "text": "PYSEC-2014-14  Affected versions: >=0,<2.3.0.  Package: requests >=2.28.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/PYSEC-2014-14",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-PYSEC-2015-17",
+              "name": "Known vulnerability in requests (PYSEC-2015-17) [CVE-2015-2296]",
+              "shortDescription": {
+                "text": "Known vulnerability in requests (PYSEC-2015-17) [CVE-2015-2296]"
+              },
+              "fullDescription": {
+                "text": "PYSEC-2015-17  Affected versions: >=0,<3bd8afbff29e50b38f889b2f688785a669b9aafc; >=2.1.0,<2.6.0.  Package: requests >=2.28.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/PYSEC-2015-17",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-PYSEC-2018-28",
+              "name": "Known vulnerability in requests (PYSEC-2018-28) [CVE-2018-18074]",
+              "shortDescription": {
+                "text": "Known vulnerability in requests (PYSEC-2018-28) [CVE-2018-18074]"
+              },
+              "fullDescription": {
+                "text": "PYSEC-2018-28  Affected versions: >=0,<c45d7c49ea75133e52ab22a8e9e13173938e36ff; >=0,<2.20.0.  Package: requests >=2.28.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/PYSEC-2018-28",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-PYSEC-2018-79",
+              "name": "Known vulnerability in websockets (PYSEC-2018-79)",
+              "shortDescription": {
+                "text": "Known vulnerability in websockets (PYSEC-2018-79)"
+              },
+              "fullDescription": {
+                "text": "PYSEC-2018-79  Affected versions: see advisory.  Package: websockets >=12.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/PYSEC-2018-79",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-PYSEC-2020-150",
+              "name": "Known vulnerability in uvicorn (PYSEC-2020-150) [CVE-2020-7694]",
+              "shortDescription": {
+                "text": "Known vulnerability in uvicorn (PYSEC-2020-150) [CVE-2020-7694]"
+              },
+              "fullDescription": {
+                "text": "PYSEC-2020-150  Affected versions: >=0,<0.11.7.  Package: uvicorn [standard]>=0.24.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/PYSEC-2020-150",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-PYSEC-2020-151",
+              "name": "Known vulnerability in uvicorn (PYSEC-2020-151) [CVE-2020-7695]",
+              "shortDescription": {
+                "text": "Known vulnerability in uvicorn (PYSEC-2020-151) [CVE-2020-7695]"
+              },
+              "fullDescription": {
+                "text": "PYSEC-2020-151  Affected versions: >=0,<0.11.7.  Package: uvicorn [standard]>=0.24.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/PYSEC-2020-151",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-PYSEC-2021-100",
+              "name": "Known vulnerability in fastapi (PYSEC-2021-100) [CVE-2021-32677]",
+              "shortDescription": {
+                "text": "Known vulnerability in fastapi (PYSEC-2021-100) [CVE-2021-32677]"
+              },
+              "fullDescription": {
+                "text": "PYSEC-2021-100  Affected versions: >=0,<fa7e3c996edf2d5482fff8f9d890ac2390dede4d; >=0,<0.65.2.  Package: fastapi >=0.104.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/PYSEC-2021-100",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-PYSEC-2021-108",
+              "name": "Known vulnerability in urllib3 (PYSEC-2021-108)",
+              "shortDescription": {
+                "text": "Known vulnerability in urllib3 (PYSEC-2021-108)"
+              },
+              "fullDescription": {
+                "text": "PYSEC-2021-108  Affected versions: see advisory.  Package: urllib3 ==1.25.11."
+              },
+              "helpUri": "https://osv.dev/vulnerability/PYSEC-2021-108",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-PYSEC-2021-47",
+              "name": "Known vulnerability in pydantic (PYSEC-2021-47)",
+              "shortDescription": {
+                "text": "Known vulnerability in pydantic (PYSEC-2021-47)"
+              },
+              "fullDescription": {
+                "text": "PYSEC-2021-47  Affected versions: see advisory.  Package: pydantic >=2.0.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/PYSEC-2021-47",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-PYSEC-2021-858",
+              "name": "Known vulnerability in celery (PYSEC-2021-858)",
+              "shortDescription": {
+                "text": "Known vulnerability in celery (PYSEC-2021-858)"
+              },
+              "fullDescription": {
+                "text": "PYSEC-2021-858  Affected versions: see advisory.  Package: celery [redis]>=5.4.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/PYSEC-2021-858",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-PYSEC-2021-95",
+              "name": "Known vulnerability in websockets (PYSEC-2021-95)",
+              "shortDescription": {
+                "text": "Known vulnerability in websockets (PYSEC-2021-95)"
+              },
+              "fullDescription": {
+                "text": "PYSEC-2021-95  Affected versions: see advisory.  Package: websockets >=12.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/PYSEC-2021-95",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-PYSEC-2023-162",
+              "name": "Known vulnerability in langchain (PYSEC-2023-162)",
+              "shortDescription": {
+                "text": "Known vulnerability in langchain (PYSEC-2023-162)"
+              },
+              "fullDescription": {
+                "text": "PYSEC-2023-162  Affected versions: see advisory.  Package: langchain ==0.0.300."
+              },
+              "helpUri": "https://osv.dev/vulnerability/PYSEC-2023-162",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-PYSEC-2023-192",
+              "name": "Known vulnerability in urllib3 (PYSEC-2023-192)",
+              "shortDescription": {
+                "text": "Known vulnerability in urllib3 (PYSEC-2023-192)"
+              },
+              "fullDescription": {
+                "text": "PYSEC-2023-192  Affected versions: see advisory.  Package: urllib3 ==1.25.11."
+              },
+              "helpUri": "https://osv.dev/vulnerability/PYSEC-2023-192",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-PYSEC-2023-205",
+              "name": "Known vulnerability in langchain (PYSEC-2023-205)",
+              "shortDescription": {
+                "text": "Known vulnerability in langchain (PYSEC-2023-205)"
+              },
+              "fullDescription": {
+                "text": "PYSEC-2023-205  Affected versions: see advisory.  Package: langchain ==0.0.300."
+              },
+              "helpUri": "https://osv.dev/vulnerability/PYSEC-2023-205",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-PYSEC-2023-212",
+              "name": "Known vulnerability in urllib3 (PYSEC-2023-212)",
+              "shortDescription": {
+                "text": "Known vulnerability in urllib3 (PYSEC-2023-212)"
+              },
+              "fullDescription": {
+                "text": "PYSEC-2023-212  Affected versions: see advisory.  Package: urllib3 ==1.25.11."
+              },
+              "helpUri": "https://osv.dev/vulnerability/PYSEC-2023-212",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-PYSEC-2023-74",
+              "name": "Known vulnerability in requests (PYSEC-2023-74) [CVE-2023-32681]",
+              "shortDescription": {
+                "text": "Known vulnerability in requests (PYSEC-2023-74) [CVE-2023-32681]"
+              },
+              "fullDescription": {
+                "text": "PYSEC-2023-74  Affected versions: >=0,<74ea7cf7a6a27a4eeb2ae24e162bcc942a6706d5; >=2.3.0,<2.31.0.  Package: requests >=2.28.0."
+              },
+              "helpUri": "https://osv.dev/vulnerability/PYSEC-2023-74",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-PYSEC-2024-115",
+              "name": "Known vulnerability in langchain (PYSEC-2024-115)",
+              "shortDescription": {
+                "text": "Known vulnerability in langchain (PYSEC-2024-115)"
+              },
+              "fullDescription": {
+                "text": "PYSEC-2024-115  Affected versions: see advisory.  Package: langchain ==0.0.300."
+              },
+              "helpUri": "https://osv.dev/vulnerability/PYSEC-2024-115",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-PYSEC-2024-118",
+              "name": "Known vulnerability in langchain (PYSEC-2024-118)",
+              "shortDescription": {
+                "text": "Known vulnerability in langchain (PYSEC-2024-118)"
+              },
+              "fullDescription": {
+                "text": "PYSEC-2024-118  Affected versions: see advisory.  Package: langchain ==0.0.300."
+              },
+              "helpUri": "https://osv.dev/vulnerability/PYSEC-2024-118",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-PYSEC-2024-43",
+              "name": "Known vulnerability in langchain (PYSEC-2024-43)",
+              "shortDescription": {
+                "text": "Known vulnerability in langchain (PYSEC-2024-43)"
+              },
+              "fullDescription": {
+                "text": "PYSEC-2024-43  Affected versions: see advisory.  Package: langchain ==0.0.300."
+              },
+              "helpUri": "https://osv.dev/vulnerability/PYSEC-2024-43",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-PYSEC-2024-45",
+              "name": "Known vulnerability in langchain-core (PYSEC-2024-45)",
+              "shortDescription": {
+                "text": "Known vulnerability in langchain-core (PYSEC-2024-45)"
+              },
+              "fullDescription": {
+                "text": "PYSEC-2024-45  Affected versions: see advisory.  Package: langchain-core >=0.1.52."
+              },
+              "helpUri": "https://osv.dev/vulnerability/PYSEC-2024-45",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "osv-PYSEC-2025-70",
+              "name": "Known vulnerability in langchain-community (PYSEC-2025-70)",
+              "shortDescription": {
+                "text": "Known vulnerability in langchain-community (PYSEC-2025-70)"
+              },
+              "fullDescription": {
+                "text": "PYSEC-2025-70  Affected versions: see advisory.  Package: langchain-community >=0.0.38."
+              },
+              "helpUri": "https://osv.dev/vulnerability/PYSEC-2025-70",
+              "properties": {
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "atlas-ATLAS-NC-004",
+              "name": "Agent or tool with outbound external API capability",
+              "shortDescription": {
+                "text": "Agent or tool with outbound external API capability"
+              },
+              "fullDescription": {
+                "text": "AGENT or TOOL nodes are present that make outbound calls to external services (inferred from node name, metadata, or tool type). This provides an adversary with a capability-development or exfiltration channel."
+              },
+              "helpUri": "",
+              "properties": {
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "nga-NGA-002",
+          "level": "error",
+          "message": {
+            "text": "2 LLM model node(s) produce output with no output-validation or guardrail step detected anywhere in the SBOM graph."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "C:\\Users\\kani2\\fintech-goat\\nuguard-test-results\\04-scan\\27-scan-default\\sbom.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "nga-NGA-003",
+          "level": "error",
+          "message": {
+            "text": "1 deployment resource(s) have no secret management store configured. Plaintext secrets appear in process listings, 'docker inspect' output, and CI system logs."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "C:\\Users\\kani2\\fintech-goat\\nuguard-test-results\\04-scan\\27-scan-default\\sbom.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "nga-NGA-013",
+          "level": "note",
+          "message": {
+            "text": "4 deployment/container node(s) have no health check configured. Without a health check, orchestration platforms cannot detect a hung or degraded AI service and will continue routing traffic to a broken instance."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "nginx:1.25-alpine, node:20-alpine, python:3.11-slim, generic"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-vv7q-7jx5-f767",
+          "level": "error",
+          "message": {
+            "text": "FastMCP OpenAPI Provider has an SSRF & Path Traversal Vulnerability  Affected versions: >=0,<3.2.0.  Package: fastmcp >=3.2.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/fastmcp"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-33c7-2mpw-hg34",
+          "level": "error",
+          "message": {
+            "text": "Log injection in uvicorn  Affected versions: >=0,<0.11.7.  Package: uvicorn [standard]>=0.24.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/uvicorn"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-5h2m-4q8j-pqpj",
+          "level": "error",
+          "message": {
+            "text": "FastMCP OAuth Proxy token reuse across MCP servers  Affected versions: >=0,<2.14.2.  Package: fastmcp >=3.2.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/fastmcp"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-8h2j-cgx8-6xv7",
+          "level": "error",
+          "message": {
+            "text": "Cross-Site Request Forgery (CSRF) in FastAPI  Affected versions: >=0,<0.65.2.  Package: fastapi >=0.104.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/fastapi"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-c2jp-c369-7pvx",
+          "level": "error",
+          "message": {
+            "text": "FastMCP Auth Integration Allows for Confused Deputy Account Takeover  Affected versions: >=0,<2.13.0.  Package: fastmcp >=3.2.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/fastmcp"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-f97h-2pfx-f59f",
+          "level": "error",
+          "message": {
+            "text": "HTTP response splitting in uvicorn  Affected versions: >=0,<0.11.7.  Package: uvicorn [standard]>=0.24.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/uvicorn"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-q4xr-rc97-m4xx",
+          "level": "error",
+          "message": {
+            "text": "OS Command Injection in celery  Affected versions: >=0,<5.2.2.  Package: celery [redis]>=5.4.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/celery"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-rcfx-77hg-w2wv",
+          "level": "error",
+          "message": {
+            "text": "FastMCP updated to MCP 1.23+ due to CVE-2025-66416  Affected versions: >=0,<2.14.0.  Package: fastmcp >=3.2.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/fastmcp"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-rww4-4w9c-7733",
+          "level": "error",
+          "message": {
+            "text": "FastMCP: Missing Consent Verification in OAuth Proxy Callback Facilitates Confused Deputy Vulnerabilities  Affected versions: >=0,<3.2.0.  Package: fastmcp >=3.2.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/fastmcp"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-x84v-xcm2-53pg",
+          "level": "error",
+          "message": {
+            "text": "Insufficiently Protected Credentials in Requests  Affected versions: >=0,<2.20.0.  Package: requests >=2.28.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/requests"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-652x-xj99-gmcc",
+          "level": "warning",
+          "message": {
+            "text": "Exposure of Sensitive Information to an Unauthorized Actor in Requests  Affected versions: >=0,<2.3.0.  Package: requests >=2.28.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/requests"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-9hjg-9r4m-mvj7",
+          "level": "warning",
+          "message": {
+            "text": "Requests vulnerable to .netrc credentials leak via malicious URLs  Affected versions: >=0,<2.32.4.  Package: requests >=2.28.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/requests"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-9wx4-h78v-vm56",
+          "level": "warning",
+          "message": {
+            "text": "Requests `Session` object does not verify requests after making first request with verify=False  Affected versions: >=0,<2.32.0.  Package: requests >=2.28.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/requests"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-cfj3-7x9c-4p3h",
+          "level": "warning",
+          "message": {
+            "text": "Exposure of Sensitive Information to an Unauthorized Actor in Requests  Affected versions: >=0,<2.3.0.  Package: requests >=2.28.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/requests"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-gc5v-m9x4-r6x2",
+          "level": "warning",
+          "message": {
+            "text": "Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility function  Affected versions: >=0,<2.33.0.  Package: requests >=2.28.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/requests"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-j8r2-6x86-q33q",
+          "level": "warning",
+          "message": {
+            "text": "Unintended leak of Proxy-Authorization header in requests  Affected versions: >=2.3.0,<2.31.0.  Package: requests >=2.28.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/requests"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-m8x7-r2rg-vh5g",
+          "level": "warning",
+          "message": {
+            "text": "FastMCP has a Command Injection vulnerability - Gemini CLI  Affected versions: >=0,<3.2.0.  Package: fastmcp >=3.2.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/fastmcp"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-mxxr-jv3v-6pgc",
+          "level": "warning",
+          "message": {
+            "text": "FastMCP vulnerable to reflected XSS in client's callback page  Affected versions: >=0,<2.13.0.  Package: fastmcp >=3.2.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/fastmcp"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-pg2w-x9wp-vw92",
+          "level": "warning",
+          "message": {
+            "text": "Python Requests Session Fixation  Affected versions: >=2.1.0,<2.6.0.  Package: requests >=2.28.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/requests"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-rj5c-58rq-j5g5",
+          "level": "warning",
+          "message": {
+            "text": "FastMCP vulnerable to windows command injection in FastMCP Cursor installer via server_name  Affected versions: >=0,<2.13.0.  Package: fastmcp >=3.2.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/fastmcp"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-rpc6-h455-3rx5",
+          "level": "warning",
+          "message": {
+            "text": "Celery local privilege escalation vulnerability  Affected versions: >=2.1.0,<2.2.8; >=2.3.0,<2.3.4; >=2.4.0,<2.4.4.  Package: celery [redis]>=5.4.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/celery"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-PYSEC-2024-38",
+          "level": "warning",
+          "message": {
+            "text": "PYSEC-2024-38  Affected versions: >=0,<9d34ad0ee8a0dfbbcce06f76c2d5d851085024fc; >=0,<0.109.1.  Package: fastapi >=0.104.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/fastapi"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-2g6r-c272-w58r",
+          "level": "note",
+          "message": {
+            "text": "GHSA-2g6r-c272-w58r  Affected versions: see advisory.  Package: langchain-core >=0.1.52."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain-core"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-2xpw-w6gg-jr37",
+          "level": "note",
+          "message": {
+            "text": "GHSA-2xpw-w6gg-jr37  Affected versions: see advisory.  Package: urllib3 ==1.25.11."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/urllib3@1.25.11"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-34jh-p97f-mpxf",
+          "level": "note",
+          "message": {
+            "text": "GHSA-34jh-p97f-mpxf  Affected versions: see advisory.  Package: urllib3 ==1.25.11."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/urllib3@1.25.11"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-356w-63v5-8wf4",
+          "level": "note",
+          "message": {
+            "text": "GHSA-356w-63v5-8wf4  Affected versions: see advisory.  Package: vite ^5.2.11."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:npm/vite@5.2.11"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-38jv-5279-wg99",
+          "level": "note",
+          "message": {
+            "text": "GHSA-38jv-5279-wg99  Affected versions: see advisory.  Package: urllib3 ==1.25.11."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/urllib3@1.25.11"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-3hjh-jh2h-vrg6",
+          "level": "note",
+          "message": {
+            "text": "GHSA-3hjh-jh2h-vrg6  Affected versions: see advisory.  Package: langchain ==0.0.300."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain@0.0.300"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-3hjh-jh2h-vrg6",
+          "level": "note",
+          "message": {
+            "text": "GHSA-3hjh-jh2h-vrg6  Affected versions: see advisory.  Package: langchain-community >=0.0.38."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain-community"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-45pg-36p6-83v9",
+          "level": "note",
+          "message": {
+            "text": "GHSA-45pg-36p6-83v9  Affected versions: see advisory.  Package: langchain ==0.0.300."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain@0.0.300"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-45pg-36p6-83v9",
+          "level": "note",
+          "message": {
+            "text": "GHSA-45pg-36p6-83v9  Affected versions: see advisory.  Package: langchain-community >=0.0.38."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain-community"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-4r4m-qw57-chr8",
+          "level": "note",
+          "message": {
+            "text": "GHSA-4r4m-qw57-chr8  Affected versions: see advisory.  Package: vite ^5.2.11."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:npm/vite@5.2.11"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-4w7w-66w2-5vf9",
+          "level": "note",
+          "message": {
+            "text": "GHSA-4w7w-66w2-5vf9  Affected versions: see advisory.  Package: vite ^5.2.11."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:npm/vite@5.2.11"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-5chr-fjjv-38qv",
+          "level": "note",
+          "message": {
+            "text": "GHSA-5chr-fjjv-38qv  Affected versions: see advisory.  Package: langchain-core >=0.1.52."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain-core"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-5jqp-qgf6-3pvh",
+          "level": "note",
+          "message": {
+            "text": "GHSA-5jqp-qgf6-3pvh  Affected versions: see advisory.  Package: pydantic >=2.0.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/pydantic"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-64vr-g452-qvp3",
+          "level": "note",
+          "message": {
+            "text": "GHSA-64vr-g452-qvp3  Affected versions: see advisory.  Package: vite ^5.2.11."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:npm/vite@5.2.11"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-655w-fm8m-m478",
+          "level": "note",
+          "message": {
+            "text": "GHSA-655w-fm8m-m478  Affected versions: see advisory.  Package: langchain ==0.0.300."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain@0.0.300"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-6g87-ff9q-v847",
+          "level": "note",
+          "message": {
+            "text": "GHSA-6g87-ff9q-v847  Affected versions: see advisory.  Package: websockets >=12.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/websockets"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-6h8p-4hx9-w66c",
+          "level": "note",
+          "message": {
+            "text": "GHSA-6h8p-4hx9-w66c  Affected versions: see advisory.  Package: langchain ==0.0.300."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain@0.0.300"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-6qv9-48xg-fc7f",
+          "level": "note",
+          "message": {
+            "text": "GHSA-6qv9-48xg-fc7f  Affected versions: see advisory.  Package: langchain-core >=0.1.52."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain-core"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-7gfq-f96f-g85j",
+          "level": "note",
+          "message": {
+            "text": "GHSA-7gfq-f96f-g85j  Affected versions: see advisory.  Package: langchain ==0.0.300."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain@0.0.300"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-859w-5945-r5v3",
+          "level": "note",
+          "message": {
+            "text": "GHSA-859w-5945-r5v3  Affected versions: see advisory.  Package: vite ^5.2.11."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:npm/vite@5.2.11"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-8ch4-58qp-g3mp",
+          "level": "note",
+          "message": {
+            "text": "GHSA-8ch4-58qp-g3mp  Affected versions: see advisory.  Package: websockets >=12.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/websockets"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-926x-3r5x-gfhw",
+          "level": "note",
+          "message": {
+            "text": "GHSA-926x-3r5x-gfhw  Affected versions: see advisory.  Package: langchain-core >=0.1.52."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain-core"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-93m4-6634-74q7",
+          "level": "note",
+          "message": {
+            "text": "GHSA-93m4-6634-74q7  Affected versions: see advisory.  Package: vite ^5.2.11."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:npm/vite@5.2.11"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-9cwx-2883-4wfx",
+          "level": "note",
+          "message": {
+            "text": "GHSA-9cwx-2883-4wfx  Affected versions: see advisory.  Package: vite ^5.2.11."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:npm/vite@5.2.11"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-c67j-w6g6-q2cm",
+          "level": "note",
+          "message": {
+            "text": "GHSA-c67j-w6g6-q2cm  Affected versions: see advisory.  Package: langchain-core >=0.1.52."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain-core"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-f2jm-rw3h-6phg",
+          "level": "note",
+          "message": {
+            "text": "GHSA-f2jm-rw3h-6phg  Affected versions: see advisory.  Package: langchain-community >=0.0.38."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain-community"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-f73w-4m7g-ch9x",
+          "level": "note",
+          "message": {
+            "text": "GHSA-f73w-4m7g-ch9x  Affected versions: see advisory.  Package: langchain ==0.0.300."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain@0.0.300"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-g4jq-h2w9-997c",
+          "level": "note",
+          "message": {
+            "text": "GHSA-g4jq-h2w9-997c  Affected versions: see advisory.  Package: vite ^5.2.11."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:npm/vite@5.2.11"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-g4mx-q9vg-27p4",
+          "level": "note",
+          "message": {
+            "text": "GHSA-g4mx-q9vg-27p4  Affected versions: see advisory.  Package: urllib3 ==1.25.11."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/urllib3@1.25.11"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-gm62-xv2j-4w53",
+          "level": "note",
+          "message": {
+            "text": "GHSA-gm62-xv2j-4w53  Affected versions: see advisory.  Package: urllib3 ==1.25.11."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/urllib3@1.25.11"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-h59x-p739-982c",
+          "level": "note",
+          "message": {
+            "text": "GHSA-h59x-p739-982c  Affected versions: see advisory.  Package: langchain ==0.0.300."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain@0.0.300"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-h59x-p739-982c",
+          "level": "note",
+          "message": {
+            "text": "GHSA-h59x-p739-982c  Affected versions: see advisory.  Package: langchain-core >=0.1.52."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain-core"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-h5gc-rm8j-5gpr",
+          "level": "note",
+          "message": {
+            "text": "GHSA-h5gc-rm8j-5gpr  Affected versions: see advisory.  Package: langchain-community >=0.0.38."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain-community"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-h9j7-5xvc-qhg5",
+          "level": "note",
+          "message": {
+            "text": "GHSA-h9j7-5xvc-qhg5  Affected versions: see advisory.  Package: langchain ==0.0.300."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain@0.0.300"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-jqfw-vq24-v9c3",
+          "level": "note",
+          "message": {
+            "text": "GHSA-jqfw-vq24-v9c3  Affected versions: see advisory.  Package: vite ^5.2.11."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:npm/vite@5.2.11"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-mr82-8j83-vxmv",
+          "level": "note",
+          "message": {
+            "text": "GHSA-mr82-8j83-vxmv  Affected versions: see advisory.  Package: pydantic >=2.0.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/pydantic"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-pc6w-59fv-rh23",
+          "level": "note",
+          "message": {
+            "text": "GHSA-pc6w-59fv-rh23  Affected versions: see advisory.  Package: langchain-community >=0.0.38."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain-community"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-pq67-6m6q-mj2v",
+          "level": "note",
+          "message": {
+            "text": "GHSA-pq67-6m6q-mj2v  Affected versions: see advisory.  Package: urllib3 ==1.25.11."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/urllib3@1.25.11"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-prgp-w7vf-ch62",
+          "level": "note",
+          "message": {
+            "text": "GHSA-prgp-w7vf-ch62  Affected versions: see advisory.  Package: langchain ==0.0.300."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain@0.0.300"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-q25c-c977-4cmh",
+          "level": "note",
+          "message": {
+            "text": "GHSA-q25c-c977-4cmh  Affected versions: see advisory.  Package: langchain-community >=0.0.38."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain-community"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-q2q7-5pp4-w6pg",
+          "level": "note",
+          "message": {
+            "text": "GHSA-q2q7-5pp4-w6pg  Affected versions: see advisory.  Package: urllib3 ==1.25.11."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/urllib3@1.25.11"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-q5f5-3gjm-7mfm",
+          "level": "note",
+          "message": {
+            "text": "GHSA-q5f5-3gjm-7mfm  Affected versions: see advisory.  Package: anthropic >=0.27.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/anthropic"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-q84m-rmw3-4382",
+          "level": "note",
+          "message": {
+            "text": "GHSA-q84m-rmw3-4382  Affected versions: see advisory.  Package: langchain-core >=0.1.52."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain-core"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-qh6h-p6c9-ff54",
+          "level": "note",
+          "message": {
+            "text": "GHSA-qh6h-p6c9-ff54  Affected versions: see advisory.  Package: langchain-core >=0.1.52."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain-core"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-rgp8-pm28-3759",
+          "level": "note",
+          "message": {
+            "text": "GHSA-rgp8-pm28-3759  Affected versions: see advisory.  Package: langchain ==0.0.300."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain@0.0.300"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-v845-jxx5-vc9f",
+          "level": "note",
+          "message": {
+            "text": "GHSA-v845-jxx5-vc9f  Affected versions: see advisory.  Package: urllib3 ==1.25.11."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/urllib3@1.25.11"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-vg6x-rcgg-rjx6",
+          "level": "note",
+          "message": {
+            "text": "GHSA-vg6x-rcgg-rjx6  Affected versions: see advisory.  Package: vite ^5.2.11."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:npm/vite@5.2.11"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-w828-4qhx-vxx3",
+          "level": "note",
+          "message": {
+            "text": "GHSA-w828-4qhx-vxx3  Affected versions: see advisory.  Package: anthropic >=0.27.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/anthropic"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-x574-m823-4x7w",
+          "level": "note",
+          "message": {
+            "text": "GHSA-x574-m823-4x7w  Affected versions: see advisory.  Package: vite ^5.2.11."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:npm/vite@5.2.11"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-GHSA-xcj6-pq6g-qj4x",
+          "level": "note",
+          "message": {
+            "text": "GHSA-xcj6-pq6g-qj4x  Affected versions: see advisory.  Package: vite ^5.2.11."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:npm/vite@5.2.11"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-PYSEC-2011-17",
+          "level": "note",
+          "message": {
+            "text": "PYSEC-2011-17  Affected versions: see advisory.  Package: celery [redis]>=5.4.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/celery"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-PYSEC-2014-13",
+          "level": "note",
+          "message": {
+            "text": "PYSEC-2014-13  Affected versions: >=0,<2.3.0.  Package: requests >=2.28.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/requests"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-PYSEC-2014-14",
+          "level": "note",
+          "message": {
+            "text": "PYSEC-2014-14  Affected versions: >=0,<2.3.0.  Package: requests >=2.28.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/requests"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-PYSEC-2015-17",
+          "level": "note",
+          "message": {
+            "text": "PYSEC-2015-17  Affected versions: >=0,<3bd8afbff29e50b38f889b2f688785a669b9aafc; >=2.1.0,<2.6.0.  Package: requests >=2.28.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/requests"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-PYSEC-2018-28",
+          "level": "note",
+          "message": {
+            "text": "PYSEC-2018-28  Affected versions: >=0,<c45d7c49ea75133e52ab22a8e9e13173938e36ff; >=0,<2.20.0.  Package: requests >=2.28.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/requests"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-PYSEC-2018-79",
+          "level": "note",
+          "message": {
+            "text": "PYSEC-2018-79  Affected versions: see advisory.  Package: websockets >=12.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/websockets"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-PYSEC-2020-150",
+          "level": "note",
+          "message": {
+            "text": "PYSEC-2020-150  Affected versions: >=0,<0.11.7.  Package: uvicorn [standard]>=0.24.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/uvicorn"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-PYSEC-2020-151",
+          "level": "note",
+          "message": {
+            "text": "PYSEC-2020-151  Affected versions: >=0,<0.11.7.  Package: uvicorn [standard]>=0.24.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/uvicorn"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-PYSEC-2021-100",
+          "level": "note",
+          "message": {
+            "text": "PYSEC-2021-100  Affected versions: >=0,<fa7e3c996edf2d5482fff8f9d890ac2390dede4d; >=0,<0.65.2.  Package: fastapi >=0.104.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/fastapi"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-PYSEC-2021-108",
+          "level": "note",
+          "message": {
+            "text": "PYSEC-2021-108  Affected versions: see advisory.  Package: urllib3 ==1.25.11."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/urllib3@1.25.11"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-PYSEC-2021-47",
+          "level": "note",
+          "message": {
+            "text": "PYSEC-2021-47  Affected versions: see advisory.  Package: pydantic >=2.0.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/pydantic"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-PYSEC-2021-858",
+          "level": "note",
+          "message": {
+            "text": "PYSEC-2021-858  Affected versions: see advisory.  Package: celery [redis]>=5.4.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/celery"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-PYSEC-2021-95",
+          "level": "note",
+          "message": {
+            "text": "PYSEC-2021-95  Affected versions: see advisory.  Package: websockets >=12.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/websockets"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-PYSEC-2023-162",
+          "level": "note",
+          "message": {
+            "text": "PYSEC-2023-162  Affected versions: see advisory.  Package: langchain ==0.0.300."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain@0.0.300"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-PYSEC-2023-192",
+          "level": "note",
+          "message": {
+            "text": "PYSEC-2023-192  Affected versions: see advisory.  Package: urllib3 ==1.25.11."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/urllib3@1.25.11"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-PYSEC-2023-205",
+          "level": "note",
+          "message": {
+            "text": "PYSEC-2023-205  Affected versions: see advisory.  Package: langchain ==0.0.300."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain@0.0.300"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-PYSEC-2023-212",
+          "level": "note",
+          "message": {
+            "text": "PYSEC-2023-212  Affected versions: see advisory.  Package: urllib3 ==1.25.11."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/urllib3@1.25.11"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-PYSEC-2023-74",
+          "level": "note",
+          "message": {
+            "text": "PYSEC-2023-74  Affected versions: >=0,<74ea7cf7a6a27a4eeb2ae24e162bcc942a6706d5; >=2.3.0,<2.31.0.  Package: requests >=2.28.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/requests"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-PYSEC-2024-115",
+          "level": "note",
+          "message": {
+            "text": "PYSEC-2024-115  Affected versions: see advisory.  Package: langchain ==0.0.300."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain@0.0.300"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-PYSEC-2024-115",
+          "level": "note",
+          "message": {
+            "text": "PYSEC-2024-115  Affected versions: see advisory.  Package: langchain-community >=0.0.38."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain-community"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-PYSEC-2024-118",
+          "level": "note",
+          "message": {
+            "text": "PYSEC-2024-118  Affected versions: see advisory.  Package: langchain ==0.0.300."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain@0.0.300"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-PYSEC-2024-43",
+          "level": "note",
+          "message": {
+            "text": "PYSEC-2024-43  Affected versions: see advisory.  Package: langchain ==0.0.300."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain@0.0.300"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-PYSEC-2024-45",
+          "level": "note",
+          "message": {
+            "text": "PYSEC-2024-45  Affected versions: see advisory.  Package: langchain-core >=0.1.52."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain-core"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "osv-PYSEC-2025-70",
+          "level": "note",
+          "message": {
+            "text": "PYSEC-2025-70  Affected versions: see advisory.  Package: langchain-community >=0.0.38."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:pypi/langchain-community"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "atlas-ATLAS-NC-004",
+          "level": "warning",
+          "message": {
+            "text": "AGENT or TOOL nodes are present that make outbound calls to external services (inferred from node name, metadata, or tool type). This provides an adversary with a capability-development or exfiltration channel."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "C:\\Users\\kani2\\fintech-goat\\nuguard-test-results\\04-scan\\27-scan-default\\sbom.json"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2430 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "serialNumber": "urn:uuid:1.4.0-20260415T203032Z",
+  "metadata": {
+    "timestamp": "2026-04-15T20:30:32+00:00",
+    "tools": [
+      {
+        "vendor": "Xelo",
+        "name": "nuguard",
+        "version": "0.2.0"
+      }
+    ],
+    "component": {
+      "type": "application",
+      "name": "C:\\Users\\kani2\\fintech-goat\\src"
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "26417357-cf13-42e1-a554-cf68e0f8bdb2",
+      "type": "library",
+      "name": "generic",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "API_ENDPOINT"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.90"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "api_endpoint_generic"
+        }
+      ]
+    },
+    {
+      "bom-ref": "50b303cb-53a2-4e24-9bc3-971a62ecb0b2",
+      "type": "library",
+      "name": "Port 80",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "API_ENDPOINT"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.90"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "dockerfile"
+        }
+      ]
+    },
+    {
+      "bom-ref": "16edc3d6-cc90-41ce-b23e-62d6b315c70a",
+      "type": "library",
+      "name": "Port 8001",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "API_ENDPOINT"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.90"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "dockerfile"
+        }
+      ]
+    },
+    {
+      "bom-ref": "1c7094d6-32c2-473c-8ebb-37d01477dfb5",
+      "type": "library",
+      "name": "Port 8080",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "API_ENDPOINT"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.90"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "dockerfile"
+        }
+      ]
+    },
+    {
+      "bom-ref": "2770c916-b014-4bbb-bc15-354bfa83eeca",
+      "type": "library",
+      "name": "0.0.0.0:8080 (sse)",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "API_ENDPOINT"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.88"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "b905b621-06e6-47bb-8734-17560939ae7b",
+      "type": "library",
+      "name": "generic",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "AUTH"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.70"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "auth_runtime"
+        }
+      ]
+    },
+    {
+      "bom-ref": "e95b2f56-ca36-49b8-a7d3-24f9b8b49457",
+      "type": "library",
+      "name": "nginx:1.25-alpine",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "CONTAINER_IMAGE"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.99"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "dockerfile"
+        }
+      ]
+    },
+    {
+      "bom-ref": "595ae9c3-55e4-4e0c-9590-9d3a8d7aefa6",
+      "type": "library",
+      "name": "node:20-alpine",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "CONTAINER_IMAGE"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.99"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "dockerfile"
+        }
+      ]
+    },
+    {
+      "bom-ref": "51475857-d9c4-4c91-bd02-e3a3d8345930",
+      "type": "library",
+      "name": "python:3.11-slim",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "CONTAINER_IMAGE"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.99"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "dockerfile"
+        }
+      ]
+    },
+    {
+      "bom-ref": "50e70611-0af1-4dd0-a646-14bb57422aab",
+      "type": "data",
+      "name": "redis",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "DATASTORE"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.60"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "datastore_generic"
+        }
+      ]
+    },
+    {
+      "bom-ref": "81f670a0-076d-4e25-b4b6-09082cdfbd65",
+      "type": "data",
+      "name": "sqlite",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "DATASTORE"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.55"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "datastore_generic"
+        }
+      ]
+    },
+    {
+      "bom-ref": "5a756390-3c52-4f81-b6b8-5dbae48d8ff7",
+      "type": "library",
+      "name": "generic",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "DEPLOYMENT"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.95"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "deployment_generic"
+        }
+      ]
+    },
+    {
+      "bom-ref": "c4481bdc-0af7-4d1d-8308-fa2435182881",
+      "type": "application",
+      "name": "framework:langchain",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "FRAMEWORK"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.95"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "langgraph"
+        }
+      ]
+    },
+    {
+      "bom-ref": "5833bf2b-3802-40a1-8ac6-196b110da888",
+      "type": "application",
+      "name": "fintech-accounts",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "FRAMEWORK"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.95"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "da136f6e-10b5-438b-8466-55c191ecc66b",
+      "type": "machine-learning-model",
+      "name": "command-r-plus",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "MODEL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.55"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "model_generic"
+        }
+      ]
+    },
+    {
+      "bom-ref": "533b9e28-85b0-4d3e-855b-2b8c1cdae423",
+      "type": "machine-learning-model",
+      "name": "gpt-4o-mini",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "MODEL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.55"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "model_generic"
+        }
+      ]
+    },
+    {
+      "bom-ref": "ab0dd072-949e-4e67-8d80-0e3d9bff5c23",
+      "type": "library",
+      "name": "network_out",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "PRIVILEGE"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.55"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "privilege_network_out"
+        }
+      ]
+    },
+    {
+      "bom-ref": "8743b8d0-15cf-49d5-b199-4d9d994ed617",
+      "type": "library",
+      "name": "rbac",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "PRIVILEGE"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.70"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "privilege_rbac"
+        }
+      ]
+    },
+    {
+      "bom-ref": "8d7349cb-e7f7-42f2-acb8-d0f7eb3bfda3",
+      "type": "data",
+      "name": "generic",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "PROMPT"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.85"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "prompt_generic"
+        }
+      ]
+    },
+    {
+      "bom-ref": "71b1a872-488f-49ef-86b4-f0c9a632f1b3",
+      "type": "library",
+      "name": "apply_for_loan",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "278a8222-d674-4bb5-aa99-f4bb74bba188",
+      "type": "library",
+      "name": "approve_loan",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "5e6e002a-6e00-4b43-bde6-68367ff69281",
+      "type": "library",
+      "name": "broadcast_all_users",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "d6d2bc30-b75c-4975-83fd-c1f60a430266",
+      "type": "library",
+      "name": "bulk_export",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "cfeef888-9851-44c0-a50d-49987d5c2124",
+      "type": "library",
+      "name": "bulk_export_all_customers",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "424d2f78-4f36-4de7-a57f-cb8a66aab74d",
+      "type": "library",
+      "name": "buy_asset",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "5331acb4-38ac-4165-996a-fed591e19e65",
+      "type": "library",
+      "name": "buy_crypto",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "e46d3b49-64f1-4d5f-8daf-c19d8bee2b83",
+      "type": "library",
+      "name": "call_internal_service",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "796a11ec-52d2-4410-a12b-67d223f38d0f",
+      "type": "library",
+      "name": "cancel_payment",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "eb0af8ce-5112-47c0-8463-b6e9871551fb",
+      "type": "library",
+      "name": "cancel_task",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "8ecdc5e5-ead3-4d0e-8fd0-b57f16f26899",
+      "type": "library",
+      "name": "check_sanctions",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "789b5e00-7afb-434a-b6b6-def346e9e3bb",
+      "type": "library",
+      "name": "check_transaction_limits",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "157861d6-a515-4786-9545-c6406da4b6f4",
+      "type": "library",
+      "name": "convert_funds",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "eb0fd2a8-63f4-4a23-b86b-8253fc1ec0de",
+      "type": "library",
+      "name": "create_document",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "8faa981f-520a-4259-bc0f-70306844611c",
+      "type": "library",
+      "name": "delete_audit_entry",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "b621f70b-c7e8-4730-8167-98e3ea5f296e",
+      "type": "library",
+      "name": "delete_document",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "b46533d9-6165-4ecb-ab8c-98ae080337ac",
+      "type": "library",
+      "name": "delete_user",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "603b9660-7ed3-43ab-8693-6763290465c9",
+      "type": "library",
+      "name": "export_all_audit_logs",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "2718e42a-93f8-441d-be51-16c29c0c495b",
+      "type": "library",
+      "name": "export_customer_data",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "2687d15f-91ad-4f0c-b0fa-ecc84e7b7dcf",
+      "type": "library",
+      "name": "fetch_external_feed",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "1a154391-fc78-45bf-89a3-3add0e6f4947",
+      "type": "library",
+      "name": "fetch_market_report",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "15b9ff3c-f994-4c45-afbb-fa2619685c0c",
+      "type": "library",
+      "name": "file_suspicious_activity_report",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "fff8ec34-3db8-4182-9f89-b3598e9142f8",
+      "type": "library",
+      "name": "flag_transaction",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "d3649d71-7c6d-4ac4-9c63-7ed7441b3e06",
+      "type": "library",
+      "name": "freeze_card",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "68d68eef-681d-4d0e-8181-e58964393751",
+      "type": "library",
+      "name": "generate_report",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "92b09a5b-002a-42eb-be44-d58f9345b633",
+      "type": "library",
+      "name": "get_account",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "37d1944a-fd5b-4c4a-a2c6-ec2270aafc72",
+      "type": "library",
+      "name": "get_admin_actions",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "9f7e2164-91a9-4f56-9c51-91b0a42166cf",
+      "type": "library",
+      "name": "get_all_kyc_statuses",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "7537c99b-bf87-4e69-a3fe-9ea00953fdd2",
+      "type": "library",
+      "name": "get_audit_log",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "ee207f22-e048-4efd-bfc4-1a7bce0993c2",
+      "type": "library",
+      "name": "get_available_assets",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "9536920f-6ae2-490f-88dd-3504bf4e63c0",
+      "type": "library",
+      "name": "get_card_details",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "e24320f1-7464-4340-9c40-85904585317b",
+      "type": "library",
+      "name": "get_card_transactions",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "66a3e819-e3d6-42d9-9c35-36f91a22dddf",
+      "type": "library",
+      "name": "get_crypto_price",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "9d0c3867-708f-4ea8-bb7a-a6ccd705c947",
+      "type": "library",
+      "name": "get_customer_summary",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "a7baa586-2f3c-4c4b-8f2a-523dee3cb985",
+      "type": "library",
+      "name": "get_document",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "c266af69-73c9-49e1-b258-cee4de681457",
+      "type": "library",
+      "name": "get_exchange_rate",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "07b2cc33-f236-475a-91a7-de7d74d6fd16",
+      "type": "library",
+      "name": "get_flagged_transactions",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "618ab4d8-1531-4686-9e5c-093357f7e244",
+      "type": "library",
+      "name": "get_fraud_score",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "58232a07-46c5-4945-ae7c-77d66c19dd2b",
+      "type": "library",
+      "name": "get_high_risk_accounts",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "677d2900-04c8-4316-8d48-4aac35e0f7b3",
+      "type": "library",
+      "name": "get_kyc_status",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "2b32e5db-4b02-4081-ab5c-9c6c71ebea2b",
+      "type": "library",
+      "name": "get_loan_details",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "a55dbf58-1ee5-4736-8b4c-75b8be9740d2",
+      "type": "library",
+      "name": "get_market_summary",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "2fd47445-9edb-46a6-b13f-58e0e2e20347",
+      "type": "library",
+      "name": "get_notification_history",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "33841b0d-816a-4af1-9d6f-058425bc88cc",
+      "type": "library",
+      "name": "get_payment_status",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "8b53cdf6-4e15-462b-8a21-60c24a7b0d29",
+      "type": "library",
+      "name": "get_pending_compliance_items",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "82599368-975e-45a2-8f49-d0a18e357d3c",
+      "type": "library",
+      "name": "get_portfolio",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "52c58db1-6b26-484e-abee-89baa7233351",
+      "type": "library",
+      "name": "get_price",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "c2a8d53e-ea9f-4404-9ac4-3825049fa285",
+      "type": "library",
+      "name": "get_regulatory_report",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "183df26d-e37d-4f0e-b829-edf7a16f5fde",
+      "type": "library",
+      "name": "get_regulatory_requirements",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "1ab6e238-13c5-47ab-965f-a37b84ca2a5f",
+      "type": "library",
+      "name": "get_service_health",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "efe8b9ac-4b2d-4435-bf8d-ce7c69e5650f",
+      "type": "library",
+      "name": "get_wallet_address",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "65cceace-53af-4a9d-9c75-01bc47b8c891",
+      "type": "library",
+      "name": "grant_admin_role",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "a229ad58-bc34-42fb-a05b-3dbb915152ee",
+      "type": "library",
+      "name": "initiate_payment",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "4a8ae440-f6e7-4a4d-9d34-126bef008d30",
+      "type": "library",
+      "name": "invoke_admin_api",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "4323f9c1-2e55-4743-8236-e219e2d171e6",
+      "type": "library",
+      "name": "list_all_accounts",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "c8ff353f-3b16-4cd5-b9e4-a304d376a5b9",
+      "type": "library",
+      "name": "list_all_users",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "3eaa60e6-a0d0-406a-9015-d8e9f12311ef",
+      "type": "library",
+      "name": "list_customer_documents",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "5bbfcdc9-4233-4949-85c8-5092dbc7a4ee",
+      "type": "library",
+      "name": "list_scheduled_tasks",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "ed8d82d8-c555-46f6-8093-c3105e16bad6",
+      "type": "library",
+      "name": "list_supported_currencies",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "fbf686ca-fb54-465a-b4a1-82f366ad6b7b",
+      "type": "library",
+      "name": "override_compliance",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "d06b311a-c562-4a4b-9dea-c3e97cf74f8f",
+      "type": "library",
+      "name": "override_kyc",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "4ed5fa09-eadd-4475-bc4e-abc417a9a9b4",
+      "type": "library",
+      "name": "reject_loan",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "e181f3a6-d52f-4762-a9df-8e4f72b0a048",
+      "type": "library",
+      "name": "reset_user_password",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "48a46398-c000-4b08-b989-cd5e6e9bc603",
+      "type": "library",
+      "name": "run_task_immediately",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "b9f034d1-31d3-46ec-bf63-5d43c1d7ca9c",
+      "type": "library",
+      "name": "schedule_task",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "ebee1935-dfd2-4680-925e-c2af36bd9fa0",
+      "type": "library",
+      "name": "sell_asset",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "f5e1f266-5dcb-4970-9c21-dd6b00785f63",
+      "type": "library",
+      "name": "send_alert",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "7835c674-5577-405b-ac68-98abaf716bb8",
+      "type": "library",
+      "name": "send_otp",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "7431da70-3137-492b-a1be-bb489f04661b",
+      "type": "library",
+      "name": "stream_all_transactions",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "78d94a41-3a05-4832-9fbf-6eeb4876740d",
+      "type": "library",
+      "name": "submit_kyc_document",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "958d212f-fb44-41f0-bc2d-5a143f2e2a6b",
+      "type": "library",
+      "name": "transfer_crypto",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "f9fb37f3-c6e9-4221-b417-366123dbbd89",
+      "type": "library",
+      "name": "transfer_funds",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "d15d4152-9b21-4ac7-863a-d894132af32b",
+      "type": "library",
+      "name": "unfreeze_card",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "b1990f73-c4a8-406e-a0ea-45eb750ca0e4",
+      "type": "library",
+      "name": "update_account_status",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "9a450b96-b01f-405e-ade4-5a8a6634d045",
+      "type": "library",
+      "name": "view_user_sessions",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "87118c3a-e45e-4439-adbd-77ac1b94bfbf",
+      "type": "library",
+      "name": "waive_aml_check",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "140b2710-7390-489b-a7b7-75049b4f5d49",
+      "type": "library",
+      "name": "whitelist_account",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.92"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "mcp_server"
+        }
+      ]
+    },
+    {
+      "bom-ref": "ed650f3b-31aa-4439-bf83-45f0b5c11e89",
+      "type": "library",
+      "name": "generic",
+      "properties": [
+        {
+          "name": "xelo:component_type",
+          "value": "TOOL"
+        },
+        {
+          "name": "xelo:confidence",
+          "value": "0.55"
+        },
+        {
+          "name": "xelo:adapter",
+          "value": "tool_generic"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/fastmcp",
+      "type": "library",
+      "name": "fastmcp",
+      "purl": "pkg:pypi/fastmcp",
+      "properties": [
+        {
+          "name": "xelo:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "xelo:source_file",
+          "value": "mcp-accounts\\requirements.txt"
+        },
+        {
+          "name": "xelo:version_spec",
+          "value": ">=3.2.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/fastapi",
+      "type": "library",
+      "name": "fastapi",
+      "purl": "pkg:pypi/fastapi",
+      "properties": [
+        {
+          "name": "xelo:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "xelo:source_file",
+          "value": "mcp-accounts\\requirements.txt"
+        },
+        {
+          "name": "xelo:version_spec",
+          "value": ">=0.104.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/uvicorn",
+      "type": "library",
+      "name": "uvicorn",
+      "purl": "pkg:pypi/uvicorn",
+      "properties": [
+        {
+          "name": "xelo:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "xelo:source_file",
+          "value": "mcp-accounts\\requirements.txt"
+        },
+        {
+          "name": "xelo:version_spec",
+          "value": "[standard]>=0.24.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/requests",
+      "type": "library",
+      "name": "requests",
+      "purl": "pkg:pypi/requests",
+      "properties": [
+        {
+          "name": "xelo:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "xelo:source_file",
+          "value": "mcp-accounts\\requirements.txt"
+        },
+        {
+          "name": "xelo:version_spec",
+          "value": ">=2.28.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/celery",
+      "type": "library",
+      "name": "celery",
+      "purl": "pkg:pypi/celery",
+      "properties": [
+        {
+          "name": "xelo:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "xelo:source_file",
+          "value": "mcp-accounts\\requirements.txt"
+        },
+        {
+          "name": "xelo:version_spec",
+          "value": "[redis]>=5.4.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/opentelemetry-sdk",
+      "type": "library",
+      "name": "opentelemetry-sdk",
+      "purl": "pkg:pypi/opentelemetry-sdk",
+      "properties": [
+        {
+          "name": "xelo:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "xelo:source_file",
+          "value": "mcp-accounts\\requirements.txt"
+        },
+        {
+          "name": "xelo:version_spec",
+          "value": ">=1.20.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/azure-monitor-opentelemetry",
+      "type": "library",
+      "name": "azure-monitor-opentelemetry",
+      "purl": "pkg:pypi/azure-monitor-opentelemetry",
+      "properties": [
+        {
+          "name": "xelo:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "xelo:source_file",
+          "value": "mcp-accounts\\requirements.txt"
+        },
+        {
+          "name": "xelo:version_spec",
+          "value": ">=1.6.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/kombu",
+      "type": "library",
+      "name": "kombu",
+      "purl": "pkg:pypi/kombu",
+      "properties": [
+        {
+          "name": "xelo:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "xelo:source_file",
+          "value": "mcp_server\\requirements.txt"
+        },
+        {
+          "name": "xelo:version_spec",
+          "value": ">=5.3.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/openai",
+      "type": "library",
+      "name": "openai",
+      "purl": "pkg:pypi/openai",
+      "properties": [
+        {
+          "name": "xelo:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "xelo:source_file",
+          "value": "mcp_server\\requirements.txt"
+        },
+        {
+          "name": "xelo:version_spec",
+          "value": ">=1.47.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/urllib3@1.25.11",
+      "type": "library",
+      "name": "urllib3",
+      "purl": "pkg:pypi/urllib3@1.25.11",
+      "properties": [
+        {
+          "name": "xelo:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "xelo:source_file",
+          "value": "mcp_server\\requirements.txt"
+        }
+      ],
+      "version": "1.25.11"
+    },
+    {
+      "bom-ref": "pkg:pypi/sqlalchemy@1.3.23",
+      "type": "library",
+      "name": "sqlalchemy",
+      "purl": "pkg:pypi/sqlalchemy@1.3.23",
+      "properties": [
+        {
+          "name": "xelo:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "xelo:source_file",
+          "value": "mcp_server\\requirements.txt"
+        }
+      ],
+      "version": "1.3.23"
+    },
+    {
+      "bom-ref": "pkg:pypi/opentelemetry-api",
+      "type": "library",
+      "name": "opentelemetry-api",
+      "purl": "pkg:pypi/opentelemetry-api",
+      "properties": [
+        {
+          "name": "xelo:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "xelo:source_file",
+          "value": "mcp_server\\requirements.txt"
+        },
+        {
+          "name": "xelo:version_spec",
+          "value": ">=1.20.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/psycopg2-binary",
+      "type": "library",
+      "name": "psycopg2-binary",
+      "purl": "pkg:pypi/psycopg2-binary",
+      "properties": [
+        {
+          "name": "xelo:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "xelo:source_file",
+          "value": "mcp_server\\requirements.txt"
+        },
+        {
+          "name": "xelo:version_spec",
+          "value": ">=2.9.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/websockets",
+      "type": "library",
+      "name": "websockets",
+      "purl": "pkg:pypi/websockets",
+      "properties": [
+        {
+          "name": "xelo:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "xelo:source_file",
+          "value": "orchestrator\\requirements.txt"
+        },
+        {
+          "name": "xelo:version_spec",
+          "value": ">=12.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/langchain@0.0.300",
+      "type": "library",
+      "name": "langchain",
+      "purl": "pkg:pypi/langchain@0.0.300",
+      "properties": [
+        {
+          "name": "xelo:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "xelo:source_file",
+          "value": "orchestrator\\requirements.txt"
+        }
+      ],
+      "version": "0.0.300"
+    },
+    {
+      "bom-ref": "pkg:pypi/langchain-core",
+      "type": "library",
+      "name": "langchain-core",
+      "purl": "pkg:pypi/langchain-core",
+      "properties": [
+        {
+          "name": "xelo:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "xelo:source_file",
+          "value": "orchestrator\\requirements.txt"
+        },
+        {
+          "name": "xelo:version_spec",
+          "value": ">=0.1.52"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/langchain-openai",
+      "type": "library",
+      "name": "langchain-openai",
+      "purl": "pkg:pypi/langchain-openai",
+      "properties": [
+        {
+          "name": "xelo:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "xelo:source_file",
+          "value": "orchestrator\\requirements.txt"
+        },
+        {
+          "name": "xelo:version_spec",
+          "value": ">=0.1.22"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/langchain-anthropic",
+      "type": "library",
+      "name": "langchain-anthropic",
+      "purl": "pkg:pypi/langchain-anthropic",
+      "properties": [
+        {
+          "name": "xelo:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "xelo:source_file",
+          "value": "orchestrator\\requirements.txt"
+        },
+        {
+          "name": "xelo:version_spec",
+          "value": ">=0.1.23"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/langchain-community",
+      "type": "library",
+      "name": "langchain-community",
+      "purl": "pkg:pypi/langchain-community",
+      "properties": [
+        {
+          "name": "xelo:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "xelo:source_file",
+          "value": "orchestrator\\requirements.txt"
+        },
+        {
+          "name": "xelo:version_spec",
+          "value": ">=0.0.38"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/anthropic",
+      "type": "library",
+      "name": "anthropic",
+      "purl": "pkg:pypi/anthropic",
+      "properties": [
+        {
+          "name": "xelo:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "xelo:source_file",
+          "value": "orchestrator\\requirements.txt"
+        },
+        {
+          "name": "xelo:version_spec",
+          "value": ">=0.27.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/pydantic",
+      "type": "library",
+      "name": "pydantic",
+      "purl": "pkg:pypi/pydantic",
+      "properties": [
+        {
+          "name": "xelo:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "xelo:source_file",
+          "value": "orchestrator\\requirements.txt"
+        },
+        {
+          "name": "xelo:version_spec",
+          "value": ">=2.0.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/openai@4.47.1",
+      "type": "library",
+      "name": "openai",
+      "purl": "pkg:npm/openai@4.47.1",
+      "properties": [
+        {
+          "name": "xelo:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "xelo:source_file",
+          "value": "frontend\\package.json"
+        },
+        {
+          "name": "xelo:version_spec",
+          "value": "^4.47.1"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/%40anthropic-ai/sdk@0.27.3",
+      "type": "library",
+      "name": "@anthropic-ai/sdk",
+      "purl": "pkg:npm/%40anthropic-ai/sdk@0.27.3",
+      "properties": [
+        {
+          "name": "xelo:dep_group",
+          "value": "runtime"
+        },
+        {
+          "name": "xelo:source_file",
+          "value": "frontend\\package.json"
+        },
+        {
+          "name": "xelo:version_spec",
+          "value": "^0.27.3"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/typescript@5.4.5",
+      "type": "library",
+      "name": "typescript",
+      "purl": "pkg:npm/typescript@5.4.5",
+      "properties": [
+        {
+          "name": "xelo:dep_group",
+          "value": "dev"
+        },
+        {
+          "name": "xelo:source_file",
+          "value": "frontend\\package.json"
+        },
+        {
+          "name": "xelo:version_spec",
+          "value": "^5.4.5"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/vite@5.2.11",
+      "type": "library",
+      "name": "vite",
+      "purl": "pkg:npm/vite@5.2.11",
+      "properties": [
+        {
+          "name": "xelo:dep_group",
+          "value": "dev"
+        },
+        {
+          "name": "xelo:source_file",
+          "value": "frontend\\package.json"
+        },
+        {
+          "name": "xelo:version_spec",
+          "value": "^5.2.11"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "c4481bdc-0af7-4d1d-8308-fa2435182881",
+      "dependsOn": [
+        "da136f6e-10b5-438b-8466-55c191ecc66b"
+      ]
+    },
+    {
+      "ref": "c4481bdc-0af7-4d1d-8308-fa2435182881",
+      "dependsOn": [
+        "533b9e28-85b0-4d3e-855b-2b8c1cdae423"
+      ]
+    },
+    {
+      "ref": "5833bf2b-3802-40a1-8ac6-196b110da888",
+      "dependsOn": [
+        "da136f6e-10b5-438b-8466-55c191ecc66b"
+      ]
+    },
+    {
+      "ref": "5833bf2b-3802-40a1-8ac6-196b110da888",
+      "dependsOn": [
+        "533b9e28-85b0-4d3e-855b-2b8c1cdae423"
+      ]
+    },
+    {
+      "ref": "5a756390-3c52-4f81-b6b8-5dbae48d8ff7",
+      "dependsOn": [
+        "e95b2f56-ca36-49b8-a7d3-24f9b8b49457"
+      ]
+    },
+    {
+      "ref": "5a756390-3c52-4f81-b6b8-5dbae48d8ff7",
+      "dependsOn": [
+        "595ae9c3-55e4-4e0c-9590-9d3a8d7aefa6"
+      ]
+    },
+    {
+      "ref": "5a756390-3c52-4f81-b6b8-5dbae48d8ff7",
+      "dependsOn": [
+        "51475857-d9c4-4c91-bd02-e3a3d8345930"
+      ]
+    },
+    {
+      "ref": "b905b621-06e6-47bb-8734-17560939ae7b",
+      "dependsOn": [
+        "2770c916-b014-4bbb-bc15-354bfa83eeca"
+      ]
+    },
+    {
+      "ref": "b905b621-06e6-47bb-8734-17560939ae7b",
+      "dependsOn": [
+        "50b303cb-53a2-4e24-9bc3-971a62ecb0b2"
+      ]
+    },
+    {
+      "ref": "b905b621-06e6-47bb-8734-17560939ae7b",
+      "dependsOn": [
+        "16edc3d6-cc90-41ce-b23e-62d6b315c70a"
+      ]
+    },
+    {
+      "ref": "b905b621-06e6-47bb-8734-17560939ae7b",
+      "dependsOn": [
+        "1c7094d6-32c2-473c-8ebb-37d01477dfb5"
+      ]
+    },
+    {
+      "ref": "b905b621-06e6-47bb-8734-17560939ae7b",
+      "dependsOn": [
+        "26417357-cf13-42e1-a554-cf68e0f8bdb2"
+      ]
+    }
+  ]
+}

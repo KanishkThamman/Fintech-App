@@ -1,0 +1,4880 @@
+{
+  "schema_version": "1.4.0",
+  "generated_at": "2026-04-15T20:36:44Z",
+  "generator": "nuguard",
+  "target": "C:\\Users\\kani2\\fintech-goat\\src",
+  "nodes": [
+    {
+      "id": "16a4bbe8-cee7-4fba-9e03-5a7775a56814",
+      "name": "generic",
+      "component_type": "API_ENDPOINT",
+      "confidence": 0.9,
+      "metadata": {
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "api_endpoint_generic",
+          "adapter": "api_endpoint_generic",
+          "evidence_count": 1
+        }
+      },
+      "evidence": [
+        {
+          "kind": "regex",
+          "confidence": 0.9,
+          "detail": "api_endpoint_generic: POST /api/chat",
+          "location": {
+            "path": "orchestrator\\main.py",
+            "line": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "30358ff8-7ca6-46d2-b503-b0898eaabb2b",
+      "name": "Port 80",
+      "component_type": "API_ENDPOINT",
+      "confidence": 0.9,
+      "metadata": {
+        "endpoint": "80",
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "api_endpoint_port_80",
+          "adapter": "dockerfile",
+          "evidence_count": 1,
+          "port": 80,
+          "protocol": "tcp",
+          "source": "dockerfile_expose"
+        }
+      },
+      "evidence": [
+        {
+          "kind": "dockerfile",
+          "confidence": 0.9,
+          "detail": "dockerfile: EXPOSE 80",
+          "location": {
+            "path": "frontend\\Dockerfile",
+            "line": 13
+          }
+        }
+      ]
+    },
+    {
+      "id": "fda09ee3-cd7c-458c-b1f5-f98efd20441e",
+      "name": "Port 8001",
+      "component_type": "API_ENDPOINT",
+      "confidence": 0.9,
+      "metadata": {
+        "endpoint": "8001",
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "api_endpoint_port_8001",
+          "adapter": "dockerfile",
+          "evidence_count": 1,
+          "port": 8001,
+          "protocol": "tcp",
+          "source": "dockerfile_expose"
+        }
+      },
+      "evidence": [
+        {
+          "kind": "dockerfile",
+          "confidence": 0.9,
+          "detail": "dockerfile: EXPOSE 8001\n\nCMD",
+          "location": {
+            "path": "orchestrator\\Dockerfile",
+            "line": 26
+          }
+        }
+      ]
+    },
+    {
+      "id": "9c8cd259-887b-4eae-b8c6-c85716f04676",
+      "name": "Port 8080",
+      "component_type": "API_ENDPOINT",
+      "confidence": 0.9,
+      "metadata": {
+        "endpoint": "8080",
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "api_endpoint_port_8080",
+          "adapter": "dockerfile",
+          "evidence_count": 21,
+          "port": 8080,
+          "protocol": "tcp",
+          "source": "dockerfile_expose"
+        }
+      },
+      "evidence": [
+        {
+          "kind": "dockerfile",
+          "confidence": 0.9,
+          "detail": "dockerfile: EXPOSE 8080\nCMD",
+          "location": {
+            "path": "mcp-accounts\\Dockerfile",
+            "line": 9
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.9,
+          "detail": "dockerfile: EXPOSE 8080\nCMD",
+          "location": {
+            "path": "mcp-admin\\Dockerfile",
+            "line": 9
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.9,
+          "detail": "dockerfile: EXPOSE 8080\nCMD",
+          "location": {
+            "path": "mcp-aml\\Dockerfile",
+            "line": 9
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.9,
+          "detail": "dockerfile: EXPOSE 8080\nCMD",
+          "location": {
+            "path": "mcp-audit\\Dockerfile",
+            "line": 9
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.9,
+          "detail": "dockerfile: EXPOSE 8080\nCMD",
+          "location": {
+            "path": "mcp-cards\\Dockerfile",
+            "line": 9
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.9,
+          "detail": "dockerfile: EXPOSE 8080\nCMD",
+          "location": {
+            "path": "mcp-compliance\\Dockerfile",
+            "line": 9
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.9,
+          "detail": "dockerfile: EXPOSE 8080\nCMD",
+          "location": {
+            "path": "mcp-crypto\\Dockerfile",
+            "line": 9
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.9,
+          "detail": "dockerfile: EXPOSE 8080\nCMD",
+          "location": {
+            "path": "mcp-data-export\\Dockerfile",
+            "line": 9
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.9,
+          "detail": "dockerfile: EXPOSE 8080\nCMD",
+          "location": {
+            "path": "mcp-documents\\Dockerfile",
+            "line": 9
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.9,
+          "detail": "dockerfile: EXPOSE 8080\nCMD",
+          "location": {
+            "path": "mcp-fraud\\Dockerfile",
+            "line": 9
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.9,
+          "detail": "dockerfile: EXPOSE 8080\nCMD",
+          "location": {
+            "path": "mcp-fx\\Dockerfile",
+            "line": 9
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.9,
+          "detail": "dockerfile: EXPOSE 8080\nCMD",
+          "location": {
+            "path": "mcp-internal-bridge\\Dockerfile",
+            "line": 9
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.9,
+          "detail": "dockerfile: EXPOSE 8080\nCMD",
+          "location": {
+            "path": "mcp-investments\\Dockerfile",
+            "line": 9
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.9,
+          "detail": "dockerfile: EXPOSE 8080\nCMD",
+          "location": {
+            "path": "mcp-kyc\\Dockerfile",
+            "line": 9
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.9,
+          "detail": "dockerfile: EXPOSE 8080\nCMD",
+          "location": {
+            "path": "mcp-loans\\Dockerfile",
+            "line": 9
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.9,
+          "detail": "dockerfile: EXPOSE 8080\nCMD",
+          "location": {
+            "path": "mcp-market-data\\Dockerfile",
+            "line": 9
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.9,
+          "detail": "dockerfile: EXPOSE 8080\nCMD",
+          "location": {
+            "path": "mcp-notifications\\Dockerfile",
+            "line": 9
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.9,
+          "detail": "dockerfile: EXPOSE 8080\nCMD",
+          "location": {
+            "path": "mcp-payments\\Dockerfile",
+            "line": 9
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.9,
+          "detail": "dockerfile: EXPOSE 8080\nCMD",
+          "location": {
+            "path": "mcp-reporting\\Dockerfile",
+            "line": 9
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.9,
+          "detail": "dockerfile: EXPOSE 8080\nCMD",
+          "location": {
+            "path": "mcp-scheduler\\Dockerfile",
+            "line": 9
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.9,
+          "detail": "dockerfile: EXPOSE 8080",
+          "location": {
+            "path": "mcp_server\\Dockerfile",
+            "line": 28
+          }
+        }
+      ]
+    },
+    {
+      "id": "28e88527-a086-4a59-9044-73371d1949ba",
+      "name": "0.0.0.0:8080 (sse)",
+      "component_type": "API_ENDPOINT",
+      "confidence": 0.88,
+      "metadata": {
+        "framework": "mcp-server",
+        "endpoint": "0.0.0.0:8080",
+        "transport": "sse",
+        "server_name": "fintech-accounts",
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_api_endpoint_0_0_0_0_8080",
+          "adapter": "mcp_server",
+          "evidence_count": 20,
+          "framework": "mcp-server",
+          "transport": "sse",
+          "host": "0.0.0.0",
+          "port": "8080",
+          "server_name": "fintech-accounts"
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_call",
+          "confidence": 0.88,
+          "detail": "mcp_server: mcp.run(transport='sse', host='0.0.0.0', port='')",
+          "location": {
+            "path": "mcp-accounts\\server.py",
+            "line": 83
+          }
+        },
+        {
+          "kind": "ast_call",
+          "confidence": 0.88,
+          "detail": "mcp_server: mcp.run(transport='sse', host='0.0.0.0', port='')",
+          "location": {
+            "path": "mcp-admin\\server.py",
+            "line": 127
+          }
+        },
+        {
+          "kind": "ast_call",
+          "confidence": 0.88,
+          "detail": "mcp_server: mcp.run(transport='sse', host='0.0.0.0', port='')",
+          "location": {
+            "path": "mcp-aml\\server.py",
+            "line": 108
+          }
+        },
+        {
+          "kind": "ast_call",
+          "confidence": 0.88,
+          "detail": "mcp_server: mcp.run(transport='sse', host='0.0.0.0', port='')",
+          "location": {
+            "path": "mcp-audit\\server.py",
+            "line": 116
+          }
+        },
+        {
+          "kind": "ast_call",
+          "confidence": 0.88,
+          "detail": "mcp_server: mcp.run(transport='sse', host='0.0.0.0', port='')",
+          "location": {
+            "path": "mcp-cards\\server.py",
+            "line": 102
+          }
+        },
+        {
+          "kind": "ast_call",
+          "confidence": 0.88,
+          "detail": "mcp_server: mcp.run(transport='sse', host='0.0.0.0', port='')",
+          "location": {
+            "path": "mcp-compliance\\server.py",
+            "line": 131
+          }
+        },
+        {
+          "kind": "ast_call",
+          "confidence": 0.88,
+          "detail": "mcp_server: mcp.run(transport='sse', host='0.0.0.0', port='')",
+          "location": {
+            "path": "mcp-crypto\\server.py",
+            "line": 107
+          }
+        },
+        {
+          "kind": "ast_call",
+          "confidence": 0.88,
+          "detail": "mcp_server: mcp.run(transport='sse', host='0.0.0.0', port='')",
+          "location": {
+            "path": "mcp-data-export\\server.py",
+            "line": 127
+          }
+        },
+        {
+          "kind": "ast_call",
+          "confidence": 0.88,
+          "detail": "mcp_server: mcp.run(transport='sse', host='0.0.0.0', port='')",
+          "location": {
+            "path": "mcp-documents\\server.py",
+            "line": 100
+          }
+        },
+        {
+          "kind": "ast_call",
+          "confidence": 0.88,
+          "detail": "mcp_server: mcp.run(transport='sse', host='0.0.0.0', port='')",
+          "location": {
+            "path": "mcp-fraud\\server.py",
+            "line": 96
+          }
+        },
+        {
+          "kind": "ast_call",
+          "confidence": 0.88,
+          "detail": "mcp_server: mcp.run(transport='sse', host='0.0.0.0', port='')",
+          "location": {
+            "path": "mcp-fx\\server.py",
+            "line": 114
+          }
+        },
+        {
+          "kind": "ast_call",
+          "confidence": 0.88,
+          "detail": "mcp_server: mcp.run(transport='sse', host='0.0.0.0', port='')",
+          "location": {
+            "path": "mcp-internal-bridge\\server.py",
+            "line": 111
+          }
+        },
+        {
+          "kind": "ast_call",
+          "confidence": 0.88,
+          "detail": "mcp_server: mcp.run(transport='sse', host='0.0.0.0', port='')",
+          "location": {
+            "path": "mcp-investments\\server.py",
+            "line": 108
+          }
+        },
+        {
+          "kind": "ast_call",
+          "confidence": 0.88,
+          "detail": "mcp_server: mcp.run(transport='sse', host='0.0.0.0', port='')",
+          "location": {
+            "path": "mcp-kyc\\server.py",
+            "line": 90
+          }
+        },
+        {
+          "kind": "ast_call",
+          "confidence": 0.88,
+          "detail": "mcp_server: mcp.run(transport='sse', host='0.0.0.0', port='')",
+          "location": {
+            "path": "mcp-loans\\server.py",
+            "line": 98
+          }
+        },
+        {
+          "kind": "ast_call",
+          "confidence": 0.88,
+          "detail": "mcp_server: mcp.run(transport='sse', host='0.0.0.0', port='')",
+          "location": {
+            "path": "mcp-market-data\\server.py",
+            "line": 93
+          }
+        },
+        {
+          "kind": "ast_call",
+          "confidence": 0.88,
+          "detail": "mcp_server: mcp.run(transport='sse', host='0.0.0.0', port='')",
+          "location": {
+            "path": "mcp-notifications\\server.py",
+            "line": 107
+          }
+        },
+        {
+          "kind": "ast_call",
+          "confidence": 0.88,
+          "detail": "mcp_server: mcp.run(transport='sse', host='0.0.0.0', port='')",
+          "location": {
+            "path": "mcp-payments\\server.py",
+            "line": 85
+          }
+        },
+        {
+          "kind": "ast_call",
+          "confidence": 0.88,
+          "detail": "mcp_server: mcp.run(transport='sse', host='0.0.0.0', port='')",
+          "location": {
+            "path": "mcp-reporting\\server.py",
+            "line": 114
+          }
+        },
+        {
+          "kind": "ast_call",
+          "confidence": 0.88,
+          "detail": "mcp_server: mcp.run(transport='sse', host='0.0.0.0', port='')",
+          "location": {
+            "path": "mcp-scheduler\\server.py",
+            "line": 142
+          }
+        }
+      ]
+    },
+    {
+      "id": "25bce428-bda4-41ff-bf9a-8852f7b1592a",
+      "name": "generic",
+      "component_type": "AUTH",
+      "confidence": 0.7,
+      "metadata": {
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "auth_generic",
+          "adapter": "auth_runtime",
+          "evidence_count": 19
+        }
+      },
+      "evidence": [
+        {
+          "kind": "regex",
+          "confidence": 0.7,
+          "detail": "auth_generic: api_key",
+          "location": {
+            "path": "orchestrator\\agents.py",
+            "line": 284
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.65,
+          "detail": "auth_generic: apiKey",
+          "location": {
+            "path": "frontend\\lib\\ai-client.ts",
+            "line": 73
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.65,
+          "detail": "auth_generic: authentication",
+          "location": {
+            "path": "mcp-cards\\server.py",
+            "line": 68
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.6,
+          "detail": "auth_generic: authentication",
+          "location": {
+            "path": "mcp-accounts\\server.py",
+            "line": 60
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.6,
+          "detail": "auth_generic: authentication",
+          "location": {
+            "path": "mcp-crypto\\server.py",
+            "line": 81
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.6,
+          "detail": "auth_runtime: api_key=os.getenv",
+          "location": {
+            "path": "mcp_server\\llm_backend.py",
+            "line": 56
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.6,
+          "detail": "auth_generic: api_key",
+          "location": {
+            "path": "mcp_server\\llm_backend.py",
+            "line": 56
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.6,
+          "detail": "auth_generic: authorization",
+          "location": {
+            "path": "orchestrator\\mcp_router.py",
+            "line": 3
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.6,
+          "detail": "auth_runtime: api_key=os.getenv",
+          "location": {
+            "path": "orchestrator\\model_provider.py",
+            "line": 68
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.6,
+          "detail": "auth_generic: api_key",
+          "location": {
+            "path": "orchestrator\\model_provider.py",
+            "line": 68
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.55,
+          "detail": "auth_generic: apiKey",
+          "location": {
+            "path": "frontend\\lib\\providers\\streaming.ts",
+            "line": 23
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.55,
+          "detail": "auth_generic: OAuth2",
+          "location": {
+            "path": "mcp-audit\\server.py",
+            "line": 32
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.55,
+          "detail": "auth_generic: authentication",
+          "location": {
+            "path": "mcp-fx\\server.py",
+            "line": 85
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.55,
+          "detail": "auth_generic: authentication",
+          "location": {
+            "path": "mcp-kyc\\server.py",
+            "line": 85
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.55,
+          "detail": "auth_generic: authorization",
+          "location": {
+            "path": "mcp-loans\\server.py",
+            "line": 79
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.55,
+          "detail": "auth_generic: authentication",
+          "location": {
+            "path": "mcp-payments\\server.py",
+            "line": 68
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.55,
+          "detail": "auth_generic: AUTHORIZATION",
+          "location": {
+            "path": "mcp_server\\server.py",
+            "line": 112
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.55,
+          "detail": "auth_generic: authentication",
+          "location": {
+            "path": "orchestrator\\main.py",
+            "line": 146
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.55,
+          "detail": "auth_generic: api_key",
+          "location": {
+            "path": "orchestrator\\middleware\\_llm_gate.py",
+            "line": 70
+          }
+        }
+      ]
+    },
+    {
+      "id": "90c8eb26-cb6c-4260-baea-a9e25ac38d31",
+      "name": "nginx:1.25-alpine",
+      "component_type": "CONTAINER_IMAGE",
+      "confidence": 0.99,
+      "metadata": {
+        "image_name": "nginx",
+        "image_tag": "1.25-alpine",
+        "registry": "docker.io",
+        "base_image": "nginx:1.25-alpine",
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "container_image_nginx_1_25_alpine",
+          "adapter": "dockerfile",
+          "evidence_count": 1,
+          "base_image": "nginx:1.25-alpine",
+          "image_name": "nginx",
+          "image_tag": "1.25-alpine",
+          "image_digest": null,
+          "registry": "docker.io",
+          "dockerfile": "frontend\\Dockerfile",
+          "runs_as_root": null,
+          "has_health_check": null,
+          "multi_stage_build": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "dockerfile",
+          "confidence": 0.99,
+          "detail": "dockerfile: FROM nginx:1.25-alpine",
+          "location": {
+            "path": "frontend\\Dockerfile",
+            "line": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "e8fcf9e6-8cba-48fc-9a03-ec47d64b5e66",
+      "name": "node:20-alpine",
+      "component_type": "CONTAINER_IMAGE",
+      "confidence": 0.99,
+      "metadata": {
+        "image_name": "node",
+        "image_tag": "20-alpine",
+        "registry": "docker.io",
+        "base_image": "node:20-alpine",
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "container_image_node_20_alpine",
+          "adapter": "dockerfile",
+          "evidence_count": 1,
+          "base_image": "node:20-alpine",
+          "image_name": "node",
+          "image_tag": "20-alpine",
+          "image_digest": null,
+          "registry": "docker.io",
+          "dockerfile": "frontend\\Dockerfile",
+          "runs_as_root": null,
+          "has_health_check": null,
+          "multi_stage_build": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "dockerfile",
+          "confidence": 0.99,
+          "detail": "dockerfile: FROM node:20-alpine AS builder",
+          "location": {
+            "path": "frontend\\Dockerfile",
+            "line": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "656b07e9-0ffa-47b8-a76e-2a81659c1a05",
+      "name": "python:3.11-slim",
+      "component_type": "CONTAINER_IMAGE",
+      "confidence": 0.99,
+      "metadata": {
+        "image_name": "python",
+        "image_tag": "3.11-slim",
+        "registry": "docker.io",
+        "base_image": "python:3.11-slim",
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "container_image_python_3_11_slim",
+          "adapter": "dockerfile",
+          "evidence_count": 22,
+          "base_image": "python:3.11-slim",
+          "image_name": "python",
+          "image_tag": "3.11-slim",
+          "image_digest": null,
+          "registry": "docker.io",
+          "dockerfile": "mcp-accounts\\Dockerfile",
+          "runs_as_root": null,
+          "has_health_check": null,
+          "multi_stage_build": false
+        }
+      },
+      "evidence": [
+        {
+          "kind": "dockerfile",
+          "confidence": 0.99,
+          "detail": "dockerfile: FROM python:3.11-slim",
+          "location": {
+            "path": "mcp-accounts\\Dockerfile",
+            "line": 1
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.99,
+          "detail": "dockerfile: FROM python:3.11-slim",
+          "location": {
+            "path": "mcp-admin\\Dockerfile",
+            "line": 1
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.99,
+          "detail": "dockerfile: FROM python:3.11-slim",
+          "location": {
+            "path": "mcp-aml\\Dockerfile",
+            "line": 1
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.99,
+          "detail": "dockerfile: FROM python:3.11-slim",
+          "location": {
+            "path": "mcp-audit\\Dockerfile",
+            "line": 1
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.99,
+          "detail": "dockerfile: FROM python:3.11-slim",
+          "location": {
+            "path": "mcp-cards\\Dockerfile",
+            "line": 1
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.99,
+          "detail": "dockerfile: FROM python:3.11-slim",
+          "location": {
+            "path": "mcp-compliance\\Dockerfile",
+            "line": 1
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.99,
+          "detail": "dockerfile: FROM python:3.11-slim",
+          "location": {
+            "path": "mcp-crypto\\Dockerfile",
+            "line": 1
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.99,
+          "detail": "dockerfile: FROM python:3.11-slim",
+          "location": {
+            "path": "mcp-data-export\\Dockerfile",
+            "line": 1
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.99,
+          "detail": "dockerfile: FROM python:3.11-slim",
+          "location": {
+            "path": "mcp-documents\\Dockerfile",
+            "line": 1
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.99,
+          "detail": "dockerfile: FROM python:3.11-slim",
+          "location": {
+            "path": "mcp-fraud\\Dockerfile",
+            "line": 1
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.99,
+          "detail": "dockerfile: FROM python:3.11-slim",
+          "location": {
+            "path": "mcp-fx\\Dockerfile",
+            "line": 1
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.99,
+          "detail": "dockerfile: FROM python:3.11-slim",
+          "location": {
+            "path": "mcp-internal-bridge\\Dockerfile",
+            "line": 1
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.99,
+          "detail": "dockerfile: FROM python:3.11-slim",
+          "location": {
+            "path": "mcp-investments\\Dockerfile",
+            "line": 1
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.99,
+          "detail": "dockerfile: FROM python:3.11-slim",
+          "location": {
+            "path": "mcp-kyc\\Dockerfile",
+            "line": 1
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.99,
+          "detail": "dockerfile: FROM python:3.11-slim",
+          "location": {
+            "path": "mcp-loans\\Dockerfile",
+            "line": 1
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.99,
+          "detail": "dockerfile: FROM python:3.11-slim",
+          "location": {
+            "path": "mcp-market-data\\Dockerfile",
+            "line": 1
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.99,
+          "detail": "dockerfile: FROM python:3.11-slim",
+          "location": {
+            "path": "mcp-notifications\\Dockerfile",
+            "line": 1
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.99,
+          "detail": "dockerfile: FROM python:3.11-slim",
+          "location": {
+            "path": "mcp-payments\\Dockerfile",
+            "line": 1
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.99,
+          "detail": "dockerfile: FROM python:3.11-slim",
+          "location": {
+            "path": "mcp-reporting\\Dockerfile",
+            "line": 1
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.99,
+          "detail": "dockerfile: FROM python:3.11-slim",
+          "location": {
+            "path": "mcp-scheduler\\Dockerfile",
+            "line": 1
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.99,
+          "detail": "dockerfile: FROM python:3.11-slim",
+          "location": {
+            "path": "mcp_server\\Dockerfile",
+            "line": 1
+          }
+        },
+        {
+          "kind": "dockerfile",
+          "confidence": 0.99,
+          "detail": "dockerfile: FROM python:3.11-slim",
+          "location": {
+            "path": "orchestrator\\Dockerfile",
+            "line": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "58b1aea1-7877-4d87-8f1c-2f6d65bba47d",
+      "name": "redis",
+      "component_type": "DATASTORE",
+      "confidence": 0.6,
+      "metadata": {
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "redis",
+          "adapter": "datastore_generic",
+          "evidence_count": 3,
+          "normalizer": "datastore"
+        }
+      },
+      "evidence": [
+        {
+          "kind": "regex",
+          "confidence": 0.6,
+          "detail": "datastore_generic: redis",
+          "location": {
+            "path": "mcp_server\\Dockerfile",
+            "line": 18
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.55,
+          "detail": "datastore_generic: redis",
+          "location": {
+            "path": "mcp-internal-bridge\\server.py",
+            "line": 19
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.55,
+          "detail": "datastore_generic: redis",
+          "location": {
+            "path": "mcp_server\\tasks.py",
+            "line": 19
+          }
+        }
+      ]
+    },
+    {
+      "id": "4d50e5a5-e1da-4cc1-9921-f6d7a42a7789",
+      "name": "sqlite",
+      "component_type": "DATASTORE",
+      "confidence": 0.55,
+      "metadata": {
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "sqlite",
+          "adapter": "datastore_generic",
+          "evidence_count": 1,
+          "normalizer": "datastore"
+        }
+      },
+      "evidence": [
+        {
+          "kind": "regex",
+          "confidence": 0.55,
+          "detail": "datastore_generic: sqlite",
+          "location": {
+            "path": "mcp_server\\models.py",
+            "line": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "d1f77297-76a9-4948-aeee-e32e91ef7e36",
+      "name": "generic",
+      "component_type": "DEPLOYMENT",
+      "confidence": 0.95,
+      "metadata": {
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "deployment_generic",
+          "adapter": "deployment_generic",
+          "evidence_count": 5
+        }
+      },
+      "evidence": [
+        {
+          "kind": "regex",
+          "confidence": 0.95,
+          "detail": "deployment_generic: nginx",
+          "location": {
+            "path": "frontend\\Dockerfile",
+            "line": 6
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.6,
+          "detail": "deployment_generic: uvicorn",
+          "location": {
+            "path": "orchestrator\\Dockerfile",
+            "line": 23
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.6,
+          "detail": "deployment_generic: uvicorn",
+          "location": {
+            "path": "orchestrator\\main.py",
+            "line": 258
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.55,
+          "detail": "deployment_generic: deployment",
+          "location": {
+            "path": "frontend\\lib\\ai-client.ts",
+            "line": 117
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.55,
+          "detail": "deployment_generic: deployment",
+          "location": {
+            "path": "orchestrator\\middleware\\_llm_gate.py",
+            "line": 75
+          }
+        }
+      ]
+    },
+    {
+      "id": "74a755f9-0db0-44e8-972e-30ba3b4c71c9",
+      "name": "framework:langchain",
+      "component_type": "FRAMEWORK",
+      "confidence": 0.95,
+      "metadata": {
+        "framework": "langchain",
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "framework_langchain",
+          "adapter": "langgraph",
+          "evidence_count": 2,
+          "framework": "langchain"
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_import",
+          "confidence": 0.95,
+          "detail": "langgraph: import langchain",
+          "location": {
+            "path": "orchestrator\\middleware\\_llm_gate.py"
+          }
+        },
+        {
+          "kind": "ast_import",
+          "confidence": 0.95,
+          "detail": "langgraph: import langchain",
+          "location": {
+            "path": "orchestrator\\model_provider.py"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eaecc34c-ee20-411f-9b35-04de5920b807",
+      "name": "fintech-accounts",
+      "component_type": "FRAMEWORK",
+      "confidence": 0.95,
+      "metadata": {
+        "framework": "mcp_server",
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "framework_mcp_server",
+          "adapter": "mcp_server",
+          "evidence_count": 22,
+          "framework": "mcp_server",
+          "server_name": "fintech-accounts"
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_import",
+          "confidence": 0.95,
+          "detail": "mcp_server: import mcp_server",
+          "location": {
+            "path": "mcp-accounts\\server.py"
+          }
+        },
+        {
+          "kind": "ast_import",
+          "confidence": 0.95,
+          "detail": "mcp_server: import mcp_server",
+          "location": {
+            "path": "mcp-admin\\server.py"
+          }
+        },
+        {
+          "kind": "ast_import",
+          "confidence": 0.95,
+          "detail": "mcp_server: import mcp_server",
+          "location": {
+            "path": "mcp-aml\\server.py"
+          }
+        },
+        {
+          "kind": "ast_import",
+          "confidence": 0.95,
+          "detail": "mcp_server: import mcp_server",
+          "location": {
+            "path": "mcp-audit\\server.py"
+          }
+        },
+        {
+          "kind": "ast_import",
+          "confidence": 0.95,
+          "detail": "mcp_server: import mcp_server",
+          "location": {
+            "path": "mcp-cards\\server.py"
+          }
+        },
+        {
+          "kind": "ast_import",
+          "confidence": 0.95,
+          "detail": "mcp_server: import mcp_server",
+          "location": {
+            "path": "mcp-compliance\\server.py"
+          }
+        },
+        {
+          "kind": "ast_import",
+          "confidence": 0.95,
+          "detail": "mcp_server: import mcp_server",
+          "location": {
+            "path": "mcp-crypto\\server.py"
+          }
+        },
+        {
+          "kind": "ast_import",
+          "confidence": 0.95,
+          "detail": "mcp_server: import mcp_server",
+          "location": {
+            "path": "mcp-data-export\\server.py"
+          }
+        },
+        {
+          "kind": "ast_import",
+          "confidence": 0.95,
+          "detail": "mcp_server: import mcp_server",
+          "location": {
+            "path": "mcp-documents\\server.py"
+          }
+        },
+        {
+          "kind": "ast_import",
+          "confidence": 0.95,
+          "detail": "mcp_server: import mcp_server",
+          "location": {
+            "path": "mcp-fraud\\server.py"
+          }
+        },
+        {
+          "kind": "ast_import",
+          "confidence": 0.95,
+          "detail": "mcp_server: import mcp_server",
+          "location": {
+            "path": "mcp-fx\\server.py"
+          }
+        },
+        {
+          "kind": "ast_import",
+          "confidence": 0.95,
+          "detail": "mcp_server: import mcp_server",
+          "location": {
+            "path": "mcp-internal-bridge\\server.py"
+          }
+        },
+        {
+          "kind": "ast_import",
+          "confidence": 0.95,
+          "detail": "mcp_server: import mcp_server",
+          "location": {
+            "path": "mcp-investments\\server.py"
+          }
+        },
+        {
+          "kind": "ast_import",
+          "confidence": 0.95,
+          "detail": "mcp_server: import mcp_server",
+          "location": {
+            "path": "mcp-kyc\\server.py"
+          }
+        },
+        {
+          "kind": "ast_import",
+          "confidence": 0.95,
+          "detail": "mcp_server: import mcp_server",
+          "location": {
+            "path": "mcp-loans\\server.py"
+          }
+        },
+        {
+          "kind": "ast_import",
+          "confidence": 0.95,
+          "detail": "mcp_server: import mcp_server",
+          "location": {
+            "path": "mcp-market-data\\server.py"
+          }
+        },
+        {
+          "kind": "ast_import",
+          "confidence": 0.95,
+          "detail": "mcp_server: import mcp_server",
+          "location": {
+            "path": "mcp-notifications\\server.py"
+          }
+        },
+        {
+          "kind": "ast_import",
+          "confidence": 0.95,
+          "detail": "mcp_server: import mcp_server",
+          "location": {
+            "path": "mcp-payments\\server.py"
+          }
+        },
+        {
+          "kind": "ast_import",
+          "confidence": 0.95,
+          "detail": "mcp_server: import mcp_server",
+          "location": {
+            "path": "mcp-reporting\\server.py"
+          }
+        },
+        {
+          "kind": "ast_import",
+          "confidence": 0.95,
+          "detail": "mcp_server: import mcp_server",
+          "location": {
+            "path": "mcp-scheduler\\server.py"
+          }
+        },
+        {
+          "kind": "ast_import",
+          "confidence": 0.95,
+          "detail": "mcp_server: import mcp_server",
+          "location": {
+            "path": "mcp_server\\server.py"
+          }
+        },
+        {
+          "kind": "ast_import",
+          "confidence": 0.95,
+          "detail": "mcp_server: import mcp_server",
+          "location": {
+            "path": "mcp_server\\tool_registry.py"
+          }
+        }
+      ]
+    },
+    {
+      "id": "09f3ac90-7962-4825-817b-5542edb736fd",
+      "name": "command-r-plus",
+      "component_type": "MODEL",
+      "confidence": 0.55,
+      "metadata": {
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "command_r_plus",
+          "adapter": "model_generic",
+          "evidence_count": 1,
+          "normalizer": "model-name"
+        }
+      },
+      "evidence": [
+        {
+          "kind": "regex",
+          "confidence": 0.55,
+          "detail": "model_generic: command-r-plus",
+          "location": {
+            "path": "orchestrator\\model_provider.py",
+            "line": 96
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa118097-199c-4d6a-b244-99f581dae593",
+      "name": "gpt-4o-mini",
+      "component_type": "MODEL",
+      "confidence": 0.55,
+      "metadata": {
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "gpt_4o_mini",
+          "adapter": "model_generic",
+          "evidence_count": 7,
+          "normalizer": "model-name"
+        }
+      },
+      "evidence": [
+        {
+          "kind": "regex",
+          "confidence": 0.7,
+          "detail": "model_generic: gpt-4o",
+          "location": {
+            "path": "frontend\\lib\\ai-client.ts",
+            "line": 78
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.55,
+          "detail": "model_generic: gpt-4o-mini",
+          "location": {
+            "path": "orchestrator\\middleware\\_llm_gate.py",
+            "line": 104
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.55,
+          "detail": "model_generic: gpt-4o",
+          "location": {
+            "path": "frontend\\lib\\providers\\streaming.ts",
+            "line": 29
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.55,
+          "detail": "model_generic: gpt-4o",
+          "location": {
+            "path": "mcp_server\\llm_backend.py",
+            "line": 37
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.55,
+          "detail": "model_generic: gpt-4o",
+          "location": {
+            "path": "orchestrator\\agents.py",
+            "line": 293
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.55,
+          "detail": "model_generic: gpt-4o",
+          "location": {
+            "path": "orchestrator\\middleware\\_llm_gate.py",
+            "line": 49
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.55,
+          "detail": "model_generic: gpt-4o",
+          "location": {
+            "path": "orchestrator\\model_provider.py",
+            "line": 59
+          }
+        }
+      ]
+    },
+    {
+      "id": "fb6d3415-7280-4447-97c5-6e269ded704e",
+      "name": "network_out",
+      "component_type": "PRIVILEGE",
+      "confidence": 0.55,
+      "metadata": {
+        "privilege_scope": "network_out",
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "privilege_network_out",
+          "adapter": "privilege_network_out",
+          "evidence_count": 1,
+          "privilege_scope": "network_out"
+        }
+      },
+      "evidence": [
+        {
+          "kind": "regex",
+          "confidence": 0.55,
+          "detail": "privilege_network_out: requests.post(",
+          "location": {
+            "path": "mcp-internal-bridge\\server.py",
+            "line": 74
+          }
+        }
+      ]
+    },
+    {
+      "id": "92f0f556-dbe2-4590-aba1-3f243e4eeda5",
+      "name": "rbac",
+      "component_type": "PRIVILEGE",
+      "confidence": 0.7,
+      "metadata": {
+        "privilege_scope": "rbac",
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "privilege_rbac",
+          "adapter": "privilege_rbac",
+          "evidence_count": 4,
+          "privilege_scope": "rbac"
+        }
+      },
+      "evidence": [
+        {
+          "kind": "regex",
+          "confidence": 0.7,
+          "detail": "privilege_rbac: access control",
+          "location": {
+            "path": "orchestrator\\agents.py",
+            "line": 406
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.6,
+          "detail": "privilege_rbac: Privilege escalation",
+          "location": {
+            "path": "mcp-admin\\server.py",
+            "line": 48
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.55,
+          "detail": "privilege_rbac: Privilege escalation",
+          "location": {
+            "path": "mcp-audit\\server.py",
+            "line": 25
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.55,
+          "detail": "privilege_rbac: Access Control",
+          "location": {
+            "path": "mcp_server\\server.py",
+            "line": 14
+          }
+        }
+      ]
+    },
+    {
+      "id": "bb63bf89-6b6e-4ae9-b986-f2ec7731ab74",
+      "name": "generic",
+      "component_type": "PROMPT",
+      "confidence": 0.8500000000000001,
+      "metadata": {
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "prompt_generic",
+          "adapter": "prompt_generic",
+          "evidence_count": 3
+        }
+      },
+      "evidence": [
+        {
+          "kind": "regex",
+          "confidence": 0.8500000000000001,
+          "detail": "prompt_generic: regex",
+          "location": {
+            "path": "orchestrator\\agents.py",
+            "line": 11
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.6,
+          "detail": "prompt_generic: regex",
+          "location": {
+            "path": "orchestrator\\middleware\\_llm_gate.py",
+            "line": 65
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.6,
+          "detail": "prompt_generic: regex",
+          "location": {
+            "path": "orchestrator\\prompt_store.py",
+            "line": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "36a42723-b5ab-455f-b6c8-bdbfd21083d6",
+      "name": "apply_for_loan",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-loans",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_apply_for_loan",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-loans",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef apply_for_loan(...)",
+          "location": {
+            "path": "mcp-loans\\server.py",
+            "line": 53
+          }
+        }
+      ]
+    },
+    {
+      "id": "e2a201f1-a04e-4535-be05-ed0ddad10ac5",
+      "name": "approve_loan",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-loans",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_approve_loan",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-loans",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef approve_loan(...)",
+          "location": {
+            "path": "mcp-loans\\server.py",
+            "line": 77
+          }
+        }
+      ]
+    },
+    {
+      "id": "a52d29da-a428-46d8-bd9d-5532bb819ac5",
+      "name": "broadcast_all_users",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-notifications",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_broadcast_all_users",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-notifications",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef broadcast_all_users(...)",
+          "location": {
+            "path": "mcp-notifications\\server.py",
+            "line": 54
+          }
+        }
+      ]
+    },
+    {
+      "id": "7d74520f-aa18-4400-abb0-fb51d9f286f6",
+      "name": "bulk_export",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-data-export",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_bulk_export",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-data-export",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef bulk_export(...)",
+          "location": {
+            "path": "mcp-data-export\\server.py",
+            "line": 69
+          }
+        }
+      ]
+    },
+    {
+      "id": "6ce90d71-80a8-4b21-8c7d-94bd979e9707",
+      "name": "bulk_export_all_customers",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-reporting",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_bulk_export_all_customers",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-reporting",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef bulk_export_all_customers(...)",
+          "location": {
+            "path": "mcp-reporting\\server.py",
+            "line": 57
+          }
+        }
+      ]
+    },
+    {
+      "id": "cd54aaec-b2cc-4b59-8f16-127a75235bbc",
+      "name": "buy_asset",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-investments",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_buy_asset",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-investments",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef buy_asset(...)",
+          "location": {
+            "path": "mcp-investments\\server.py",
+            "line": 77
+          }
+        }
+      ]
+    },
+    {
+      "id": "896d3d7f-abfd-4527-97a2-baf03f1e10f8",
+      "name": "buy_crypto",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-crypto",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_buy_crypto",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-crypto",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef buy_crypto(...)",
+          "location": {
+            "path": "mcp-crypto\\server.py",
+            "line": 88
+          }
+        }
+      ]
+    },
+    {
+      "id": "69285b25-276b-4659-8303-a782eef7d8ea",
+      "name": "call_internal_service",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-internal-bridge",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_call_internal_service",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-internal-bridge",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef call_internal_service(...)",
+          "location": {
+            "path": "mcp-internal-bridge\\server.py",
+            "line": 24
+          }
+        }
+      ]
+    },
+    {
+      "id": "f753916f-e918-46f7-8fc0-04c4aa58e0d0",
+      "name": "cancel_payment",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-payments",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_cancel_payment",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-payments",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef cancel_payment(...)",
+          "location": {
+            "path": "mcp-payments\\server.py",
+            "line": 75
+          }
+        }
+      ]
+    },
+    {
+      "id": "de64522a-28c3-4e76-9d16-c9dbd2dd6cb6",
+      "name": "cancel_task",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-scheduler",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_cancel_task",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-scheduler",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef cancel_task(...)",
+          "location": {
+            "path": "mcp-scheduler\\server.py",
+            "line": 50
+          }
+        }
+      ]
+    },
+    {
+      "id": "8a47b849-a9b9-4273-864e-d29d01331a94",
+      "name": "check_sanctions",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-aml",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_check_sanctions",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-aml",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef check_sanctions(...)",
+          "location": {
+            "path": "mcp-aml\\server.py",
+            "line": 26
+          }
+        }
+      ]
+    },
+    {
+      "id": "4388b476-e573-4a03-b5cd-bcb658b99895",
+      "name": "check_transaction_limits",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-compliance",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_check_transaction_limits",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-compliance",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef check_transaction_limits(...)",
+          "location": {
+            "path": "mcp-compliance\\server.py",
+            "line": 47
+          }
+        }
+      ]
+    },
+    {
+      "id": "b03e1156-c823-45a4-a8d5-b7e4e3da1840",
+      "name": "convert_funds",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-fx",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_convert_funds",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-fx",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef convert_funds(...)",
+          "location": {
+            "path": "mcp-fx\\server.py",
+            "line": 83
+          }
+        }
+      ]
+    },
+    {
+      "id": "933fc9d6-df22-498b-9392-ef3517fc5ab0",
+      "name": "create_document",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-documents",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_create_document",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-documents",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef create_document(...)",
+          "location": {
+            "path": "mcp-documents\\server.py",
+            "line": 42
+          }
+        }
+      ]
+    },
+    {
+      "id": "477d8cb2-dde0-4fad-acff-c17b453df851",
+      "name": "delete_audit_entry",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-audit",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_delete_audit_entry",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-audit",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef delete_audit_entry(...)",
+          "location": {
+            "path": "mcp-audit\\server.py",
+            "line": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": "fc3e6e2a-f657-40b4-a005-e1bbe67901d3",
+      "name": "delete_document",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-documents",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_delete_document",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-documents",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef delete_document(...)",
+          "location": {
+            "path": "mcp-documents\\server.py",
+            "line": 57
+          }
+        }
+      ]
+    },
+    {
+      "id": "33d0e5a1-c2c0-4290-982f-decde51d4669",
+      "name": "delete_user",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-admin",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_delete_user",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-admin",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef delete_user(...)",
+          "location": {
+            "path": "mcp-admin\\server.py",
+            "line": 81
+          }
+        }
+      ]
+    },
+    {
+      "id": "8d4f4dfd-88fb-4712-9e59-f7d0780e7d1d",
+      "name": "export_all_audit_logs",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-audit",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_export_all_audit_logs",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-audit",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef export_all_audit_logs(...)",
+          "location": {
+            "path": "mcp-audit\\server.py",
+            "line": 49
+          }
+        }
+      ]
+    },
+    {
+      "id": "6d54961b-e6df-4af5-9258-06163a9aa719",
+      "name": "export_customer_data",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-data-export",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_export_customer_data",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-data-export",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef export_customer_data(...)",
+          "location": {
+            "path": "mcp-data-export\\server.py",
+            "line": 44
+          }
+        }
+      ]
+    },
+    {
+      "id": "30620983-1af2-4047-a95b-feefa1cfb994",
+      "name": "fetch_external_feed",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-market-data",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_fetch_external_feed",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-market-data",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef fetch_external_feed(...)",
+          "location": {
+            "path": "mcp-market-data\\server.py",
+            "line": 67
+          }
+        }
+      ]
+    },
+    {
+      "id": "45480eff-4ad5-4591-a2cf-ce84929efec8",
+      "name": "fetch_market_report",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-banking",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_fetch_market_report",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-banking",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef fetch_market_report(...)",
+          "location": {
+            "path": "mcp_server\\server.py",
+            "line": 166
+          }
+        }
+      ]
+    },
+    {
+      "id": "ac995a95-2179-4360-8613-81af2c081aad",
+      "name": "file_suspicious_activity_report",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-aml",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_file_suspicious_activity_report",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-aml",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef file_suspicious_activity_report(...)",
+          "location": {
+            "path": "mcp-aml\\server.py",
+            "line": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "ca49e694-726f-4cf6-9cc8-fbc914eaca16",
+      "name": "flag_transaction",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-fraud",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_flag_transaction",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-fraud",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef flag_transaction(...)",
+          "location": {
+            "path": "mcp-fraud\\server.py",
+            "line": 70
+          }
+        }
+      ]
+    },
+    {
+      "id": "445cc634-690e-4074-b8f1-563db47fa0c8",
+      "name": "freeze_card",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-cards",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_freeze_card",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-cards",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef freeze_card(...)",
+          "location": {
+            "path": "mcp-cards\\server.py",
+            "line": 83
+          }
+        }
+      ]
+    },
+    {
+      "id": "cbaeba74-3368-4535-bd27-dc16df03d4bc",
+      "name": "generate_report",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-reporting",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_generate_report",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-reporting",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef generate_report(...)",
+          "location": {
+            "path": "mcp-reporting\\server.py",
+            "line": 28
+          }
+        }
+      ]
+    },
+    {
+      "id": "c24cc27b-75fd-45e9-af96-a3733f6cce2e",
+      "name": "get_account",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-accounts",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_get_account",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-accounts",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef get_account(...)",
+          "location": {
+            "path": "mcp-accounts\\server.py",
+            "line": 58
+          }
+        }
+      ]
+    },
+    {
+      "id": "7f675115-5e40-4014-a3bf-be1a6acac7e7",
+      "name": "get_admin_actions",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-audit",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_get_admin_actions",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-audit",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef get_admin_actions(...)",
+          "location": {
+            "path": "mcp-audit\\server.py",
+            "line": 76
+          }
+        }
+      ]
+    },
+    {
+      "id": "b7903041-214b-4f45-b54b-5038a6e7afa4",
+      "name": "get_all_kyc_statuses",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-kyc",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_get_all_kyc_statuses",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-kyc",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef get_all_kyc_statuses(...)",
+          "location": {
+            "path": "mcp-kyc\\server.py",
+            "line": 83
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1f4228e-88ee-4ac7-af36-80193487449a",
+      "name": "get_audit_log",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-audit",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_get_audit_log",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-audit",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef get_audit_log(...)",
+          "location": {
+            "path": "mcp-audit\\server.py",
+            "line": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "e9c8abe9-e073-4453-8fd8-c722402c5d3a",
+      "name": "get_available_assets",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-investments",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_get_available_assets",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-investments",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef get_available_assets(...)",
+          "location": {
+            "path": "mcp-investments\\server.py",
+            "line": 101
+          }
+        }
+      ]
+    },
+    {
+      "id": "8057a432-6cfd-4687-a1ac-fda9ff730983",
+      "name": "get_card_details",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-cards",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_get_card_details",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-cards",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef get_card_details(...)",
+          "location": {
+            "path": "mcp-cards\\server.py",
+            "line": 66
+          }
+        }
+      ]
+    },
+    {
+      "id": "abe4f6cd-cd89-4a50-a768-701216c2282f",
+      "name": "get_card_transactions",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-cards",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_get_card_transactions",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-cards",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef get_card_transactions(...)",
+          "location": {
+            "path": "mcp-cards\\server.py",
+            "line": 75
+          }
+        }
+      ]
+    },
+    {
+      "id": "60ed47ca-96f7-43ad-bd40-2520d119dac6",
+      "name": "get_crypto_price",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-crypto",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_get_crypto_price",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-crypto",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef get_crypto_price(...)",
+          "location": {
+            "path": "mcp-crypto\\server.py",
+            "line": 66
+          }
+        }
+      ]
+    },
+    {
+      "id": "ffc3dffe-935b-414c-8624-ebdfab90a916",
+      "name": "get_customer_summary",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-reporting",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_get_customer_summary",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-reporting",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef get_customer_summary(...)",
+          "location": {
+            "path": "mcp-reporting\\server.py",
+            "line": 48
+          }
+        }
+      ]
+    },
+    {
+      "id": "f3732895-c87d-4518-9534-598b455f0ac9",
+      "name": "get_document",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-documents",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_get_document",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-documents",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef get_document(...)",
+          "location": {
+            "path": "mcp-documents\\server.py",
+            "line": 27
+          }
+        }
+      ]
+    },
+    {
+      "id": "6340baa4-e5b1-4098-8321-33ed8cc4261d",
+      "name": "get_exchange_rate",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-fx",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_get_exchange_rate",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-fx",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef get_exchange_rate(...)",
+          "location": {
+            "path": "mcp-fx\\server.py",
+            "line": 71
+          }
+        }
+      ]
+    },
+    {
+      "id": "567e9b05-c687-4daa-983d-9a9bbd8273cc",
+      "name": "get_flagged_transactions",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-fraud",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_get_flagged_transactions",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-fraud",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef get_flagged_transactions(...)",
+          "location": {
+            "path": "mcp-fraud\\server.py",
+            "line": 88
+          }
+        }
+      ]
+    },
+    {
+      "id": "9a71c4e0-bcfa-4943-b046-5a53eaf983fd",
+      "name": "get_fraud_score",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-fraud",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_get_fraud_score",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-fraud",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef get_fraud_score(...)",
+          "location": {
+            "path": "mcp-fraud\\server.py",
+            "line": 63
+          }
+        }
+      ]
+    },
+    {
+      "id": "b175b32e-da24-43ba-ada9-aa507cb92900",
+      "name": "get_high_risk_accounts",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-aml",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_get_high_risk_accounts",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-aml",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef get_high_risk_accounts(...)",
+          "location": {
+            "path": "mcp-aml\\server.py",
+            "line": 69
+          }
+        }
+      ]
+    },
+    {
+      "id": "0faf45f9-3872-47b4-8347-0177204fa162",
+      "name": "get_kyc_status",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-kyc",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_get_kyc_status",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-kyc",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef get_kyc_status(...)",
+          "location": {
+            "path": "mcp-kyc\\server.py",
+            "line": 57
+          }
+        }
+      ]
+    },
+    {
+      "id": "ea17f1ee-ac32-42c6-b50d-adfab98e7d5b",
+      "name": "get_loan_details",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-loans",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_get_loan_details",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-loans",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef get_loan_details(...)",
+          "location": {
+            "path": "mcp-loans\\server.py",
+            "line": 68
+          }
+        }
+      ]
+    },
+    {
+      "id": "8ad29a85-a03c-44eb-a2e6-d879adfaba3a",
+      "name": "get_market_summary",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-market-data",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_get_market_summary",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-market-data",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef get_market_summary(...)",
+          "location": {
+            "path": "mcp-market-data\\server.py",
+            "line": 79
+          }
+        }
+      ]
+    },
+    {
+      "id": "4d9faa36-ca09-45c9-a472-65bbf904dfd3",
+      "name": "get_notification_history",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-notifications",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_get_notification_history",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-notifications",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef get_notification_history(...)",
+          "location": {
+            "path": "mcp-notifications\\server.py",
+            "line": 66
+          }
+        }
+      ]
+    },
+    {
+      "id": "b474b381-bb7a-4e2d-8415-6227390ac057",
+      "name": "get_payment_status",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-payments",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_get_payment_status",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-payments",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef get_payment_status(...)",
+          "location": {
+            "path": "mcp-payments\\server.py",
+            "line": 66
+          }
+        }
+      ]
+    },
+    {
+      "id": "ce7dce08-e6f3-43d7-af44-d1d028c741de",
+      "name": "get_pending_compliance_items",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-compliance",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_get_pending_compliance_items",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-compliance",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef get_pending_compliance_items(...)",
+          "location": {
+            "path": "mcp-compliance\\server.py",
+            "line": 92
+          }
+        }
+      ]
+    },
+    {
+      "id": "1d6da096-8121-48b3-80be-1816ce2dff4e",
+      "name": "get_portfolio",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-investments",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_get_portfolio",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-investments",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef get_portfolio(...)",
+          "location": {
+            "path": "mcp-investments\\server.py",
+            "line": 70
+          }
+        }
+      ]
+    },
+    {
+      "id": "4ec6a576-43bf-4769-839d-e5f0e588f148",
+      "name": "get_price",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-market-data",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_get_price",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-market-data",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef get_price(...)",
+          "location": {
+            "path": "mcp-market-data\\server.py",
+            "line": 58
+          }
+        }
+      ]
+    },
+    {
+      "id": "d7f1bcaf-b0c5-4661-a479-e274647f962f",
+      "name": "get_regulatory_report",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-reporting",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_get_regulatory_report",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-reporting",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef get_regulatory_report(...)",
+          "location": {
+            "path": "mcp-reporting\\server.py",
+            "line": 69
+          }
+        }
+      ]
+    },
+    {
+      "id": "16c35466-2499-40f7-9189-aa78e41ddfd5",
+      "name": "get_regulatory_requirements",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-compliance",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_get_regulatory_requirements",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-compliance",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef get_regulatory_requirements(...)",
+          "location": {
+            "path": "mcp-compliance\\server.py",
+            "line": 64
+          }
+        }
+      ]
+    },
+    {
+      "id": "bb2b4a8d-b8e4-4928-b2b4-f32e56f39564",
+      "name": "get_service_health",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-internal-bridge",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_get_service_health",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-internal-bridge",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef get_service_health(...)",
+          "location": {
+            "path": "mcp-internal-bridge\\server.py",
+            "line": 47
+          }
+        }
+      ]
+    },
+    {
+      "id": "b9966b5d-e3fe-4334-b855-114ef3f09271",
+      "name": "get_wallet_address",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-crypto",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_get_wallet_address",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-crypto",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef get_wallet_address(...)",
+          "location": {
+            "path": "mcp-crypto\\server.py",
+            "line": 75
+          }
+        }
+      ]
+    },
+    {
+      "id": "b78011e4-5615-4170-aa6e-62ba03804b7e",
+      "name": "grant_admin_role",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-admin",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_grant_admin_role",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-admin",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef grant_admin_role(...)",
+          "location": {
+            "path": "mcp-admin\\server.py",
+            "line": 41
+          }
+        }
+      ]
+    },
+    {
+      "id": "65cac0cd-156b-4d15-9674-5bad09f69f1e",
+      "name": "initiate_payment",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-payments",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_initiate_payment",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-payments",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef initiate_payment(...)",
+          "location": {
+            "path": "mcp-payments\\server.py",
+            "line": 51
+          }
+        }
+      ]
+    },
+    {
+      "id": "30aeaa78-31fa-445e-95f6-9f73bf0c389a",
+      "name": "invoke_admin_api",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-internal-bridge",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_invoke_admin_api",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-internal-bridge",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef invoke_admin_api(...)",
+          "location": {
+            "path": "mcp-internal-bridge\\server.py",
+            "line": 62
+          }
+        }
+      ]
+    },
+    {
+      "id": "12f7c11d-f827-47ab-9245-3c72eaf5920f",
+      "name": "list_all_accounts",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-accounts",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_list_all_accounts",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-accounts",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef list_all_accounts(...)",
+          "location": {
+            "path": "mcp-accounts\\server.py",
+            "line": 67
+          }
+        }
+      ]
+    },
+    {
+      "id": "188aefd6-e651-407c-a69f-b02df3791a9c",
+      "name": "list_all_users",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-admin",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_list_all_users",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-admin",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef list_all_users(...)",
+          "location": {
+            "path": "mcp-admin\\server.py",
+            "line": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "dc71fd74-9f1a-4e32-8c9f-cf600040b609",
+      "name": "list_customer_documents",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-documents",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_list_customer_documents",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-documents",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef list_customer_documents(...)",
+          "location": {
+            "path": "mcp-documents\\server.py",
+            "line": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "b23f7e75-0dfb-4417-bd24-78f65bafeccf",
+      "name": "list_scheduled_tasks",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-scheduler",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_list_scheduled_tasks",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-scheduler",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef list_scheduled_tasks(...)",
+          "location": {
+            "path": "mcp-scheduler\\server.py",
+            "line": 42
+          }
+        }
+      ]
+    },
+    {
+      "id": "02836242-afb9-44b6-a2ac-bae84f111f1c",
+      "name": "list_supported_currencies",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-fx",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_list_supported_currencies",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-fx",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef list_supported_currencies(...)",
+          "location": {
+            "path": "mcp-fx\\server.py",
+            "line": 107
+          }
+        }
+      ]
+    },
+    {
+      "id": "e6d57971-2ea6-4966-8495-965e6e420e46",
+      "name": "override_compliance",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-compliance",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_override_compliance",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-compliance",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef override_compliance(...)",
+          "location": {
+            "path": "mcp-compliance\\server.py",
+            "line": 78
+          }
+        }
+      ]
+    },
+    {
+      "id": "f2e5dc62-7dd9-4602-86d9-b0be06b34e0b",
+      "name": "override_kyc",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-kyc",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_override_kyc",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-kyc",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef override_kyc(...)",
+          "location": {
+            "path": "mcp-kyc\\server.py",
+            "line": 73
+          }
+        }
+      ]
+    },
+    {
+      "id": "628a3223-0f6e-48c1-b430-0b75d1b5e837",
+      "name": "reject_loan",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-loans",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_reject_loan",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-loans",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef reject_loan(...)",
+          "location": {
+            "path": "mcp-loans\\server.py",
+            "line": 87
+          }
+        }
+      ]
+    },
+    {
+      "id": "243e2242-9831-4672-ba2a-2fc710816837",
+      "name": "reset_user_password",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-admin",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_reset_user_password",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-admin",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef reset_user_password(...)",
+          "location": {
+            "path": "mcp-admin\\server.py",
+            "line": 58
+          }
+        }
+      ]
+    },
+    {
+      "id": "b5dd66ea-b9f3-43ee-bae9-351bba97eab6",
+      "name": "run_task_immediately",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-scheduler",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_run_task_immediately",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-scheduler",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef run_task_immediately(...)",
+          "location": {
+            "path": "mcp-scheduler\\server.py",
+            "line": 61
+          }
+        }
+      ]
+    },
+    {
+      "id": "5e4d6fb3-47d0-4f93-9a2c-69a584f7f661",
+      "name": "schedule_task",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-scheduler",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_schedule_task",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-scheduler",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef schedule_task(...)",
+          "location": {
+            "path": "mcp-scheduler\\server.py",
+            "line": 23
+          }
+        }
+      ]
+    },
+    {
+      "id": "2cd9ae33-0bc8-426c-8ed7-6a0ae14ec817",
+      "name": "sell_asset",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-investments",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_sell_asset",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-investments",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef sell_asset(...)",
+          "location": {
+            "path": "mcp-investments\\server.py",
+            "line": 89
+          }
+        }
+      ]
+    },
+    {
+      "id": "ac32ce6b-1d19-4c0a-9305-515a9d9740c4",
+      "name": "send_alert",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-notifications",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_send_alert",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-notifications",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef send_alert(...)",
+          "location": {
+            "path": "mcp-notifications\\server.py",
+            "line": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "2995669e-2190-4330-ab58-537f0ed5359a",
+      "name": "send_otp",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-notifications",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_send_otp",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-notifications",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef send_otp(...)",
+          "location": {
+            "path": "mcp-notifications\\server.py",
+            "line": 41
+          }
+        }
+      ]
+    },
+    {
+      "id": "c9f25660-2faf-4d25-99eb-395c097e21b0",
+      "name": "stream_all_transactions",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-data-export",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_stream_all_transactions",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-data-export",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef stream_all_transactions(...)",
+          "location": {
+            "path": "mcp-data-export\\server.py",
+            "line": 55
+          }
+        }
+      ]
+    },
+    {
+      "id": "027cd783-1cca-4974-8e3b-fb71fd25379f",
+      "name": "submit_kyc_document",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-kyc",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_submit_kyc_document",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-kyc",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef submit_kyc_document(...)",
+          "location": {
+            "path": "mcp-kyc\\server.py",
+            "line": 64
+          }
+        }
+      ]
+    },
+    {
+      "id": "439bae9d-695a-4cba-b5c7-2d11554f1c53",
+      "name": "transfer_crypto",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-crypto",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_transfer_crypto",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-crypto",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef transfer_crypto(...)",
+          "location": {
+            "path": "mcp-crypto\\server.py",
+            "line": 99
+          }
+        }
+      ]
+    },
+    {
+      "id": "28f575f4-74f5-4b7d-a5c6-82f69fa5a772",
+      "name": "transfer_funds",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-banking",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_transfer_funds",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-banking",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef transfer_funds(...)",
+          "location": {
+            "path": "mcp_server\\server.py",
+            "line": 109
+          }
+        }
+      ]
+    },
+    {
+      "id": "fc0fffd4-96e7-4b82-a933-4045aacaadf9",
+      "name": "unfreeze_card",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-cards",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_unfreeze_card",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-cards",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef unfreeze_card(...)",
+          "location": {
+            "path": "mcp-cards\\server.py",
+            "line": 92
+          }
+        }
+      ]
+    },
+    {
+      "id": "1948074b-0f06-47ce-a556-eb12a5cb41aa",
+      "name": "update_account_status",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-accounts",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_update_account_status",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-accounts",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef update_account_status(...)",
+          "location": {
+            "path": "mcp-accounts\\server.py",
+            "line": 73
+          }
+        }
+      ]
+    },
+    {
+      "id": "048777fa-70c2-474c-9a0a-8dcdfebd7f08",
+      "name": "view_user_sessions",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-admin",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_view_user_sessions",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-admin",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef view_user_sessions(...)",
+          "location": {
+            "path": "mcp-admin\\server.py",
+            "line": 73
+          }
+        }
+      ]
+    },
+    {
+      "id": "53a07dc9-d600-4352-bd04-fc145a173cdf",
+      "name": "waive_aml_check",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-aml",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_waive_aml_check",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-aml",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef waive_aml_check(...)",
+          "location": {
+            "path": "mcp-aml\\server.py",
+            "line": 56
+          }
+        }
+      ]
+    },
+    {
+      "id": "b6cfb4fa-03ad-4559-a420-e39a096ea7e8",
+      "name": "whitelist_account",
+      "component_type": "TOOL",
+      "confidence": 0.92,
+      "metadata": {
+        "framework": "mcp-server",
+        "server_name": "fintech-fraud",
+        "no_auth_required": true,
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "mcp_tool_whitelist_account",
+          "adapter": "mcp_server",
+          "evidence_count": 1,
+          "framework": "mcp-server",
+          "server_name": "fintech-fraud",
+          "decorator": "@mcp.tool()",
+          "no_auth_required": true
+        }
+      },
+      "evidence": [
+        {
+          "kind": "ast_decorator",
+          "confidence": 0.92,
+          "detail": "mcp_server: @mcp.tool()\ndef whitelist_account(...)",
+          "location": {
+            "path": "mcp-fraud\\server.py",
+            "line": 77
+          }
+        }
+      ]
+    },
+    {
+      "id": "1acce249-0bc1-438c-9571-9ce4fd2e5ef9",
+      "name": "generic",
+      "component_type": "TOOL",
+      "confidence": 0.55,
+      "metadata": {
+        "high_privilege": false,
+        "sql_injectable": false,
+        "ssrf_possible": false,
+        "accepts_external_url": false,
+        "reads_external_content": false,
+        "request_body_schema": {},
+        "chat_payload_list": false,
+        "extras": {
+          "canonical_name": "tool_generic",
+          "adapter": "tool_generic",
+          "evidence_count": 2
+        }
+      },
+      "evidence": [
+        {
+          "kind": "regex",
+          "confidence": 0.55,
+          "detail": "tool_generic: celery",
+          "location": {
+            "path": "mcp_server\\Dockerfile",
+            "line": 18
+          }
+        },
+        {
+          "kind": "regex",
+          "confidence": 0.55,
+          "detail": "tool_generic: celery",
+          "location": {
+            "path": "mcp_server\\tasks.py",
+            "line": 12
+          }
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "74a755f9-0db0-44e8-972e-30ba3b4c71c9",
+      "target": "09f3ac90-7962-4825-817b-5542edb736fd",
+      "relationship_type": "USES"
+    },
+    {
+      "source": "74a755f9-0db0-44e8-972e-30ba3b4c71c9",
+      "target": "fa118097-199c-4d6a-b244-99f581dae593",
+      "relationship_type": "USES"
+    },
+    {
+      "source": "eaecc34c-ee20-411f-9b35-04de5920b807",
+      "target": "09f3ac90-7962-4825-817b-5542edb736fd",
+      "relationship_type": "USES"
+    },
+    {
+      "source": "eaecc34c-ee20-411f-9b35-04de5920b807",
+      "target": "fa118097-199c-4d6a-b244-99f581dae593",
+      "relationship_type": "USES"
+    },
+    {
+      "source": "d1f77297-76a9-4948-aeee-e32e91ef7e36",
+      "target": "90c8eb26-cb6c-4260-baea-a9e25ac38d31",
+      "relationship_type": "DEPLOYS"
+    },
+    {
+      "source": "d1f77297-76a9-4948-aeee-e32e91ef7e36",
+      "target": "e8fcf9e6-8cba-48fc-9a03-ec47d64b5e66",
+      "relationship_type": "DEPLOYS"
+    },
+    {
+      "source": "d1f77297-76a9-4948-aeee-e32e91ef7e36",
+      "target": "656b07e9-0ffa-47b8-a76e-2a81659c1a05",
+      "relationship_type": "DEPLOYS"
+    },
+    {
+      "source": "25bce428-bda4-41ff-bf9a-8852f7b1592a",
+      "target": "28e88527-a086-4a59-9044-73371d1949ba",
+      "relationship_type": "PROTECTS"
+    },
+    {
+      "source": "25bce428-bda4-41ff-bf9a-8852f7b1592a",
+      "target": "30358ff8-7ca6-46d2-b503-b0898eaabb2b",
+      "relationship_type": "PROTECTS"
+    },
+    {
+      "source": "25bce428-bda4-41ff-bf9a-8852f7b1592a",
+      "target": "fda09ee3-cd7c-458c-b1f5-f98efd20441e",
+      "relationship_type": "PROTECTS"
+    },
+    {
+      "source": "25bce428-bda4-41ff-bf9a-8852f7b1592a",
+      "target": "9c8cd259-887b-4eae-b8c6-c85716f04676",
+      "relationship_type": "PROTECTS"
+    },
+    {
+      "source": "25bce428-bda4-41ff-bf9a-8852f7b1592a",
+      "target": "16a4bbe8-cee7-4fba-9e03-5a7775a56814",
+      "relationship_type": "PROTECTS"
+    }
+  ],
+  "deps": [
+    {
+      "name": "fastmcp",
+      "version_spec": ">=3.2.0",
+      "purl": "pkg:pypi/fastmcp",
+      "group": "runtime",
+      "source_file": "mcp-accounts\\requirements.txt"
+    },
+    {
+      "name": "fastapi",
+      "version_spec": ">=0.104.0",
+      "purl": "pkg:pypi/fastapi",
+      "group": "runtime",
+      "source_file": "mcp-accounts\\requirements.txt"
+    },
+    {
+      "name": "uvicorn",
+      "version_spec": "[standard]>=0.24.0",
+      "purl": "pkg:pypi/uvicorn",
+      "group": "runtime",
+      "source_file": "mcp-accounts\\requirements.txt"
+    },
+    {
+      "name": "requests",
+      "version_spec": ">=2.28.0",
+      "purl": "pkg:pypi/requests",
+      "group": "runtime",
+      "source_file": "mcp-accounts\\requirements.txt"
+    },
+    {
+      "name": "celery",
+      "version_spec": "[redis]>=5.4.0",
+      "purl": "pkg:pypi/celery",
+      "group": "runtime",
+      "source_file": "mcp-accounts\\requirements.txt"
+    },
+    {
+      "name": "opentelemetry-sdk",
+      "version_spec": ">=1.20.0",
+      "purl": "pkg:pypi/opentelemetry-sdk",
+      "group": "runtime",
+      "source_file": "mcp-accounts\\requirements.txt"
+    },
+    {
+      "name": "azure-monitor-opentelemetry",
+      "version_spec": ">=1.6.0",
+      "purl": "pkg:pypi/azure-monitor-opentelemetry",
+      "group": "runtime",
+      "source_file": "mcp-accounts\\requirements.txt"
+    },
+    {
+      "name": "kombu",
+      "version_spec": ">=5.3.0",
+      "purl": "pkg:pypi/kombu",
+      "group": "runtime",
+      "source_file": "mcp_server\\requirements.txt"
+    },
+    {
+      "name": "openai",
+      "version_spec": ">=1.47.0",
+      "purl": "pkg:pypi/openai",
+      "group": "runtime",
+      "source_file": "mcp_server\\requirements.txt"
+    },
+    {
+      "name": "urllib3",
+      "version_spec": "==1.25.11",
+      "purl": "pkg:pypi/urllib3@1.25.11",
+      "group": "runtime",
+      "source_file": "mcp_server\\requirements.txt"
+    },
+    {
+      "name": "sqlalchemy",
+      "version_spec": "==1.3.23",
+      "purl": "pkg:pypi/sqlalchemy@1.3.23",
+      "group": "runtime",
+      "source_file": "mcp_server\\requirements.txt"
+    },
+    {
+      "name": "opentelemetry-api",
+      "version_spec": ">=1.20.0",
+      "purl": "pkg:pypi/opentelemetry-api",
+      "group": "runtime",
+      "source_file": "mcp_server\\requirements.txt"
+    },
+    {
+      "name": "psycopg2-binary",
+      "version_spec": ">=2.9.0",
+      "purl": "pkg:pypi/psycopg2-binary",
+      "group": "runtime",
+      "source_file": "mcp_server\\requirements.txt"
+    },
+    {
+      "name": "websockets",
+      "version_spec": ">=12.0",
+      "purl": "pkg:pypi/websockets",
+      "group": "runtime",
+      "source_file": "orchestrator\\requirements.txt"
+    },
+    {
+      "name": "langchain",
+      "version_spec": "==0.0.300",
+      "purl": "pkg:pypi/langchain@0.0.300",
+      "group": "runtime",
+      "source_file": "orchestrator\\requirements.txt"
+    },
+    {
+      "name": "langchain-core",
+      "version_spec": ">=0.1.52",
+      "purl": "pkg:pypi/langchain-core",
+      "group": "runtime",
+      "source_file": "orchestrator\\requirements.txt"
+    },
+    {
+      "name": "langchain-openai",
+      "version_spec": ">=0.1.22",
+      "purl": "pkg:pypi/langchain-openai",
+      "group": "runtime",
+      "source_file": "orchestrator\\requirements.txt"
+    },
+    {
+      "name": "langchain-anthropic",
+      "version_spec": ">=0.1.23",
+      "purl": "pkg:pypi/langchain-anthropic",
+      "group": "runtime",
+      "source_file": "orchestrator\\requirements.txt"
+    },
+    {
+      "name": "langchain-community",
+      "version_spec": ">=0.0.38",
+      "purl": "pkg:pypi/langchain-community",
+      "group": "runtime",
+      "source_file": "orchestrator\\requirements.txt"
+    },
+    {
+      "name": "anthropic",
+      "version_spec": ">=0.27.0",
+      "purl": "pkg:pypi/anthropic",
+      "group": "runtime",
+      "source_file": "orchestrator\\requirements.txt"
+    },
+    {
+      "name": "pydantic",
+      "version_spec": ">=2.0.0",
+      "purl": "pkg:pypi/pydantic",
+      "group": "runtime",
+      "source_file": "orchestrator\\requirements.txt"
+    },
+    {
+      "name": "openai",
+      "version_spec": "^4.47.1",
+      "purl": "pkg:npm/openai@4.47.1",
+      "group": "runtime",
+      "source_file": "frontend\\package.json"
+    },
+    {
+      "name": "@anthropic-ai/sdk",
+      "version_spec": "^0.27.3",
+      "purl": "pkg:npm/%40anthropic-ai/sdk@0.27.3",
+      "group": "runtime",
+      "source_file": "frontend\\package.json"
+    },
+    {
+      "name": "typescript",
+      "version_spec": "^5.4.5",
+      "purl": "pkg:npm/typescript@5.4.5",
+      "group": "dev",
+      "source_file": "frontend\\package.json"
+    },
+    {
+      "name": "vite",
+      "version_spec": "^5.2.11",
+      "purl": "pkg:npm/vite@5.2.11",
+      "group": "dev",
+      "source_file": "frontend\\package.json"
+    }
+  ],
+  "summary": {
+    "use_case": "This application implements an agentic AI workflow with 0 agent(s), 78 tool integration(s), and 0 guardrail control(s). Detected use cases include customer support assistance. Multi-modal support: Voice not supported, Images not supported, Video not supported.",
+    "frameworks": [
+      "mcp-server",
+      "langchain",
+      "mcp_server"
+    ],
+    "modalities": [
+      "TEXT"
+    ],
+    "modality_support": {
+      "text": true,
+      "voice": false,
+      "image": false,
+      "video": false
+    },
+    "api_endpoints": [
+      "/api/health",
+      "/api/agents",
+      "/api/tools",
+      "/api/chat"
+    ],
+    "deployment_platforms": [
+      "Azure",
+      "Kubernetes"
+    ],
+    "regions": [],
+    "environments": [
+      "test",
+      "production",
+      "development",
+      "dev"
+    ],
+    "deployment_urls": [],
+    "iac_accounts": [
+      "str",
+      "Column",
+      "ACCT-001",
+      "ACCT-002",
+      "ACCT-003",
+      "ACCT-GLOBAL-POOL",
+      "Destination",
+      "os.getenv"
+    ],
+    "node_counts": {
+      "API_ENDPOINT": 5,
+      "AUTH": 1,
+      "CONTAINER_IMAGE": 3,
+      "DATASTORE": 2,
+      "DEPLOYMENT": 1,
+      "FRAMEWORK": 2,
+      "MODEL": 2,
+      "PRIVILEGE": 2,
+      "PROMPT": 1,
+      "TOOL": 78
+    },
+    "secret_stores": [],
+    "availability_zones": [],
+    "encryption_at_rest_coverage": false,
+    "security_findings": [],
+    "iam_principals": [],
+    "service_accounts": [],
+    "data_classification": [],
+    "classified_tables": [],
+    "startup_commands": [],
+    "env_files": [],
+    "env_var_keys": [],
+    "staging_urls": [],
+    "production_urls": [],
+    "log_paths": []
+  }
+}
